@@ -1,0 +1,4389 @@
+{
+ "checked": "2026-12-27",
+ "updated": "2026-12-27T22:09:40Z",
+ "news": [
+  {
+   "id": "prg-markets",
+   "title": "Christmas markets are still on",
+   "body": "Old Town Square and Wenceslas Square, daily 10:00 to 22:00 until 6 January.",
+   "from": "2026-12-27",
+   "until": "2027-01-06",
+   "url": "https://www.pragueexperience.com/events/christmas-markets.asp",
+   "source": "Prague Experience",
+   "translations": {
+    "zh-Hant": {
+     "title": "聖誕市集還在",
+     "body": "老城廣場和瓦茨拉夫廣場，每天 10:00 至 22:00，到 1 月 6 日。"
+    }
+   }
+  },
+  {
+   "id": "prg-nye",
+   "title": "New Year’s Eve: music, no fireworks",
+   "body": "There is a free stage on Old Town Square from 19:00 to midnight. The city has no fireworks show, and setting them off in the centre is banned.",
+   "from": "2026-12-31",
+   "until": "2026-12-31",
+   "url": "https://loudavymkrokem.cz/en/new-years-eve-prague-2026/",
+   "source": "Loudavým krokem",
+   "translations": {
+    "zh-Hant": {
+     "title": "跨年有音樂，沒有煙火",
+     "body": "老城廣場 19:00 至午夜有免費舞台。市府沒有煙火秀，市中心也禁止自己放煙火。"
+    }
+   }
+  },
+  {
+   "id": "prg-nye-metro",
+   "title": "The metro runs until about 2:30",
+   "body": "Night trams and buses take over from about 22:00 and run until morning.",
+   "from": "2026-12-31",
+   "until": "2027-01-01",
+   "url": "https://www.pragueexperience.com/events/christmas-opening-hours.asp",
+   "source": "Prague Experience",
+   "translations": {
+    "zh-Hant": {
+     "title": "跨年夜地鐵開到約 2:30",
+     "body": "約 22:00 起由夜間電車和公車接手，開到早上。"
+    }
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "porks",
+   "name": "Pork’s Mostecká",
+   "kind": "food",
+   "lat": 50.08751,
+   "lon": 14.40606,
+   "minutes": 70,
+   "why": "Crisp roast pork knuckle just past Charles Bridge, the most named meal in Prague on RedNote.",
+   "hoursText": "Daily 12:00 to 23:30",
+   "priceText": "$$",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        1410
+       ]
+      ],
+      [
+       [
+        720,
+        1410
+       ]
+      ],
+      [
+       [
+        720,
+        1410
+       ]
+      ],
+      [
+       [
+        720,
+        1410
+       ]
+      ],
+      [
+       [
+        720,
+        1410
+       ]
+      ],
+      [
+       [
+        720,
+        1410
+       ]
+      ],
+      [
+       [
+        720,
+        1410
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6afde7d10000000016018d58",
+     "label": "RedNote, four days solo, 293 likes"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6abea9b8000000001500e02c",
+     "label": "RedNote, how to walk in"
+    },
+    {
+     "url": "https://www.tiktok.com/@aikotravelseverywhere/video/7360624482119175457",
+     "label": "TikTok, best pork knuckle in Prague"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Mostecká 16",
+   "cuisine": "Czech",
+   "tag": "RedNote pick",
+   "order": "Pork knuckle for two, or the pork roll, then beer ice cream",
+   "buy": "Book ahead, or line up at 11:50. One knuckle is too much for one person.",
+   "meal": "meal",
+   "level": 2,
+   "recs": 7,
+   "tiktok": 2
+  },
+  {
+   "id": "ribsofprague",
+   "name": "Ribs of Prague",
+   "kind": "food",
+   "lat": 50.08528,
+   "lon": 14.42115,
+   "minutes": 70,
+   "why": "Big plates of ribs and wings two minutes from the Astronomical Clock.",
+   "hoursText": "Daily 11:30 to 23:30, Friday and Saturday until 0:00",
+   "priceText": "$$",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        690,
+        1410
+       ]
+      ],
+      [
+       [
+        690,
+        1410
+       ]
+      ],
+      [
+       [
+        690,
+        1410
+       ]
+      ],
+      [
+       [
+        690,
+        1410
+       ]
+      ],
+      [
+       [
+        690,
+        1410
+       ]
+      ],
+      [
+       [
+        690,
+        1440
+       ]
+      ],
+      [
+       [
+        690,
+        1440
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6ad4954b0000000026039096",
+     "label": "RedNote, for meat lovers"
+    },
+    {
+     "url": "https://www.rednote.com/explore/69c70c89000000001a033a96",
+     "label": "RedNote, Prague food diary, 329 likes"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6ad64b15000000001901eb39",
+     "label": "RedNote, 48 hours of eating"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Melantrichova 5",
+   "cuisine": "Czech",
+   "tag": "RedNote pick",
+   "order": "BBQ pork ribs 500 g, sweet chilli wings",
+   "buy": "Book for dinner. Some find the sauce too sweet.",
+   "photo": "-food, meat- BBQ Pork Ribs and potato salad (50078700982).jpg",
+   "meal": "meal",
+   "level": 2,
+   "recs": 7
+  },
+  {
+   "id": "lokal",
+   "name": "Lokál Dlouhááá",
+   "kind": "food",
+   "lat": 50.09069,
+   "lon": 14.42576,
+   "minutes": 60,
+   "why": "A long, loud Czech pub with tank Pilsner and honest classics.",
+   "hoursText": "Monday to Saturday 11:00 to 0:00, Sunday until 22:00",
+   "priceText": "$",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ]
+     ],
+     "on": "2027-01-01",
+     "last": 0
+    },
+    {
+     "week": [
+      [
+       [
+        660,
+        1320
+       ]
+      ],
+      [
+       [
+        660,
+        1440
+       ]
+      ],
+      [
+       [
+        660,
+        1440
+       ]
+      ],
+      [
+       [
+        660,
+        1440
+       ]
+      ],
+      [
+       [
+        660,
+        1440
+       ]
+      ],
+      [
+       [
+        660,
+        1440
+       ]
+      ],
+      [
+       [
+        660,
+        1440
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.tiktok.com/@eater/video/7439764566621310251",
+     "label": "TikTok, Eater’s four meals in Prague"
+    },
+    {
+     "url": "https://www.tiktok.com/@thetravellingfrenchy/video/7328880838135827744",
+     "label": "TikTok, where to eat Czech food"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Dlouhá 33",
+   "cuisine": "Czech",
+   "tag": "TikTok viral",
+   "order": "Pork schnitzel with potato salad, tank Pilsner",
+   "buy": "Often full at night, so book.",
+   "photo": "Vepřový řízek, bramborový salát.jpg",
+   "meal": "meal",
+   "level": 1,
+   "tiktok": 4
+  },
+  {
+   "id": "nasemaso",
+   "name": "Naše maso",
+   "kind": "food",
+   "lat": 50.09087,
+   "lon": 14.42688,
+   "minutes": 35,
+   "why": "A butcher that cooks for you at the counter. Burgers, tartare and pull-your-own beer.",
+   "hoursText": "Monday to Thursday 11:00 to 22:00, Friday and Saturday from 10:00, closed Sunday",
+   "priceText": "$",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        600,
+        1020
+       ]
+      ],
+      [
+       [
+        600,
+        1020
+       ]
+      ],
+      [
+       [
+        600,
+        1020
+       ]
+      ],
+      [
+       [
+        600,
+        1020
+       ]
+      ],
+      [
+       [
+        600,
+        1020
+       ]
+      ],
+      [
+       [
+        600,
+        1020
+       ]
+      ],
+      [
+       [
+        600,
+        1020
+       ]
+      ]
+     ],
+     "on": "2026-12-31",
+     "last": 0
+    },
+    {
+     "week": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+     ],
+     "on": "2027-01-01",
+     "last": 0
+    },
+    {
+     "week": [
+      [
+       [
+        720,
+        1200
+       ]
+      ],
+      [
+       [
+        720,
+        1200
+       ]
+      ],
+      [
+       [
+        720,
+        1200
+       ]
+      ],
+      [
+       [
+        720,
+        1200
+       ]
+      ],
+      [
+       [
+        720,
+        1200
+       ]
+      ],
+      [
+       [
+        720,
+        1200
+       ]
+      ],
+      [
+       [
+        720,
+        1200
+       ]
+      ]
+     ],
+     "on": "2027-01-02",
+     "last": 0
+    },
+    {
+     "week": [
+      [],
+      [
+       [
+        660,
+        1320
+       ]
+      ],
+      [
+       [
+        660,
+        1320
+       ]
+      ],
+      [
+       [
+        660,
+        1320
+       ]
+      ],
+      [
+       [
+        660,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.tiktok.com/@travelthrillfam/video/7489519706194398486",
+     "label": "TikTok, best sandwich in Prague?"
+    },
+    {
+     "url": "https://www.tiktok.com/@casopis_foodcz/video/7387434392328719648",
+     "label": "TikTok, where to get tartare"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6b07c50a000000002a028782",
+     "label": "RedNote, viral places tested"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Dlouhá 39, in the arcade",
+   "cuisine": "Czech",
+   "tag": "TikTok viral",
+   "order": "Cheeseburger or beef tartare",
+   "buy": "Few seats, most people stand. The beef comes pink.",
+   "photo": "Beef steak tartare.jpg",
+   "meal": "meal",
+   "level": 1,
+   "recs": 1,
+   "tiktok": 4
+  },
+  {
+   "id": "mincovna",
+   "name": "Restaurace Mincovna",
+   "kind": "food",
+   "lat": 50.0883,
+   "lon": 14.42127,
+   "minutes": 70,
+   "why": "Proper Czech cooking right on Old Town Square, and not a tourist trap.",
+   "hoursText": "Daily 11:30 to 23:00, weekends from 12:00",
+   "priceText": "$$",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        690,
+        960
+       ],
+       [
+        1140,
+        1440
+       ]
+      ],
+      [
+       [
+        690,
+        960
+       ],
+       [
+        1140,
+        1440
+       ]
+      ],
+      [
+       [
+        690,
+        960
+       ],
+       [
+        1140,
+        1440
+       ]
+      ],
+      [
+       [
+        690,
+        960
+       ],
+       [
+        1140,
+        1440
+       ]
+      ],
+      [
+       [
+        690,
+        960
+       ],
+       [
+        1140,
+        1440
+       ]
+      ],
+      [
+       [
+        690,
+        960
+       ],
+       [
+        1140,
+        1440
+       ]
+      ],
+      [
+       [
+        690,
+        960
+       ],
+       [
+        1140,
+        1440
+       ]
+      ]
+     ],
+     "on": "2026-12-31",
+     "last": 0
+    },
+    {
+     "week": [
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ]
+     ],
+     "on": "2027-01-01",
+     "last": 0
+    },
+    {
+     "week": [
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        690,
+        1380
+       ]
+      ],
+      [
+       [
+        690,
+        1380
+       ]
+      ],
+      [
+       [
+        690,
+        1380
+       ]
+      ],
+      [
+       [
+        690,
+        1380
+       ]
+      ],
+      [
+       [
+        690,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.tiktok.com/discover/lunch-in-prague-old-town",
+     "label": "TikTok, lunch in the Old Town"
+    },
+    {
+     "url": "https://www.tiktok.com/travel/Prague-22535865212375109?lang=en",
+     "label": "TikTok, one day in Prague"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Staroměstské náměstí 7",
+   "cuisine": "Czech",
+   "tag": "TikTok viral",
+   "order": "Svíčková, beef in cream sauce with dumplings",
+   "buy": "Book ahead.",
+   "photo": "Svíčková na smetaně.JPG",
+   "meal": "meal",
+   "level": 2,
+   "tiktok": 3
+  },
+  {
+   "id": "pastafresca",
+   "name": "Pasta Fresca",
+   "kind": "food",
+   "lat": 50.08722,
+   "lon": 14.42396,
+   "minutes": 65,
+   "why": "Fresh pasta in a deep Old Town cellar.",
+   "hoursText": "Daily 11:00 to 22:00",
+   "priceText": "$$",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        660,
+        1410
+       ]
+      ],
+      [
+       [
+        660,
+        1410
+       ]
+      ],
+      [
+       [
+        660,
+        1410
+       ]
+      ],
+      [
+       [
+        660,
+        1410
+       ]
+      ],
+      [
+       [
+        660,
+        1410
+       ]
+      ],
+      [
+       [
+        660,
+        1410
+       ]
+      ],
+      [
+       [
+        660,
+        1410
+       ]
+      ]
+     ],
+     "on": "2026-12-31",
+     "last": 0
+    },
+    {
+     "week": [
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ]
+     ],
+     "on": "2027-01-01",
+     "last": 0
+    },
+    {
+     "week": [
+      [
+       [
+        660,
+        1320
+       ]
+      ],
+      [
+       [
+        660,
+        1320
+       ]
+      ],
+      [
+       [
+        660,
+        1320
+       ]
+      ],
+      [
+       [
+        660,
+        1320
+       ]
+      ],
+      [
+       [
+        660,
+        1320
+       ]
+      ],
+      [
+       [
+        660,
+        1320
+       ]
+      ],
+      [
+       [
+        660,
+        1320
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/68a5b03c000000001c013102",
+     "label": "RedNote, Prague food list"
+    },
+    {
+     "url": "https://www.tiktok.com/discover/best-restaurants-prague?lang=en",
+     "label": "TikTok, best restaurants in Prague"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Celetná 11",
+   "cuisine": "Italian",
+   "tag": "TikTok viral",
+   "order": "Pasta with peas, mushrooms and walnuts",
+   "buy": "It looks small from the street, but there are several floors below.",
+   "photo": "Pasta bolognese at restaurant Vltava.jpg",
+   "meal": "meal",
+   "level": 2,
+   "recs": 1,
+   "tiktok": 2
+  },
+  {
+   "id": "matzip",
+   "name": "Matzip",
+   "kind": "food",
+   "lat": 50.0894,
+   "lon": 14.42142,
+   "minutes": 60,
+   "why": "The Korean place near the Clock that RedNote travellers argue about most.",
+   "hoursText": "Daily 11:30 to 22:00",
+   "priceText": "$$",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        690,
+        1320
+       ]
+      ],
+      [
+       [
+        690,
+        1320
+       ]
+      ],
+      [
+       [
+        690,
+        1320
+       ]
+      ],
+      [
+       [
+        690,
+        1320
+       ]
+      ],
+      [
+       [
+        690,
+        1320
+       ]
+      ],
+      [
+       [
+        690,
+        1320
+       ]
+      ],
+      [
+       [
+        690,
+        1320
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/69c70c89000000001a033a96",
+     "label": "RedNote, Prague food diary, 329 likes"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6acb1feb0000000015011834",
+     "label": "RedNote, Prague food"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6a6f48970000000025014c3c",
+     "label": "RedNote, Korean food in Prague"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Dušní 6",
+   "cuisine": "Korean",
+   "tag": "RedNote pick",
+   "order": "Beef bibimbap, pork knuckle, apple cinnamon tea",
+   "buy": "Opinions are split, mostly about the fried chicken and the salt. The tablet menu has Chinese.",
+   "photo": "Dolsot-bibimbap.jpg",
+   "meal": "meal",
+   "level": 2,
+   "recs": 6
+  },
+  {
+   "id": "sichuan8",
+   "name": "S’čchuan, Prague 8",
+   "kind": "food",
+   "lat": 50.09174,
+   "lon": 14.44175,
+   "minutes": 60,
+   "why": "The Sichuan kitchen Chinese students in Prague send each other to.",
+   "hoursText": "Weekdays 10:00 to 22:00, weekends 11:00 to 21:00",
+   "priceText": "$$",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        660,
+        1260
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        660,
+        1260
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6a0131e000000000370343f9",
+     "label": "RedNote, Chinese food in Prague 8"
+    },
+    {
+     "url": "https://www.rednote.com/explore/683d98bc000000000303dd61",
+     "label": "RedNote, two days in a row, 72 likes"
+    },
+    {
+     "url": "https://www.rednote.com/explore/68a2195e000000001d03813c",
+     "label": "RedNote, good places, 100 likes"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Sokolovská 90",
+   "cuisine": "Chinese",
+   "tag": "RedNote pick",
+   "order": "Boiled beef in chilli oil, mapo tofu",
+   "buy": "Go to the one in Prague 8, not Prague 1. Ask the price of greens first.",
+   "photo": "Shuizhuniurou.jpg",
+   "meal": "meal",
+   "level": 2,
+   "recs": 5
+  },
+  {
+   "id": "float",
+   "name": "Float",
+   "kind": "food",
+   "lat": 50.08095,
+   "lon": 14.44558,
+   "minutes": 55,
+   "why": "Hand-pulled biang biang noodles and tea in a calm room in Vinohrady.",
+   "hoursText": "Daily 11:00 to 22:00",
+   "priceText": "$",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        660,
+        1320
+       ]
+      ],
+      [
+       [
+        660,
+        1320
+       ]
+      ],
+      [
+       [
+        660,
+        1320
+       ]
+      ],
+      [
+       [
+        660,
+        1320
+       ]
+      ],
+      [
+       [
+        660,
+        1320
+       ]
+      ],
+      [
+       [
+        660,
+        1320
+       ]
+      ],
+      [
+       [
+        660,
+        1320
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6a53f27f0000000022014215",
+     "label": "RedNote, noodles that make you smile, 467 likes"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6b01b4d9000000001300323e",
+     "label": "RedNote, second time in Prague"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6acb1feb0000000015011834",
+     "label": "RedNote, Prague food"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Slavíkova 27",
+   "cuisine": "Chinese",
+   "tag": "RedNote pick",
+   "order": "Beef biang biang noodles, pomelo lemon tea",
+   "photo": "Biang Biang Mian.jpg",
+   "meal": "meal",
+   "level": 1,
+   "recs": 4
+  },
+  {
+   "id": "yunnan10",
+   "name": "Ten Seconds Yunnan Rice Noodles",
+   "kind": "food",
+   "lat": 50.08539,
+   "lon": 14.41988,
+   "minutes": 50,
+   "why": "Hot pots of rice noodles near the Clock, good on a cold day.",
+   "hoursText": "Daily 11:00 to 22:00",
+   "priceText": "$$",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ]
+     ],
+     "on": "2026-12-31",
+     "last": 0
+    },
+    {
+     "week": [
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ]
+     ],
+     "on": "2027-01-01",
+     "last": 0
+    },
+    {
+     "week": [
+      [
+       [
+        660,
+        1320
+       ]
+      ],
+      [
+       [
+        660,
+        1320
+       ]
+      ],
+      [
+       [
+        660,
+        1320
+       ]
+      ],
+      [
+       [
+        660,
+        1320
+       ]
+      ],
+      [
+       [
+        660,
+        1320
+       ]
+      ],
+      [
+       [
+        660,
+        1320
+       ]
+      ],
+      [
+       [
+        660,
+        1320
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6a8f291e0000000020039661",
+     "label": "RedNote, eating in Prague 1.0"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6b2a45a5000000000c00fe20",
+     "label": "RedNote, not a food desert"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Michalská 15",
+   "cuisine": "Chinese",
+   "tag": "RedNote pick",
+   "order": "Beef brisket rice noodles in clear broth",
+   "photo": "米线 Rice Noodles - 原味小吃 Yuanwei Xiaochi Y3.jpg",
+   "meal": "meal",
+   "level": 2,
+   "recs": 3
+  },
+  {
+   "id": "cafelouvre",
+   "name": "Café Louvre",
+   "kind": "cafe",
+   "lat": 50.08207,
+   "lon": 14.41862,
+   "minutes": 50,
+   "why": "Einstein and Kafka drank here. The cappuccino comes with an L on top.",
+   "hoursText": "Weekdays 8:00 to 23:30, weekends from 9:00",
+   "priceText": "$",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        540,
+        1410
+       ]
+      ],
+      [
+       [
+        480,
+        1410
+       ]
+      ],
+      [
+       [
+        480,
+        1410
+       ]
+      ],
+      [
+       [
+        480,
+        1410
+       ]
+      ],
+      [
+       [
+        480,
+        1410
+       ]
+      ],
+      [
+       [
+        480,
+        1410
+       ]
+      ],
+      [
+       [
+        540,
+        1410
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6a3ebd8d0000000021014a95",
+     "label": "RedNote, one day of food, 124 likes"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6ac8687d000000001203464c",
+     "label": "RedNote, Prague is different, 255 likes"
+    },
+    {
+     "url": "https://www.tiktok.com/@toniscaglione/video/7331659928169565486",
+     "label": "TikTok, must-try restaurants"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Národní 22",
+   "cuisine": "Coffee",
+   "tag": "RedNote pick",
+   "order": "Grand Cappuccino Louvre, salmon pancake, peach cheesecake",
+   "buy": "There is often a line, but it moves fast.",
+   "photo": "Café Louvre Praha - interiér.jpg",
+   "meal": "snack",
+   "level": 1,
+   "recs": 8,
+   "tiktok": 3
+  },
+  {
+   "id": "cafesavoy",
+   "name": "Café Savoy",
+   "kind": "cafe",
+   "lat": 50.08097,
+   "lon": 14.4073,
+   "minutes": 55,
+   "why": "A painted ceiling from 1893 and the truffle egg croissant TikTok flies in for.",
+   "hoursText": "Weekdays 8:00 to 22:00, weekends from 9:00",
+   "priceText": "$$",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        540,
+        960
+       ],
+       [
+        1080,
+        1440
+       ]
+      ],
+      [
+       [
+        540,
+        960
+       ],
+       [
+        1080,
+        1440
+       ]
+      ],
+      [
+       [
+        540,
+        960
+       ],
+       [
+        1080,
+        1440
+       ]
+      ],
+      [
+       [
+        540,
+        960
+       ],
+       [
+        1080,
+        1440
+       ]
+      ],
+      [
+       [
+        540,
+        960
+       ],
+       [
+        1080,
+        1440
+       ]
+      ],
+      [
+       [
+        540,
+        960
+       ],
+       [
+        1080,
+        1440
+       ]
+      ],
+      [
+       [
+        540,
+        960
+       ],
+       [
+        1080,
+        1440
+       ]
+      ]
+     ],
+     "on": "2026-12-31",
+     "last": 0
+    },
+    {
+     "week": [
+      [
+       [
+        660,
+        1320
+       ]
+      ],
+      [
+       [
+        660,
+        1320
+       ]
+      ],
+      [
+       [
+        660,
+        1320
+       ]
+      ],
+      [
+       [
+        660,
+        1320
+       ]
+      ],
+      [
+       [
+        660,
+        1320
+       ]
+      ],
+      [
+       [
+        660,
+        1320
+       ]
+      ],
+      [
+       [
+        660,
+        1320
+       ]
+      ]
+     ],
+     "on": "2027-01-01",
+     "last": 0
+    },
+    {
+     "week": [
+      [
+       [
+        540,
+        1320
+       ]
+      ],
+      [
+       [
+        480,
+        1320
+       ]
+      ],
+      [
+       [
+        480,
+        1320
+       ]
+      ],
+      [
+       [
+        480,
+        1320
+       ]
+      ],
+      [
+       [
+        480,
+        1320
+       ]
+      ],
+      [
+       [
+        480,
+        1320
+       ]
+      ],
+      [
+       [
+        540,
+        1320
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.tiktok.com/discover/cafe-savoy",
+     "label": "TikTok, Café Savoy videos"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6ad35ced000000001b01d63c",
+     "label": "RedNote, Café Savoy"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6abd8200000000001b02d142",
+     "label": "RedNote, 7 tested places, 133 likes"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Vítězná 5",
+   "cuisine": "Desserts",
+   "tag": "TikTok viral",
+   "order": "Truffle egg croissant, Savoy cake",
+   "buy": "Book ahead. Tables open a month before.",
+   "photo": "Pistachio & Chocolate Croissant - GAIL's 2026-02-16.jpg",
+   "meal": "snack",
+   "level": 2,
+   "recs": 4,
+   "tiktok": 9
+  },
+  {
+   "id": "cafefin",
+   "name": "Cafefin",
+   "kind": "cafe",
+   "lat": 50.07811,
+   "lon": 14.44842,
+   "minutes": 50,
+   "why": "Vietnamese-style brunch and prettier drinks than anywhere else in Vinohrady.",
+   "hoursText": "Daily 9:00 to 20:00, Sunday until 19:00",
+   "priceText": "$$",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        540,
+        900
+       ]
+      ],
+      [
+       [
+        540,
+        900
+       ]
+      ],
+      [
+       [
+        540,
+        900
+       ]
+      ],
+      [
+       [
+        540,
+        900
+       ]
+      ],
+      [
+       [
+        540,
+        900
+       ]
+      ],
+      [
+       [
+        540,
+        900
+       ]
+      ],
+      [
+       [
+        540,
+        900
+       ]
+      ]
+     ],
+     "on": "2026-12-31",
+     "last": 0
+    },
+    {
+     "week": [
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ]
+     ],
+     "on": "2027-01-01",
+     "last": 0
+    },
+    {
+     "week": [
+      [
+       [
+        540,
+        1140
+       ]
+      ],
+      [
+       [
+        540,
+        1200
+       ]
+      ],
+      [
+       [
+        540,
+        1200
+       ]
+      ],
+      [
+       [
+        540,
+        1200
+       ]
+      ],
+      [
+       [
+        540,
+        1200
+       ]
+      ],
+      [
+       [
+        540,
+        1200
+       ]
+      ],
+      [
+       [
+        540,
+        1200
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6a836e56000000002500d357",
+     "label": "RedNote, big Prague review, 252 likes"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6a8f291e0000000020039661",
+     "label": "RedNote, eating in Prague 1.0"
+    },
+    {
+     "url": "https://www.tiktok.com/@thetravellingfrenchy/video/7467264252844199190?lang=en",
+     "label": "TikTok, where to get coffee"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "náměstí Jiřího z Poděbrad 4",
+   "cuisine": "Coffee",
+   "tag": "RedNote pick",
+   "order": "Shakshuka or the Big Boy plate, Vietnamese salted coffee",
+   "buy": "Some find it salty. Expect a line at weekends.",
+   "photo": "Shakshuka by Calliopejen1.jpg",
+   "meal": "snack",
+   "level": 2,
+   "recs": 4,
+   "tiktok": 3
+  },
+  {
+   "id": "avoid",
+   "name": "(A)VOID Café",
+   "kind": "cafe",
+   "lat": 50.0751,
+   "lon": 14.41366,
+   "minutes": 40,
+   "why": "A riverside vault with a giant round glass door. Come for sunset, not for the coffee.",
+   "hoursText": "Daily 9:00 to 23:00, Monday from 10:30, Friday and Saturday until 0:00",
+   "priceText": "$",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        540,
+        1080
+       ]
+      ],
+      [
+       [
+        540,
+        1080
+       ]
+      ],
+      [
+       [
+        540,
+        1080
+       ]
+      ],
+      [
+       [
+        540,
+        1080
+       ]
+      ],
+      [
+       [
+        540,
+        1080
+       ]
+      ],
+      [
+       [
+        540,
+        1080
+       ]
+      ],
+      [
+       [
+        540,
+        1080
+       ]
+      ]
+     ],
+     "on": "2026-12-31",
+     "last": 0
+    },
+    {
+     "week": [
+      [
+       [
+        540,
+        1380
+       ]
+      ],
+      [
+       [
+        630,
+        1380
+       ]
+      ],
+      [
+       [
+        540,
+        1380
+       ]
+      ],
+      [
+       [
+        540,
+        1380
+       ]
+      ],
+      [
+       [
+        540,
+        1380
+       ]
+      ],
+      [
+       [
+        540,
+        1440
+       ]
+      ],
+      [
+       [
+        540,
+        1440
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.tiktok.com/@thebigsmokelondon/video/7481297691826212118",
+     "label": "TikTok, 4,257 likes"
+    },
+    {
+     "url": "https://www.tiktok.com/discover/a-void-cafe-prague",
+     "label": "TikTok, (A)VOID videos"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6a8230690000000022014956",
+     "label": "RedNote, sunset café, 484 likes"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Náplavka, vault 11",
+   "cuisine": "Coffee",
+   "tag": "TikTok viral",
+   "order": "A lemonade by the river",
+   "buy": "Tiny, and fullest an hour before sunset.",
+   "photo": "Coffee and Cheesecake.jpg",
+   "meal": "snack",
+   "level": 1,
+   "recs": 1,
+   "tiktok": 5
+  },
+  {
+   "id": "venue",
+   "name": "Venue",
+   "kind": "cafe",
+   "lat": 50.08432,
+   "lon": 14.42057,
+   "minutes": 50,
+   "why": "The chicken and waffles that RedNote travellers go back for.",
+   "hoursText": "Daily 8:00 to 18:00",
+   "priceText": "$$",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        480,
+        1080
+       ]
+      ],
+      [
+       [
+        480,
+        1080
+       ]
+      ],
+      [
+       [
+        480,
+        1080
+       ]
+      ],
+      [
+       [
+        480,
+        1080
+       ]
+      ],
+      [
+       [
+        480,
+        1080
+       ]
+      ],
+      [
+       [
+        480,
+        1080
+       ]
+      ],
+      [
+       [
+        480,
+        1080
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6acc00250000000015017195",
+     "label": "RedNote, went twice"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6ac8687d000000001203464c",
+     "label": "RedNote, Prague is different, 255 likes"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6afde7d10000000016018d58",
+     "label": "RedNote, four days solo, 293 likes"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Havelská 4",
+   "cuisine": "Coffee",
+   "tag": "RedNote pick",
+   "order": "Chicken and waffles",
+   "buy": "If the line is long, the branch at Dušní 8 is a 12 minute walk.",
+   "photo": "Fried Chicken, Bacon & Waffles - The Breakfast Club 2023-09-03.jpg",
+   "meal": "snack",
+   "level": 2,
+   "recs": 4
+  },
+  {
+   "id": "cafesusu",
+   "name": "Cafe Susu",
+   "kind": "cafe",
+   "lat": 50.07841,
+   "lon": 14.4244,
+   "minutes": 40,
+   "why": "Milk-snow bingsu and warm fish cakes in a tiny Korean café.",
+   "hoursText": "Tuesday to Sunday 12:00 to 19:00, closed Monday",
+   "priceText": "$",
+   "rules": [
+    {
+     "week": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+     ],
+     "on": "2027-01-01",
+     "last": 0
+    },
+    {
+     "week": [
+      [
+       [
+        720,
+        1140
+       ]
+      ],
+      [],
+      [
+       [
+        720,
+        1140
+       ]
+      ],
+      [
+       [
+        720,
+        1140
+       ]
+      ],
+      [
+       [
+        720,
+        1140
+       ]
+      ],
+      [
+       [
+        720,
+        1140
+       ]
+      ],
+      [
+       [
+        720,
+        1140
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6a8f291e0000000020039661",
+     "label": "RedNote, eating in Prague 1.0"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6a6f48970000000025014c3c",
+     "label": "RedNote, Korean food in Prague"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6aff00b6000000002c00c0c1",
+     "label": "RedNote, food and coffee, part 2"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Školská 14",
+   "cuisine": "Desserts",
+   "tag": "RedNote pick",
+   "order": "Mango or red bean bingsu",
+   "buy": "Small, so expect a wait.",
+   "photo": "Oreo-bingsu and ttalgi-bingsu.jpg",
+   "meal": "snack",
+   "level": 1,
+   "recs": 4
+  },
+  {
+   "id": "august",
+   "name": "AUGUST",
+   "kind": "cafe",
+   "lat": 50.08889,
+   "lon": 14.43068,
+   "minutes": 30,
+   "why": "A new bakery with pastries lined up like jewellery.",
+   "hoursText": "Daily 8:30 to 18:00",
+   "priceText": "$",
+   "rules": [
+    {
+     "week": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+     ],
+     "on": "2027-01-01",
+     "last": 0
+    },
+    {
+     "week": [
+      [
+       [
+        510,
+        1080
+       ]
+      ],
+      [
+       [
+        510,
+        1080
+       ]
+      ],
+      [
+       [
+        510,
+        1080
+       ]
+      ],
+      [
+       [
+        510,
+        1080
+       ]
+      ],
+      [
+       [
+        510,
+        1080
+       ]
+      ],
+      [
+       [
+        510,
+        1080
+       ]
+      ],
+      [
+       [
+        510,
+        1080
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6ade41b200000000330131cb",
+     "label": "RedNote, bakery find"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6a8eb98500000000370322a0",
+     "label": "RedNote, great coffee"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Na Poříčí 8",
+   "cuisine": "Desserts",
+   "tag": "RedNote pick",
+   "order": "Cheese croissant, or whatever is new",
+   "photo": "Fruit Danish - The Roastery 2024-06-09.jpg",
+   "meal": "snack",
+   "level": 1,
+   "recs": 4
+  },
+  {
+   "id": "eska",
+   "name": "Eska Karlín",
+   "kind": "cafe",
+   "lat": 50.09138,
+   "lon": 14.45457,
+   "minutes": 50,
+   "why": "A bakery and bistro in an old fabric factory, in the Michelin guide.",
+   "hoursText": "Daily 8:00 to 18:00, weekends from 9:00",
+   "priceText": "$$",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        540,
+        1080
+       ]
+      ],
+      [
+       [
+        540,
+        1080
+       ]
+      ],
+      [
+       [
+        540,
+        1080
+       ]
+      ],
+      [
+       [
+        540,
+        1080
+       ]
+      ],
+      [
+       [
+        540,
+        1080
+       ]
+      ],
+      [
+       [
+        540,
+        1080
+       ]
+      ],
+      [
+       [
+        540,
+        1080
+       ]
+      ]
+     ],
+     "on": "2027-01-01",
+     "last": 0
+    },
+    {
+     "week": [
+      [
+       [
+        540,
+        1080
+       ]
+      ],
+      [
+       [
+        480,
+        1080
+       ]
+      ],
+      [
+       [
+        480,
+        1080
+       ]
+      ],
+      [
+       [
+        480,
+        1080
+       ]
+      ],
+      [
+       [
+        480,
+        1080
+       ]
+      ],
+      [
+       [
+        480,
+        1080
+       ]
+      ],
+      [
+       [
+        540,
+        1080
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6ade0310000000002c01e32b",
+     "label": "RedNote, Michelin brunch"
+    },
+    {
+     "url": "https://www.tiktok.com/@thetravellingfrenchy/video/7347723635806850337",
+     "label": "TikTok, Czech food, part 2"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Pernerova 49",
+   "cuisine": "Coffee",
+   "tag": "TikTok viral",
+   "order": "Egg fried bread, pastel de nata",
+   "photo": "Spicy Avocado & Poached Egg Toast.jpg",
+   "meal": "snack",
+   "level": 2,
+   "recs": 1,
+   "tiktok": 2
+  },
+  {
+   "id": "bistromonk",
+   "name": "Bistro Monk",
+   "kind": "cafe",
+   "lat": 50.08591,
+   "lon": 14.42003,
+   "minutes": 45,
+   "why": "Brunch in the Old Town with a line outside most mornings.",
+   "hoursText": "Daily 8:30 to 17:00, Friday and Saturday until 18:00",
+   "priceText": "$$",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        510,
+        1020
+       ]
+      ],
+      [
+       [
+        510,
+        1020
+       ]
+      ],
+      [
+       [
+        510,
+        1020
+       ]
+      ],
+      [
+       [
+        510,
+        1020
+       ]
+      ],
+      [
+       [
+        510,
+        1020
+       ]
+      ],
+      [
+       [
+        510,
+        1080
+       ]
+      ],
+      [
+       [
+        510,
+        1080
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6ad64b15000000001901eb39",
+     "label": "RedNote, 48 hours of eating"
+    },
+    {
+     "url": "https://www.tiktok.com/discover/a-void-cafe-prague",
+     "label": "TikTok, (A)VOID videos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Michalská 20",
+   "cuisine": "Coffee",
+   "tag": "TikTok viral",
+   "order": "Chicken eggs Benedict, carrot cake",
+   "buy": "Come right at opening.",
+   "photo": "Eggs Benedict-01-cropped.jpg",
+   "meal": "snack",
+   "level": 2,
+   "recs": 1,
+   "tiktok": 2
+  },
+  {
+   "id": "cafeimperial",
+   "name": "Café Imperial",
+   "kind": "cafe",
+   "lat": 50.0898,
+   "lon": 14.43266,
+   "minutes": 55,
+   "why": "Floor to ceiling Art Deco tiles from 1914.",
+   "hoursText": "Daily 7:00 to 23:00",
+   "priceText": "$$",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        420,
+        1380
+       ]
+      ],
+      [
+       [
+        420,
+        1380
+       ]
+      ],
+      [
+       [
+        420,
+        1380
+       ]
+      ],
+      [
+       [
+        420,
+        1380
+       ]
+      ],
+      [
+       [
+        420,
+        1380
+       ]
+      ],
+      [
+       [
+        420,
+        1380
+       ]
+      ],
+      [
+       [
+        420,
+        1380
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6aed8906000000002203636d",
+     "label": "RedNote, a morning at Café Imperial"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6abd8200000000001b02d142",
+     "label": "RedNote, 7 tested places, 133 likes"
+    },
+    {
+     "url": "https://www.tiktok.com/@toniscaglione/video/7331659928169565486",
+     "label": "TikTok, must-try restaurants"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Na Poříčí 15",
+   "cuisine": "Desserts",
+   "tag": "RedNote pick",
+   "order": "Paris-Brest with nuts, coffee",
+   "buy": "Book at weekends.",
+   "photo": "146 Cafè modernista de l'Hotel Imperial.jpg",
+   "meal": "snack",
+   "level": 2,
+   "recs": 2,
+   "tiktok": 1
+  },
+  {
+   "id": "junmatcha",
+   "name": "Jun Matcha Bar",
+   "kind": "cafe",
+   "lat": 50.08091,
+   "lon": 14.42979,
+   "minutes": 30,
+   "why": "Hand-whisked matcha near Wenceslas Square.",
+   "hoursText": "Weekdays 9:00 to 19:00, weekends from 10:00",
+   "priceText": "$",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        540,
+        1080
+       ]
+      ],
+      [
+       [
+        540,
+        1080
+       ]
+      ],
+      [
+       [
+        540,
+        1080
+       ]
+      ],
+      [
+       [
+        540,
+        1080
+       ]
+      ],
+      [
+       [
+        540,
+        1080
+       ]
+      ],
+      [
+       [
+        540,
+        1080
+       ]
+      ],
+      [
+       [
+        540,
+        1080
+       ]
+      ]
+     ],
+     "on": "2026-12-31",
+     "last": 0
+    },
+    {
+     "week": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+     ],
+     "on": "2027-01-01",
+     "last": 0
+    },
+    {
+     "week": [
+      [
+       [
+        600,
+        1140
+       ]
+      ],
+      [
+       [
+        540,
+        1140
+       ]
+      ],
+      [
+       [
+        540,
+        1140
+       ]
+      ],
+      [
+       [
+        540,
+        1140
+       ]
+      ],
+      [
+       [
+        540,
+        1140
+       ]
+      ],
+      [
+       [
+        540,
+        1140
+       ]
+      ],
+      [
+       [
+        600,
+        1140
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6a130a5a0000000006037fe5",
+     "label": "RedNote, pretty and good, 92 likes"
+    },
+    {
+     "url": "https://www.tiktok.com/discover/melt-matcha-praha",
+     "label": "TikTok, matcha in Prague"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Opletalova 6",
+   "cuisine": "Matcha",
+   "tag": "RedNote pick",
+   "order": "Jasmine matcha or mango sticky rice matcha",
+   "photo": "Matcha Latte with Seasalt Cream.jpg",
+   "meal": "snack",
+   "level": 1,
+   "recs": 2,
+   "tiktok": 1
+  },
+  {
+   "id": "praguecastle",
+   "name": "Prague Castle",
+   "kind": "sight",
+   "lat": 50.0911,
+   "lon": 14.40162,
+   "minutes": 150,
+   "why": "St Vitus Cathedral, the old palace and Golden Lane on one ticket.",
+   "hoursText": "Buildings daily 9:00 to 17:00, grounds 6:00 to 22:00",
+   "priceText": "450 Kč",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ]
+     ],
+     "last": 60
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://prague.eu/en/objevujte/prague-castle-prazsky-hrad/",
+     "label": "Prague City Tourism"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6b02cbf5000000002b01b22e",
+     "label": "RedNote, six photo spots"
+    }
+   ],
+   "closed": [
+    "12-24"
+   ],
+   "night": false,
+   "buy": "Main circuit 450 Kč, valid for 2 days. The grounds are free.",
+   "tip": "The stained glass glows best after 14:00.",
+   "officialURL": "https://prague.eu/en/objevujte/prague-castle-prazsky-hrad/",
+   "fee": 450,
+   "classic": true
+  },
+  {
+   "id": "oldtownhall",
+   "name": "Old Town Hall Tower",
+   "kind": "sight",
+   "lat": 50.08709,
+   "lon": 14.42066,
+   "minutes": 50,
+   "why": "The tower above the Astronomical Clock, with red roofs all around.",
+   "hoursText": "Daily 9:00 to 20:00",
+   "priceText": "350 Kč",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        540,
+        960
+       ]
+      ],
+      [
+       [
+        540,
+        960
+       ]
+      ],
+      [
+       [
+        540,
+        960
+       ]
+      ],
+      [
+       [
+        540,
+        960
+       ]
+      ],
+      [
+       [
+        540,
+        960
+       ]
+      ],
+      [
+       [
+        540,
+        960
+       ]
+      ],
+      [
+       [
+        540,
+        960
+       ]
+      ]
+     ],
+     "on": "2026-12-31",
+     "last": 40
+    },
+    {
+     "week": [
+      [
+       [
+        660,
+        1200
+       ]
+      ],
+      [
+       [
+        660,
+        1200
+       ]
+      ],
+      [
+       [
+        660,
+        1200
+       ]
+      ],
+      [
+       [
+        660,
+        1200
+       ]
+      ],
+      [
+       [
+        660,
+        1200
+       ]
+      ],
+      [
+       [
+        660,
+        1200
+       ]
+      ],
+      [
+       [
+        660,
+        1200
+       ]
+      ]
+     ],
+     "on": "2027-01-01",
+     "last": 40
+    },
+    {
+     "week": [
+      [
+       [
+        540,
+        1200
+       ]
+      ],
+      [
+       [
+        540,
+        1200
+       ]
+      ],
+      [
+       [
+        540,
+        1200
+       ]
+      ],
+      [
+       [
+        540,
+        1200
+       ]
+      ],
+      [
+       [
+        540,
+        1200
+       ]
+      ],
+      [
+       [
+        540,
+        1200
+       ]
+      ],
+      [
+       [
+        540,
+        1200
+       ]
+      ]
+     ],
+     "last": 40
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6b02cbf5000000002b01b22e",
+     "label": "RedNote, six photo spots"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "buy": "350 Kč, plus 100 Kč for the lift. Half price in the first hour.",
+   "fee": 350,
+   "classic": true,
+   "subject": "oldtownsquare"
+  },
+  {
+   "id": "petrintower",
+   "name": "Petřín Tower",
+   "kind": "sight",
+   "lat": 50.08353,
+   "lon": 14.39508,
+   "minutes": 75,
+   "why": "A small Eiffel Tower on a hill. Go up before sunset and stay for the lights.",
+   "hoursText": "Daily 10:00 to 18:00 in winter",
+   "priceText": "250 Kč",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        600,
+        960
+       ]
+      ],
+      [
+       [
+        600,
+        960
+       ]
+      ],
+      [
+       [
+        600,
+        960
+       ]
+      ],
+      [
+       [
+        600,
+        960
+       ]
+      ],
+      [
+       [
+        600,
+        960
+       ]
+      ],
+      [
+       [
+        600,
+        960
+       ]
+      ],
+      [
+       [
+        600,
+        960
+       ]
+      ]
+     ],
+     "on": "2026-12-31",
+     "last": 30
+    },
+    {
+     "week": [
+      [
+       [
+        660,
+        1140
+       ]
+      ],
+      [
+       [
+        660,
+        1140
+       ]
+      ],
+      [
+       [
+        660,
+        1140
+       ]
+      ],
+      [
+       [
+        660,
+        1140
+       ]
+      ],
+      [
+       [
+        660,
+        1140
+       ]
+      ],
+      [
+       [
+        660,
+        1140
+       ]
+      ],
+      [
+       [
+        660,
+        1140
+       ]
+      ]
+     ],
+     "on": "2027-01-01",
+     "last": 30
+    },
+    {
+     "week": [
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ]
+     ],
+     "last": 30
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6b02cbf5000000002b01b22e",
+     "label": "RedNote, six photo spots"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6ab084f6000000001903278d",
+     "label": "RedNote, city walk photo spots, 516 likes"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "buy": "250 Kč by the stairs, plus 150 Kč for the lift. A 24 hour ticket covers the funicular.",
+   "fee": 250
+  },
+  {
+   "id": "jewishmuseum",
+   "name": "Jewish Museum, Pinkas Synagogue",
+   "kind": "sight",
+   "lat": 50.08923,
+   "lon": 14.41697,
+   "minutes": 100,
+   "why": "Five synagogues and the old cemetery. Start at Pinkas, with 80,000 names on its walls.",
+   "hoursText": "Sunday to Friday 9:00 to 16:30, closed Saturday",
+   "priceText": "600 Kč",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        540,
+        990
+       ]
+      ],
+      [
+       [
+        540,
+        990
+       ]
+      ],
+      [
+       [
+        540,
+        990
+       ]
+      ],
+      [
+       [
+        540,
+        990
+       ]
+      ],
+      [
+       [
+        540,
+        990
+       ]
+      ],
+      [
+       [
+        540,
+        990
+       ]
+      ],
+      []
+     ],
+     "last": 45
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Pinkas%20Synagogue%20Prague",
+     "label": "Google Maps"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "buy": "600 Kč, valid for 3 days. Closed on Jewish holidays.",
+   "fee": 600
+  },
+  {
+   "id": "klementinum",
+   "name": "Klementinum",
+   "kind": "sight",
+   "lat": 50.0866,
+   "lon": 14.41602,
+   "minutes": 55,
+   "why": "A Baroque library seen from its doorway, then the roofs from the Astronomical Tower.",
+   "hoursText": "Guided tours daily from 9:00",
+   "priceText": "380 Kč",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ]
+     ],
+     "last": 60
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.prague-trip.com/things-to-do/klementinum/",
+     "label": "Prague Trip guide"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "buy": "By guided tour only, 380 Kč. Book a time. The first two tours are half price.",
+   "fee": 380,
+   "tag": "Second visit"
+  },
+  {
+   "id": "strahov",
+   "name": "Strahov Library",
+   "kind": "sight",
+   "lat": 50.08635,
+   "lon": 14.3887,
+   "minutes": 45,
+   "why": "Two painted library halls above the city, next to a monastery brewery.",
+   "hoursText": "Daily 9:00 to 17:00",
+   "priceText": "220 Kč",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ]
+     ],
+     "last": 30
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.cestujzababku.cz/en/prague-3-days/",
+     "label": "Local’s 3 day guide"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "buy": "220 Kč. You look in from the door and do not walk through the halls.",
+   "fee": 220,
+   "tag": "Second visit"
+  },
+  {
+   "id": "charlesbridge",
+   "name": "Charles Bridge",
+   "kind": "photo",
+   "lat": 50.08648,
+   "lon": 14.41144,
+   "minutes": 35,
+   "why": "Thirty statues, the castle behind, and Prague’s most copied photo.",
+   "hoursText": "Always open",
+   "priceText": "Free",
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6b1d12660000000014020b6a",
+     "label": "RedNote, viral bridge spot"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6ab084f6000000001903278d",
+     "label": "RedNote, city walk photo spots, 516 likes"
+    }
+   ],
+   "closed": [],
+   "light": "early",
+   "night": true,
+   "stand": "Halfway across, by the Lamentation statue. Look for the short line.",
+   "tip": "Before 8:00 you nearly have it to yourself.",
+   "fee": 0,
+   "classic": true
+  },
+  {
+   "id": "oldtownsq",
+   "name": "Old Town Square",
+   "kind": "photo",
+   "lat": 50.08747,
+   "lon": 14.42076,
+   "minutes": 30,
+   "why": "The Týn Church, pastel houses and the Astronomical Clock.",
+   "hoursText": "Always open",
+   "priceText": "Free",
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6b1d12660000000014020b6a",
+     "label": "RedNote, viral bridge spot"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6b02cbf5000000002b01b22e",
+     "label": "RedNote, six photo spots"
+    }
+   ],
+   "closed": [],
+   "night": true,
+   "stand": "On the small platform by the market, with the church and the tree in one frame.",
+   "tip": "Avoid the full hour, when the crowd gathers under the clock.",
+   "fee": 0,
+   "classic": true,
+   "subject": "oldtownsquare"
+  },
+  {
+   "id": "uprince",
+   "name": "Terasa U Prince",
+   "kind": "photo",
+   "lat": 50.08644,
+   "lon": 14.42011,
+   "minutes": 45,
+   "why": "The rooftop that looks straight at the clock tower and the Týn spires.",
+   "hoursText": "Daily 9:00 to 23:30",
+   "priceText": "A drink, about 130 Kč",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        540,
+        1410
+       ]
+      ],
+      [
+       [
+        540,
+        1410
+       ]
+      ],
+      [
+       [
+        540,
+        1410
+       ]
+      ],
+      [
+       [
+        540,
+        1410
+       ]
+      ],
+      [
+       [
+        540,
+        1410
+       ]
+      ],
+      [
+       [
+        540,
+        1410
+       ]
+      ],
+      [
+       [
+        540,
+        1410
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6b02cbf5000000002b01b22e",
+     "label": "RedNote, six photo spots"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6958dc1d000000001d03bb36",
+     "label": "RedNote, best view of 100 spires"
+    }
+   ],
+   "closed": [],
+   "night": true,
+   "stand": "The corner of the terrace facing the tower.",
+   "tip": "You need to order. Come at 9:00 or 11:00 for the corner table.",
+   "fee": 130,
+   "subject": "oldtownsquare",
+   "address": "Staroměstské náměstí 29, 5th floor"
+  },
+  {
+   "id": "tramstop",
+   "name": "Malá Strana tram shot",
+   "kind": "photo",
+   "lat": 50.08526,
+   "lon": 14.40417,
+   "minutes": 25,
+   "why": "An old red tram coming down the street with St Nicholas behind it.",
+   "hoursText": "Always open",
+   "priceText": "Free",
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6a38e7fd000000001102dcac",
+     "label": "RedNote, tram photo spot, 152 likes"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "stand": "On the pavement by the Ministry of Education. Use the longest lens you have.",
+   "tip": "Wait for line 22 or 42, which still run the old trams.",
+   "fee": 0,
+   "address": "Karmelitská 5"
+  },
+  {
+   "id": "letna",
+   "name": "Letná viewpoint",
+   "kind": "photo",
+   "lat": 50.09355,
+   "lon": 14.41269,
+   "minutes": 35,
+   "why": "All the bridges of the Vltava lined up below you.",
+   "hoursText": "Always open",
+   "priceText": "Free",
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6ab084f6000000001903278d",
+     "label": "RedNote, city walk photo spots, 516 likes"
+    }
+   ],
+   "closed": [],
+   "light": "late",
+   "night": true,
+   "stand": "At the railing next to Hanavský Pavilion.",
+   "tip": "Blue hour is the best time, when the bridges light up.",
+   "fee": 0
+  },
+  {
+   "id": "lennonwall",
+   "name": "Lennon Wall",
+   "kind": "photo",
+   "lat": 50.08625,
+   "lon": 14.40679,
+   "minutes": 15,
+   "why": "A wall that is painted over and over again.",
+   "hoursText": "Always open",
+   "priceText": "Free",
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6ab084f6000000001903278d",
+     "label": "RedNote, city walk photo spots, 516 likes"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "stand": "Close to the wall, so the colours fill the frame.",
+   "tip": "Early morning is calm.",
+   "fee": 0,
+   "classic": true
+  },
+  {
+   "id": "dancinghouse",
+   "name": "Dancing House",
+   "kind": "photo",
+   "lat": 50.0754,
+   "lon": 14.41418,
+   "minutes": 15,
+   "why": "Two towers by Frank Gehry and Vlado Milunić that seem to dance.",
+   "hoursText": "Always open",
+   "priceText": "Free",
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6ab084f6000000001903278d",
+     "label": "RedNote, city walk photo spots, 516 likes"
+    }
+   ],
+   "closed": [],
+   "night": true,
+   "stand": "Across the street, with the river behind you.",
+   "tip": "(A)VOID Café is a few steps away on the riverbank.",
+   "fee": 0,
+   "classic": true
+  },
+  {
+   "id": "kafkahead",
+   "name": "Rotating Head of Franz Kafka",
+   "kind": "photo",
+   "lat": 50.08168,
+   "lon": 14.42083,
+   "minutes": 20,
+   "why": "A mirrored steel face that turns in 42 layers.",
+   "hoursText": "Monday to Saturday 8:00 to 23:00, Sunday from 9:00",
+   "priceText": "Free",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        540,
+        1380
+       ]
+      ],
+      [
+       [
+        480,
+        1380
+       ]
+      ],
+      [
+       [
+        480,
+        1380
+       ]
+      ],
+      [
+       [
+        480,
+        1380
+       ]
+      ],
+      [
+       [
+        480,
+        1380
+       ]
+      ],
+      [
+       [
+        480,
+        1380
+       ]
+      ],
+      [
+       [
+        480,
+        1380
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6b1d12660000000014020b6a",
+     "label": "RedNote, viral bridge spot"
+    }
+   ],
+   "closed": [],
+   "night": true,
+   "stand": "In front, low, so the layers reflect the sky.",
+   "tip": "It moves on the hour for about 15 minutes. Café Louvre is around the corner.",
+   "fee": 0
+  },
+  {
+   "id": "blackmadonna",
+   "name": "House of the Black Madonna",
+   "kind": "photo",
+   "lat": 50.08706,
+   "lon": 14.4255,
+   "minutes": 20,
+   "why": "A Cubist staircase that looks like a light bulb from the top.",
+   "hoursText": "Tuesday to Sunday 10:00 to 18:00, closed Monday",
+   "priceText": "Free",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6ab084f6000000001903278d",
+     "label": "RedNote, city walk photo spots, 516 likes"
+    }
+   ],
+   "closed": [],
+   "night": true,
+   "stand": "Go up to the top floor and shoot straight down.",
+   "tip": "The museum is separate. There is a café on the first floor.",
+   "fee": 0,
+   "tag": "Second visit",
+   "address": "Ovocný trh 19"
+  },
+  {
+   "id": "vysehrad",
+   "name": "Vyšehrad",
+   "kind": "photo",
+   "lat": 50.06443,
+   "lon": 14.41789,
+   "minutes": 50,
+   "why": "A quiet fortress above the river, with twin spires and long walls to walk.",
+   "hoursText": "Always open",
+   "priceText": "Free",
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6ab084f6000000001903278d",
+     "label": "RedNote, city walk photo spots, 516 likes"
+    }
+   ],
+   "closed": [],
+   "light": "late",
+   "night": false,
+   "stand": "On the south-west wall, with the river bending behind you.",
+   "tip": "Far fewer people than at the castle.",
+   "fee": 0,
+   "tag": "Second visit"
+  }
+ ],
+ "text": {
+  "zh-Hant": {
+   "ui": {
+    "Paris": "巴黎",
+    "Plan": "行程",
+    "Places": "地點",
+    "Tickets": "票券",
+    "Photo": "拍照",
+    "Sights": "景點",
+    "Food": "美食",
+    "Photo spots": "拍照點",
+    "All": "全部",
+    "Type": "類型",
+    "Free": "免費",
+    "Options": "選項",
+    "Close": "關閉",
+    "Done": "完成",
+    "Your day in %@": "你的%@一日",
+    "%@ h": "%@ 小時",
+    "%@ to %@": "%@ 至 %@",
+    "%@ hours": "%@ 小時",
+    "One hour less": "少一小時",
+    "One hour more": "多一小時",
+    "Add where you stay": "加入你的住宿",
+    "Hotel or address, to start and end your route": "飯店或地址，作為路線起點和終點",
+    "Your route starts and ends here": "路線從這裡出發，也回到這裡",
+    "Not used, starting from %@": "未使用，目前從%@出發",
+    "Nothing fits yet": "目前排不進任何地點",
+    "%@ stops": "%@ 站",
+    "%@ min walking, %@ rides": "步行 %@ 分鐘，搭車 %@ 趟",
+    "Add an hour, or turn on more types of place in Options.": "增加一小時，或在選項中開啟更多類型。",
+    "Checking travel times with Apple Maps": "正在向 Apple 地圖查詢交通時間",
+    "Travel times from Apple Maps for this day": "交通時間為 Apple 地圖當天的查詢結果",
+    "Some travel times are estimates": "部分交通時間為估算",
+    "Remove from this day": "從這天移除",
+    "%@ min": "%@ 分鐘",
+    "%@. Order: %@": "%@，必點：%@",
+    "%@, photos": "%@，拍照",
+    "%@, free entry": "%@，免費入場",
+    "%@, %@ entry": "%@，門票 %@",
+    "Left out": "排不進的地點",
+    "Drop": "移除",
+    "Closed on this day": "當天公休",
+    "Closed during these hours": "這段時間沒有營業",
+    "Does not fit in %@ hours": "%@ 小時內排不進去",
+    "When": "時間",
+    "Day": "日期",
+    "Start at": "開始時間",
+    "Start from": "出發地",
+    "My stay": "我的住宿",
+    "your stay": "你的住宿",
+    "First stop": "第一站",
+    "Gare du Nord": "巴黎北站",
+    "Châtelet": "夏特雷",
+    "Opéra": "歌劇院",
+    "Montparnasse": "蒙帕納斯",
+    "Bastille": "巴士底",
+    "Trocadéro": "特羅卡德羅",
+    "Where you stay": "住宿地點",
+    "Add": "加入",
+    "Fill the day with": "想安排",
+    "Restaurants up to": "餐廳價位上限",
+    "Ticket prices for": "票價身分",
+    "Visitor": "旅客",
+    "EEA resident": "歐洲經濟區居民",
+    "EU, under 26": "歐盟，未滿 26 歲",
+    "From outside Europe": "歐洲以外",
+    "Clear my picks and removals": "清除我的選擇與移除",
+    "Language": "語言",
+    "Transit %@ min": "大眾運輸 %@ 分鐘",
+    "Transit, about %@ min": "大眾運輸，約 %@ 分鐘",
+    "Walk %@ min": "步行 %@ 分鐘",
+    "Walk, about %@ min": "步行，約 %@ 分鐘",
+    " from %@": "，從%@出發",
+    " back to %@": "，回到%@",
+    "Any cuisine": "所有菜系",
+    "Cuisine": "菜系",
+    "French": "法國菜",
+    "Spanish": "西班牙菜",
+    "Italian": "義大利菜",
+    "Vietnamese": "越南菜",
+    "Classic": "經典老店",
+    "For the view": "看景首選",
+    "RedNote pick": "小紅書推薦",
+    ". ": "。",
+    ", ": "，",
+    "Add %@ to my picks": "把%@加入我的選擇",
+    "Remove %@ from my picks": "把%@移出我的選擇",
+    "Recommendations from RedNote and TikTok. Hours and prices checked %@.": "推薦來自小紅書與 TikTok。營業時間和價格查核於 %@。",
+    "Order": "必點",
+    "Why": "為什麼",
+    "Stand": "站位",
+    "Tip": "訣竅",
+    "Hours": "時間",
+    "Price": "價格",
+    "Note": "備註",
+    "Buy": "購票",
+    "Where": "地址",
+    "Remove from my picks": "移出我的選擇",
+    "Add to my day": "加入行程",
+    "Official hours and tickets": "官方時間與購票",
+    "Recommended in": "推薦來源",
+    "Hours and prices checked %@.": "營業時間和價格查核於 %@。",
+    "The street outside": "門口街景",
+    "Street view of %@": "%@的街景",
+    "Street view from Apple Maps": "Apple 地圖街景",
+    "Example of the dish, not taken at this restaurant.": "餐點示意照片，並非在這家餐廳拍攝。",
+    "Photo: %@, %@, Wikimedia Commons": "照片：%@，%@，Wikimedia Commons",
+    "Always open": "全天開放",
+    "Open now, until %@": "營業中，至 %@",
+    "Open now, last entry %@": "開放中，最後入場 %@",
+    "Last entry has passed, closes %@": "已過最後入場時間，%@ 關閉",
+    "Closed now, opens %@": "目前休息，%@ 開門",
+    "Closed now, opens %@ %@": "目前休息，%@ %@ 開門",
+    "tomorrow": "明天",
+    "Check the official site": "請查看官網",
+    "You can walk all of it": "全程步行就可以",
+    "Buy a day pass": "買一日票",
+    "Buy 1 single ticket": "買 1 張單程票",
+    "Buy %@ single tickets": "買 %@ 張單程票",
+    "It saves %@ over single tickets.": "比單程票省 %@。",
+    "It saves %@ over a day pass.": "比一日票省 %@。",
+    "Metro rides": "搭車趟數",
+    "Your route needs %@": "你的路線需要 %@ 趟",
+    "One ride less": "少一趟",
+    "One ride more": "多一趟",
+    "Single tickets": "單程票",
+    "%@ a ride, metro, train or RER": "每趟 %@，地鐵、火車或 RER",
+    "Navigo day pass": "Navigo 一日票",
+    "All zones, not valid to airports": "全區適用，不含機場",
+    "Paris Visite, 1 day": "Paris Visite 一日券",
+    "Airports included": "包含機場",
+    "From the airport you need a separate %@ ticket.": "從機場出發要另買 %@ 的車票。",
+    "Entry price: %@": "門票價格：%@",
+    "Total": "合計",
+    "Adult fares for %@, Île-de-France Mobilités. Checked %@.": "%@ 年成人票價，Île-de-France Mobilités。查核於 %@。",
+    "No match. Try the street address.": "找不到，請改用街道地址。",
+    "Search is not available. Check your connection.": "無法搜尋，請檢查網路。",
+    "Could not find that place. Try another result.": "找不到這個地點，請選其他結果。",
+    "That address is outside the %@ area.": "這個地址不在%@地區。",
+    "Hotel name or address": "飯店名稱或地址",
+    "Your route starts and ends here. The address is saved on this iPhone.": "路線會從這裡出發並回到這裡。地址只存在這支 iPhone。",
+    "Saved": "已儲存",
+    "Remove": "移除",
+    "RedNote, 8 tower spots, 428 likes": "小紅書，8 個鐵塔機位，428 讚",
+    "RedNote, 6 tower spots": "小紅書，6 個鐵塔機位",
+    "TikTok, 13 tower spots": "TikTok，13 個鐵塔機位",
+    "TikTok, 5 best spots, 33K likes": "TikTok，5 個最佳機位，3.3 萬讚",
+    "RedNote, tested in 2026": "小紅書，2026 年實測",
+    "RedNote, 11 street shots": "小紅書，11 個街拍點",
+    "TikTok, how to find it": "TikTok，怎麼找到這裡",
+    "RedNote, Notre-Dame angle, 282 likes": "小紅書，聖母院角度，282 讚",
+    "RedNote, photo list, 1,330 likes": "小紅書，拍照清單，1,330 讚",
+    "TikTok, #saintechapelle": "TikTok，#saintechapelle",
+    "TikTok, hidden ballroom": "TikTok，隱藏的宴會廳",
+    "RedNote, half a day in the Marais": "小紅書，瑪黑區半日",
+    "TikTok, 398K likes": "TikTok，39.8 萬讚",
+    "TikTok, best tower view": "TikTok，最佳鐵塔景觀",
+    "TikTok, 281K likes": "TikTok，28.1 萬讚",
+    "RedNote, 5 favourites, 1,120 likes": "小紅書，5 家最愛，1,120 讚",
+    "TikTok, 860 likes": "TikTok，860 讚",
+    "RedNote, 991 likes": "小紅書，991 讚",
+    "TikTok, the story": "TikTok，店的故事",
+    "Open %@ in a map app": "用地圖 App 開啟%@",
+    "Opens directions in a map app": "用地圖 App 開啟路線",
+    "Cafés": "咖啡甜點",
+    "Coffee, desserts, matcha": "咖啡、甜點、抹茶",
+    "All kinds": "全部種類",
+    "Coffee": "咖啡",
+    "Desserts": "甜點",
+    "Matcha": "抹茶",
+    "TikTok viral": "TikTok 爆紅",
+    "TikTok, 1.8M likes": "TikTok，180 萬讚",
+    "TikTok, 43.3K likes": "TikTok，4.3 萬讚",
+    "TikTok, 81.9K likes": "TikTok，8.2 萬讚",
+    "TikTok, 11.1K likes": "TikTok，1.1 萬讚",
+    "RedNote, eating in the Marais": "小紅書，瑪黑區逛吃",
+    "RedNote, bread and dessert list": "小紅書，麵包甜品清單",
+    "RedNote, café to work in": "小紅書，適合辦公的咖啡店",
+    "TikTok, 25.1K likes": "TikTok，2.5 萬讚",
+    "TikTok, 11.9K likes": "TikTok，1.2 萬讚",
+    "TikTok, 7,446 likes": "TikTok，7,446 讚",
+    "TikTok, new matcha spot": "TikTok，抹茶新店",
+    "TikTok, Kura-ge videos": "TikTok，Kura-ge 影片",
+    "TikTok, 4 matcha addresses": "TikTok，4 家抹茶店",
+    "Where are you going?": "想去哪裡？",
+    "Country or city": "國家或城市",
+    "France": "法國",
+    "Cities": "城市",
+    "%@ places to eat, see and photograph": "%@ 個美食、景點和拍照點",
+    "More cities are on the way.": "更多城市準備中。",
+    "This place is not in the app yet.": "App 還沒有這個地方。",
+    "Now": "現在",
+    "Tomorrow": "明天",
+    "Other day": "其他日期",
+    "Leave at": "出發時間",
+    "Little is open at this hour. Choose Tomorrow or another day above.": "這個時間營業的地方很少，請在上方改選明天或其他日期。",
+    "Malatang": "麻辣燙",
+    "Hotpot": "中式火鍋",
+    "Chinese": "中餐",
+    "Korean": "韓國菜",
+    "Japanese": "日本菜",
+    "TikTok, 54.7K likes": "TikTok，5.5 萬讚",
+    "World Journal, the queue story": "世界日報，排隊報導",
+    "TikTok, 31.1K likes, invited visit": "TikTok，3.1 萬讚，受邀體驗",
+    "Play in Paris, full review": "巴黎好好玩，探店文",
+    "TikTok, 3,211 likes, invited visit": "TikTok，3,211 讚，受邀體驗",
+    "RedNote, hotpot of my life": "小紅書，我的人生火鍋",
+    "TikTok, Qianxi": "TikTok，淺喜官方",
+    "TikTok, 37.9K likes": "TikTok，3.8 萬讚",
+    "TikTok, 12.1K likes": "TikTok，1.2 萬讚",
+    "RedNote, real Sichuan food": "小紅書，正宗川菜",
+    "RedNote, please never close": "小紅書，求你一直開下去",
+    "TikTok, 18.1K likes": "TikTok，1.8 萬讚",
+    "TikTok, one of the best in Paris": "TikTok，巴黎最好的韓烤之一",
+    "TikTok, 42.4K likes, paid post": "TikTok，4.2 萬讚，業配",
+    "TikTok, real udon": "TikTok，道地烏龍麵",
+    "TikTok, best ramen in Paris": "TikTok，巴黎最好吃的拉麵",
+    "TikTok, from Kyoto": "TikTok，來自京都",
+    "Le Bonbon, Korean picks": "Le Bonbon，韓國餐廳推薦",
+    "Good to know that day": "當天要注意",
+    "Trending now": "現在正紅",
+    "What to eat": "想吃什麼",
+    "Anything": "都可以",
+    "Your choices go into the route first. If none is open nearby, you get another restaurant.": "路線會優先排你選的菜系。附近都沒開的話，會改排其他餐廳。",
+    "Last update %@.": "最近更新：%@。",
+    "Food shop": "食品店",
+    "Vanity Teen, the TikTok obsession": "Vanity Teen，TikTok 爆紅報導",
+    "Irish Times, the viral butter shop": "愛爾蘭時報，爆紅奶油店",
+    "Live search": "即時搜尋",
+    "Claude API key": "Claude API key",
+    "Key saved on this iPhone": "Key 已存在這支 iPhone",
+    "Remove the key": "移除 key",
+    "Save the key": "儲存 key",
+    "When you open the app, Claude searches the web for news and trending places, at most once every 6 hours. Anthropic charges your account for each search.": "打開 App 時，Claude 會上網查消息和熱門店，最多每 6 小時一次。每次搜尋由 Anthropic 向你的帳號收費。",
+    "Search now": "立即搜尋",
+    "Searching, this can take a few minutes": "搜尋中，可能要幾分鐘",
+    "Last search": "上次搜尋",
+    "Estimated cost": "估計費用",
+    "Found %@ news items and %@ new places.": "找到 %@ 則消息、%@ 家新店。",
+    "Looking for what is new in %@": "正在查%@的最新消息",
+    "No connection. Try again later.": "沒有連線，請稍後再試。",
+    "Claude did not accept this key.": "Claude 不接受這個 key。",
+    "Claude could not search: %@": "Claude 無法搜尋：%@",
+    "The search did not finish. Try again.": "搜尋沒有完成，請再試一次。",
+    "Rosa, 3 Big Ben spots": "Rosa 遊記，大笨鐘 3 機位",
+    "Jasmine Alley, 50 London spots": "Jasmine Alley，倫敦 50 個機位",
+    "Dealmoon, 7 Big Ben spots": "北美省錢快報，大笨鐘 7 機位",
+    "RedNote, quiet Big Ben spot": "小紅書，大笨鐘絕佳機位",
+    "RedNote, London in a day route": "小紅書，一天拍遍倫敦",
+    "RedNote, bridge and river angles": "小紅書，塔橋與河岸機位",
+    "Flytographer, 10 London spots": "Flytographer，倫敦 10 個機位",
+    "London Travel Geek, Tower guide": "London Travel Geek，倫敦塔指南",
+    "England Tourism, prices and closures": "England Tourism，票價與休館",
+    "NetEase, 8 classic London spots": "網易，倫敦 8 個經典機位",
+    "Waystop, New Year opening times": "Waystop，元旦開放時間",
+    "RedNote, level 3 view of St Paul’s": "小紅書，三樓拍聖保羅",
+    "Plotline, London on TikTok": "Plotline，TikTok 倫敦餐廳",
+    "GeoTok, saved from TikTok": "GeoTok，TikTok 收藏榜",
+    "RedNote, what to eat in London": "小紅書，在倫敦吃什麼",
+    "TikTok, queue times": "TikTok，排隊時間",
+    "GeoTok, new on TikTok": "GeoTok，TikTok 新上榜",
+    "RedNote, worth a second visit": "小紅書，二刷也值得",
+    "Wanderlust Annie, 20 London restaurants": "Wanderlust Annie，倫敦 20 家餐廳",
+    "RedNote, 5 best Chinese": "小紅書，最滿意的 5 家中餐",
+    "RedNote, take your parents here": "小紅書，爸媽來必吃中餐",
+    "RedNote, Chinatown guide": "小紅書，中國城攻略",
+    "TikTok, 620 likes": "TikTok，620 讚",
+    "TikTok, 208 likes": "TikTok，208 讚",
+    "London Travel Geek, best hotpot": "London Travel Geek，倫敦火鍋推薦",
+    "TikTok, 10.3K likes": "TikTok，1 萬讚",
+    "TikTok, 1,004 likes": "TikTok，1,004 讚",
+    "TikTok, up to 18.2K likes": "TikTok，最高 1.8 萬讚",
+    "TikTok, 1,307 likes": "TikTok，1,307 讚",
+    "TikTok, Onsu videos": "TikTok，Onsu 影片",
+    "TikTok, Chinatown desserts": "TikTok，中國城甜點",
+    "TikTok, matcha mochi bun": "TikTok，抹茶麻糬包",
+    "TikTok, Moko videos": "TikTok，Moko 影片",
+    "London": "倫敦",
+    "United Kingdom": "英國",
+    "King’s Cross": "國王十字",
+    "Victoria": "維多利亞",
+    "Paddington": "帕丁頓",
+    "Piccadilly Circus": "皮卡迪利圓環",
+    "Waterloo": "滑鐵盧",
+    "Liverpool Street": "利物浦街",
+    "Indian": "印度菜",
+    "Steak": "牛排",
+    "Thai": "泰國菜",
+    "Seafood": "海鮮",
+    "British": "英國菜",
+    "Just tap your bank card": "直接刷感應信用卡",
+    "You pay at most %@ a day in zones 1 and 2. Use the same card or phone all day.": "1、2 區一天最多扣 %@。整天要用同一張卡或同一支手機。",
+    "Tube rides": "搭車趟數",
+    "Contactless": "感應支付",
+    "%@ a ride at peak in zone 1. Buses are cheaper.": "1 區尖峰每趟 %@，公車更便宜。",
+    "Paper tickets": "紙本票",
+    "%@ each, never worth it": "每張 %@，不划算",
+    "From Heathrow to zone 1, tap the same card: %@ on the Tube.": "希斯洛機場搭地鐵到 1 區，刷同一張卡：%@。",
+    "Entry price, adult": "成人門票",
+    "Adult fares for %@, Transport for London. Checked %@.": "%@ 年成人票價，倫敦交通局。查核日期 %@。",
+    "RedNote, fourth visit, 455 likes": "小紅書，四刷的牛排，455 讚",
+    "RedNote, 4 London favourites, 860 likes": "小紅書，倫敦篇 4 家，860 讚",
+    "RedNote, two weeks with mum, 1,485 likes": "小紅書，帶媽媽吃兩週，1,485 讚",
+    "RedNote, missed after 5 years, 643 likes": "小紅書，五年留子會想念的店，643 讚",
+    "RedNote, London hotpot ranking": "小紅書，吃遍倫敦火鍋",
+    "RedNote, 9 places, 129 likes": "小紅書，9 家餐廳，129 讚",
+    "RedNote, good and affordable, 444 likes": "小紅書，平價不踩雷，444 讚",
+    "RedNote, Chinese food in London": "小紅書，倫敦中餐分享",
+    "RedNote, which Chinese place 5 times, 406 comments": "小紅書，去過 5 次以上的中餐，406 則留言",
+    "RedNote, 11 must-eats, 825 likes": "小紅書，必吃榜 11 家，825 讚",
+    "RedNote, back many times, 72 likes": "小紅書，百吃不厭，72 讚",
+    "RedNote, 10 Chinese places in Holborn, 67 likes": "小紅書，Holborn 10 家中餐，67 讚",
+    "RedNote, six dishes for four, 400 likes": "小紅書，四人六道菜，400 讚",
+    "RedNote, the wide choice": "小紅書，選料最多",
+    "RedNote, number one malatang, 758 likes": "小紅書，心中第一的麻辣燙，758 讚",
+    "RedNote, 9 picks for students": "小紅書，留學生 9 家推薦",
+    "RedNote, Korean food compared, 80 likes": "小紅書，韓餐測評合集，80 讚",
+    "RedNote, the famous one in Marylebone, 600 likes": "小紅書，爆火日料名不虛傳，600 讚",
+    "RedNote, wagyu sandwich, 305 likes": "小紅書，和牛三明治，305 讚",
+    "RedNote, 7 snacks to go back for, 229 likes": "小紅書，反覆去吃的 7 家，229 讚",
+    "RedNote, 7 Japanese places": "小紅書，7 家日料",
+    "RedNote, eating alone, 477 likes": "小紅書，一人食合集，477 讚",
+    "RedNote, food and coffee guide, 113 likes": "小紅書，餐酒咖攻略，113 讚",
+    "RedNote, what to eat besides Chinese, 428 likes": "小紅書，不吃中餐吃什麼，428 讚",
+    "RedNote, honey butter toast, 1,211 likes": "小紅書，蜂蜜黃油吐司，1,211 讚",
+    "RedNote, desserts to buy again, 1,194 likes": "小紅書，無限回購甜品，1,194 讚",
+    "RedNote, third visit, 412 likes": "小紅書，三刷超全測評，412 讚",
+    "RedNote, must-buy bread list, 112 likes": "小紅書，麵包必買榜，112 讚",
+    "RedNote, 5 coffee shops, 67 likes": "小紅書，五家咖啡店，67 讚",
+    "RedNote, 4 cafés": "小紅書，4 家咖啡館",
+    "RedNote, cafés worth a trip, 238 likes": "小紅書，最值得去的咖啡甜點店，238 讚",
+    "RedNote, 8 dessert shops, by an agency": "小紅書，8 家甜品店（留學簽證機構帳號）",
+    "RedNote, the two best matcha shops, 92 likes": "小紅書，抹茶無敵手兩家，92 讚",
+    "RedNote, 45 matcha shops, 518 likes": "小紅書，45 家抹茶地圖，518 讚",
+    "RedNote, matcha map, 66 likes": "小紅書，倫敦抹茶地圖，66 讚",
+    "Recommended by %@ people on RedNote": "小紅書 %@ 人推薦",
+    "TikTok, 826 likes": "TikTok，826 讚",
+    "TikTok, is the queue worth it": "TikTok，值不值得排隊",
+    "TikTok, queue tips": "TikTok，排隊方法",
+    "TikTok, 13.6K likes": "TikTok，1.36 萬讚",
+    "TikTok, 2,852 likes": "TikTok，2,852 讚",
+    "RedNote, Chinatown routine, 215 likes": "小紅書，中國城固定吃的店，215 讚",
+    "TikTok, an honest try": "TikTok，實吃心得",
+    "TikTok, 6,502 likes": "TikTok，6,502 讚",
+    "TikTok, a regular’s order": "TikTok，常客點什麼",
+    "TikTok, everything was good": "TikTok，每樣都好吃",
+    "Recommended by %@ people on TikTok": "TikTok %@ 人推薦",
+    "Recommended by %@ people on RedNote and %@ on TikTok": "小紅書 %@ 人、TikTok %@ 人推薦",
+    "Persian": "波斯菜",
+    "TikTok, the fish market room": "TikTok，魚市場場景",
+    "RedNote, 12 Asian places, 400 likes": "小紅書，12 家亞洲餐，400 讚",
+    "RedNote, 7 places in Paris, 1,115 likes": "小紅書，在巴黎吃的 7 家，1,115 讚",
+    "RedNote, 11 places, 1,173 likes": "小紅書，11 家合集，1,173 讚",
+    "TikTok, 8,949 likes": "TikTok，8,949 讚",
+    "TikTok, the full order with prices": "TikTok，完整點單和價格",
+    "RedNote, my favourite Korean food": "小紅書，巴黎的摯愛韓餐",
+    "RedNote, with the bill, 769 likes": "小紅書，附帳單，769 讚",
+    "RedNote, nine dishes ranked, 275 likes": "小紅書，九道菜排名，275 讚",
+    "RedNote, Chinese food I keep, 99 likes": "小紅書，留子自存中餐，99 讚",
+    "RedNote, Chinese food guide": "小紅書，巴黎中餐攻略",
+    "RedNote, my Paris guide": "小紅書，我的巴黎餐廳 Guide",
+    "RedNote, second trip, 498 likes": "小紅書，二刷巴黎，498 讚",
+    "RedNote, tested in Paris, 994 likes": "小紅書，巴黎親測，994 讚",
+    "RedNote, best croissants, 361 likes": "小紅書，好吃可頌總結，361 讚",
+    "TikTok, ranked first of 8 bakeries": "TikTok，8 家麵包店排第一",
+    "TikTok, 39.1K likes": "TikTok，3.9 萬讚",
+    "TikTok, 23.3K likes": "TikTok，2.3 萬讚",
+    "TikTok, worth the hype": "TikTok，名符其實",
+    "RedNote, matcha specialists, 155 likes": "小紅書，抹茶專門店，155 讚",
+    "TikTok, best matcha in Paris": "TikTok，巴黎最好的抹茶",
+    "TikTok, a first hotpot": "TikTok，第一次吃火鍋",
+    "TikTok, a hotpot palace": "TikTok，像宮殿的火鍋",
+    "TikTok, new in Montparnasse": "TikTok，蒙帕納斯新店",
+    "Official site": "官方網站",
+    "Google Maps": "Google 地圖",
+    "Second visit": "適合第二次來",
+    "Food picks from RedNote and TikTok. Hours and prices checked %@.": "美食推薦來自小紅書和 TikTok。營業時間和價格查證於 %@。",
+    "I have been to %@ before": "我來過%@",
+    "Skips the classics and everything you have been to": "跳過經典景點和你去過的地方",
+    "The classics are included": "會排進經典景點",
+    "Places I have been to": "我去過的地方",
+    "Tick what you have done. It will not come back in your route, unless you add it yourself.": "勾選去過的地方，之後不會再排進路線，除非你自己加回來。",
+    "I have been here": "我去過了",
+    "Not been here yet": "還沒去過",
+    "Been there": "去過了",
+    "Been there, show me something new": "去過了，換新的",
+    "I did this day, do not repeat it": "這天走完了，之後不要再排",
+    "Marked %@ places as done": "已標記 %@ 個地方",
+    "Undo": "復原",
+    "Clear all": "全部清除",
+    "%@ places": "%@ 個地方",
+    "RedNote, four days solo, 293 likes": "小紅書，獨旅四天吃過的，293 讚",
+    "RedNote, how to walk in": "小紅書，免預約攻略",
+    "TikTok, best pork knuckle in Prague": "TikTok，布拉格最好吃的豬肘",
+    "RedNote, for meat lovers": "小紅書，肉食腦袋直接衝",
+    "RedNote, Prague food diary, 329 likes": "小紅書，布拉格美食紀錄，329 讚",
+    "RedNote, 48 hours of eating": "小紅書，48 小時紅黑榜",
+    "TikTok, Eater’s four meals in Prague": "TikTok，Eater 的布拉格四餐",
+    "TikTok, where to eat Czech food": "TikTok，哪裡吃捷克菜",
+    "TikTok, best sandwich in Prague?": "TikTok，布拉格最好吃的三明治？",
+    "TikTok, where to get tartare": "TikTok，去哪吃韃靼牛肉",
+    "RedNote, viral places tested": "小紅書，網紅餐廳實測",
+    "TikTok, lunch in the Old Town": "TikTok，老城午餐",
+    "TikTok, one day in Prague": "TikTok，布拉格一日",
+    "RedNote, Prague food list": "小紅書，布拉格美食合集",
+    "TikTok, best restaurants in Prague": "TikTok，布拉格最佳餐廳",
+    "RedNote, Prague food": "小紅書，布拉格食物篇",
+    "RedNote, Korean food in Prague": "小紅書，布拉格韓料",
+    "RedNote, Chinese food in Prague 8": "小紅書，中餐推薦川王府 8 區",
+    "RedNote, two days in a row, 72 likes": "小紅書，連吃兩天，72 讚",
+    "RedNote, good places, 100 likes": "小紅書，好吃餐廳，100 讚",
+    "RedNote, noodles that make you smile, 467 likes": "小紅書，吃上這口麵也會笑，467 讚",
+    "RedNote, second time in Prague": "小紅書，第二次來布拉格",
+    "RedNote, eating in Prague 1.0": "小紅書，食在布拉格 1.0",
+    "RedNote, not a food desert": "小紅書，誰說歐洲是美食荒漠",
+    "RedNote, one day of food, 124 likes": "小紅書，一日美食記，124 讚",
+    "RedNote, Prague is different, 255 likes": "小紅書，布拉格不一樣，255 讚",
+    "TikTok, must-try restaurants": "TikTok，必吃餐廳",
+    "TikTok, Café Savoy videos": "TikTok，Café Savoy 影片",
+    "RedNote, Café Savoy": "小紅書，Café Savoy 可以給到夯",
+    "RedNote, 7 tested places, 133 likes": "小紅書，7 家親測，133 讚",
+    "RedNote, big Prague review, 252 likes": "小紅書，布拉格大測評，252 讚",
+    "TikTok, where to get coffee": "TikTok，布拉格咖啡店",
+    "TikTok, 4,257 likes": "TikTok，4,257 讚",
+    "TikTok, (A)VOID videos": "TikTok，(A)VOID 影片",
+    "RedNote, sunset café, 484 likes": "小紅書，日落景觀位，484 讚",
+    "RedNote, went twice": "小紅書，二刷 Venue",
+    "RedNote, food and coffee, part 2": "小紅書，美食咖啡安利第二彈",
+    "RedNote, bakery find": "小紅書，寶藏烘焙店",
+    "RedNote, great coffee": "小紅書，強烈推薦這家咖啡",
+    "RedNote, Michelin brunch": "小紅書，米其林推薦早午餐",
+    "TikTok, Czech food, part 2": "TikTok，捷克菜第二集",
+    "RedNote, a morning at Café Imperial": "小紅書，把早晨留給 Imperial",
+    "RedNote, pretty and good, 92 likes": "小紅書，真的美又好喝，92 讚",
+    "TikTok, matcha in Prague": "TikTok，布拉格抹茶",
+    "Prague City Tourism": "布拉格旅遊局",
+    "RedNote, six photo spots": "小紅書，六個機位",
+    "RedNote, city walk photo spots, 516 likes": "小紅書，Citywalk 機位總結，516 讚",
+    "Prague Trip guide": "Prague Trip 指南",
+    "Local’s 3 day guide": "在地人三日指南",
+    "RedNote, viral bridge spot": "小紅書，查理大橋爆紅機位",
+    "RedNote, best view of 100 spires": "小紅書，千塔之城最美機位",
+    "RedNote, tram photo spot, 152 likes": "小紅書，電車網紅機位，152 讚",
+    "Prague": "布拉格",
+    "Czechia": "捷克",
+    "Czech": "捷克菜",
+    "Praha hlavní nádraží": "布拉格中央車站",
+    "Můstek": "Můstek 站",
+    "Malostranská": "小城區 Malostranská",
+    "Náměstí Míru": "和平廣場",
+    "Anděl": "Anděl 站",
+    "Old Town Square": "老城廣場",
+    "%@ for 30 minutes on metro, tram or bus. 36 Kč in the PID Lítačka app": "每張 %@，30 分鐘內地鐵、電車、公車都能搭。用 PID Lítačka app 買是 36 Kč",
+    "24 hour ticket": "24 小時票",
+    "72 hour ticket": "72 小時票",
+    "The whole city, the airport bus and the Petřín funicular": "全市通用，含機場公車和佩特任纜車",
+    "Worth it if you stay three days": "待三天才划算",
+    "From the airport, a %@ ticket for 90 minutes covers the bus and the metro.": "從機場出發，買 %@ 的 90 分鐘票，公車轉地鐵都包含。",
+    "Adult fares for %@, paper tickets, Prague Integrated Transport. Checked %@.": "%@ 年成人票價（紙本票），布拉格公共運輸 PID。查核於 %@。",
+    "Buy a 24 hour ticket": "買 24 小時票",
+    "Stamp a paper ticket once, before the first ride.": "紙本票第一次搭車前要打票，只打一次。"
+   },
+   "places": {
+    "porks": {
+     "why": "過查理大橋就到的脆皮豬肘，小紅書上布拉格最多人提到的一餐。",
+     "order": "脆皮豬肘（兩人分）或手撕豬肉麵包，再加啤酒冰淇淋",
+     "hours": "每天 12:00 至 23:30",
+     "buy": "先訂位，或 11:50 到門口排隊。一個人吃不完一份豬肘。"
+    },
+    "ribsofprague": {
+     "why": "離天文鐘兩分鐘，大份豬肋排和雞翅。",
+     "order": "BBQ 豬肋排 500 克、甜辣雞翅",
+     "hours": "每天 11:30 至 23:30，週五、週六至 0:00",
+     "buy": "晚餐請先訂位。也有人覺得醬偏甜。"
+    },
+    "lokal": {
+     "why": "長長的捷克啤酒館，桶裝皮爾森配經典家常菜。",
+     "order": "炸豬排配馬鈴薯沙拉、皮爾森啤酒",
+     "hours": "週一至週六 11:00 至 0:00，週日至 22:00",
+     "buy": "晚上常客滿，請先訂位。"
+    },
+    "nasemaso": {
+     "why": "現場幫你煎肉的肉鋪，漢堡、韃靼牛肉和自助啤酒。",
+     "order": "起司漢堡或韃靼牛肉",
+     "hours": "週一至週四 11:00 至 22:00，週五、週六 10:00 起，週日休息",
+     "buy": "座位很少，多半站著吃。牛肉偏生，可以要求熟一點。"
+    },
+    "mincovna": {
+     "why": "就在老城廣場上的正統捷克菜，不是觀光陷阱。",
+     "order": "奶油醬燉牛肉配麵包糰子（Svíčková）",
+     "hours": "每天 11:30 至 23:00，週末 12:00 開始",
+     "buy": "請先訂位。"
+    },
+    "pastafresca": {
+     "why": "老城地窖裡的手工義大利麵。",
+     "order": "豌豆菌菇核桃麵",
+     "hours": "每天 11:00 至 22:00",
+     "buy": "地下還有好幾層座位，門口看起來很小。"
+    },
+    "matzip": {
+     "why": "天文鐘附近的韓料，小紅書上最多人討論。",
+     "order": "牛肉拌飯、韓式豬肘、蘋果肉桂茶",
+     "hours": "每天 11:30 至 22:00",
+     "buy": "評價兩極，炸雞和鹹度最常被抱怨。平板有中文菜單。"
+    },
+    "sichuan8": {
+     "name": "川王府 8 區",
+     "why": "布拉格留學生互相推薦的川菜館。",
+     "order": "水煮牛肉、麻婆豆腐",
+     "hours": "平日 10:00 至 22:00，週末 11:00 至 21:00",
+     "buy": "要去 8 區這家，1 區那家評價較普通。青菜是時價，先問價格。"
+    },
+    "float": {
+     "why": "維諾赫拉迪區的安靜小店，現拉 biangbiang 麵配茶。",
+     "order": "牛肉 biangbiang 麵、柚子檸檬茶",
+     "hours": "每天 11:00 至 22:00"
+    },
+    "yunnan10": {
+     "name": "十秒到雲南過橋米線",
+     "why": "天文鐘旁的熱湯米線，冷天很適合。",
+     "order": "原味牛腩米線",
+     "hours": "每天 11:00 至 22:00"
+    },
+    "cafelouvre": {
+     "name": "羅浮咖啡館 Café Louvre",
+     "why": "愛因斯坦和卡夫卡來過的百年咖啡館，拉花是一個 L。",
+     "order": "大杯卡布奇諾 Grand Cappuccino、燻鮭魚鬆餅、黃桃起司蛋糕",
+     "hours": "平日 8:00 至 23:30，週末 9:00 開始",
+     "buy": "常要排隊，但走得很快。"
+    },
+    "cafesavoy": {
+     "why": "1893 年的彩繪天花板，加上 TikTok 爆紅的松露蛋可頌。",
+     "order": "松露炒蛋可頌、Savoy 蛋糕",
+     "hours": "平日 8:00 至 22:00，週末 9:00 開始",
+     "buy": "一定要先訂位，官網一個月前開放。"
+    },
+    "cafefin": {
+     "why": "越南風早午餐，特調飲品擺盤很漂亮。",
+     "order": "北非蛋或 Big Boy 拼盤、越南鹹咖啡",
+     "hours": "每天 9:00 至 20:00，週日至 19:00",
+     "buy": "也有人覺得偏鹹。週末要排隊。"
+    },
+    "avoid": {
+     "why": "河邊拱洞裡的巨大圓形玻璃門，看日落最美，咖啡普通。",
+     "order": "檸檬汁，坐河邊",
+     "hours": "每天 9:00 至 23:00，週一 10:30 開始，週五、週六至 0:00",
+     "buy": "店很小，日落前一小時最滿。"
+    },
+    "venue": {
+     "why": "小紅書上很多人二刷的炸雞鬆餅。",
+     "order": "炸雞鬆餅",
+     "hours": "每天 8:00 至 18:00",
+     "buy": "排太長的話，走 12 分鐘到 Dušní 8 的分店。"
+    },
+    "cafesusu": {
+     "why": "迷你韓國咖啡廳，牛奶雪冰和熱鯛魚燒。",
+     "order": "芒果或紅豆雪冰",
+     "hours": "週二至週日 12:00 至 19:00，週一休息",
+     "buy": "店小，常要等位。"
+    },
+    "august": {
+     "why": "新開的烘焙店，甜點排得像珠寶。",
+     "order": "起司可頌，或當季新品",
+     "hours": "每天 8:30 至 18:00"
+    },
+    "eska": {
+     "why": "舊布料工廠裡的麵包店兼小館，米其林指南推薦。",
+     "order": "蛋煎麵包、葡式蛋塔",
+     "hours": "每天 8:00 至 18:00，週末 9:00 開始"
+    },
+    "bistromonk": {
+     "why": "老城早午餐，早上門口常在排隊。",
+     "order": "雞肉班尼迪克蛋、胡蘿蔔蛋糕",
+     "hours": "每天 8:30 至 17:00，週五、週六至 18:00",
+     "buy": "剛開門去最不用等。"
+    },
+    "cafeimperial": {
+     "name": "帝國咖啡館 Café Imperial",
+     "why": "1914 年滿牆滿天花板的裝飾藝術磁磚。",
+     "order": "堅果泡芙蛋糕、咖啡",
+     "hours": "每天 7:00 至 23:00",
+     "buy": "週末請先訂位。"
+    },
+    "junmatcha": {
+     "why": "瓦茨拉夫廣場旁的手打抹茶。",
+     "order": "茉莉抹茶或芒果糯米抹茶",
+     "hours": "平日 9:00 至 19:00，週末 10:00 開始"
+    },
+    "praguecastle": {
+     "name": "布拉格城堡",
+     "why": "聖維特大教堂、舊皇宮和黃金巷，一張票全包。",
+     "hours": "建築每天 9:00 至 17:00，園區 6:00 至 22:00",
+     "buy": "主環線 450 Kč，兩天內有效。園區免費。",
+     "tip": "下午兩三點後，彩繪玻璃的光最美。"
+    },
+    "oldtownhall": {
+     "name": "老城市政廳塔樓",
+     "why": "天文鐘上方的塔樓，四面都是紅屋頂。",
+     "hours": "每天 9:00 至 20:00",
+     "buy": "350 Kč，電梯另加 100 Kč。開門第一個小時半價。"
+    },
+    "petrintower": {
+     "name": "佩特任瞭望塔",
+     "why": "山丘上的小艾菲爾鐵塔，日落前上去，待到亮燈。",
+     "hours": "冬季每天 10:00 至 18:00",
+     "buy": "走樓梯 250 Kč，電梯另加 150 Kč。24 小時車票可搭纜車。"
+    },
+    "jewishmuseum": {
+     "name": "猶太博物館 平卡斯會堂",
+     "why": "五座猶太會堂和老墓園，從牆上寫著八萬個名字的平卡斯會堂開始。",
+     "hours": "週日至週五 9:00 至 16:30，週六休息",
+     "buy": "600 Kč，三天內有效。猶太節日休館。"
+    },
+    "klementinum": {
+     "name": "克萊門特學院",
+     "why": "從門口看巴洛克圖書館，再上天文塔看屋頂。",
+     "hours": "每天 9:00 起有導覽",
+     "buy": "只能跟導覽，380 Kč，請先訂時段。前兩場半價。"
+    },
+    "strahov": {
+     "name": "斯特拉霍夫修道院圖書館",
+     "why": "城市上方兩間彩繪圖書館大廳，旁邊就是修道院啤酒廠。",
+     "hours": "每天 9:00 至 17:00",
+     "buy": "220 Kč，只能從門口看，不能走進大廳。"
+    },
+    "charlesbridge": {
+     "name": "查理大橋",
+     "why": "三十座雕像、背後是城堡，布拉格最多人模仿的照片。",
+     "stand": "橋中間的聖母哀悼像旁，看哪裡在排隊就是哪裡。",
+     "tip": "早上 8 點前幾乎沒人。",
+     "hours": "全天開放"
+    },
+    "oldtownsq": {
+     "name": "老城廣場",
+     "why": "提恩教堂、粉彩房子和天文鐘。",
+     "stand": "市集旁的小平台，教堂和聖誕樹可以同框。",
+     "tip": "避開整點，大家都擠在鐘下面。",
+     "hours": "全天開放"
+    },
+    "uprince": {
+     "name": "U Prince 屋頂露台",
+     "why": "正對鐘樓和提恩雙塔的屋頂。",
+     "stand": "露台面向鐘樓的那個角落。",
+     "tip": "要點餐。9 點或 11 點剛開始時最容易搶到角落位。",
+     "hours": "每天 9:00 至 23:30",
+     "price": "一杯飲料約 130 Kč"
+    },
+    "tramstop": {
+     "name": "小城區電車機位",
+     "why": "老紅色電車開過來，後面就是聖尼古拉教堂。",
+     "stand": "教育部門口的人行道，用長焦拍。",
+     "tip": "等 22 或 42 路，才有老電車。",
+     "hours": "全天開放"
+    },
+    "letna": {
+     "name": "萊特納觀景點",
+     "why": "伏爾塔瓦河上的橋一座座排在腳下。",
+     "stand": "哈納夫斯基亭旁的欄杆邊。",
+     "tip": "藍調時刻最美，橋會亮燈。",
+     "hours": "全天開放"
+    },
+    "lennonwall": {
+     "name": "藍儂牆",
+     "why": "一層又一層被重新塗滿的牆。",
+     "stand": "靠近牆面，讓顏色填滿畫面。",
+     "tip": "清晨最安靜。",
+     "hours": "全天開放"
+    },
+    "dancinghouse": {
+     "name": "跳舞的房子",
+     "why": "法蘭克・蓋瑞和米盧尼奇設計，像在跳舞的兩座塔。",
+     "stand": "對街，背對河。",
+     "tip": "(A)VOID 咖啡館就在旁邊的河岸。",
+     "hours": "全天開放"
+    },
+    "kafkahead": {
+     "name": "卡夫卡旋轉頭像",
+     "why": "42 層鏡面鋼板轉動的臉。",
+     "stand": "正前方、放低角度，讓鏡面映出天空。",
+     "tip": "整點開始轉約 15 分鐘。羅浮咖啡館就在轉角。",
+     "hours": "週一至週六 8:00 至 23:00，週日 9:00 開始"
+    },
+    "blackmadonna": {
+     "name": "黑色聖母之屋樓梯",
+     "why": "從最上層往下看，像一顆燈泡的立體派樓梯。",
+     "stand": "走到最上層，往正下方拍。",
+     "tip": "博物館要另外買票，一樓上去有咖啡館。",
+     "hours": "週二至週日 10:00 至 18:00，週一休息"
+    },
+    "vysehrad": {
+     "name": "高堡 Vyšehrad",
+     "why": "河上方的安靜城堡，有雙塔教堂和可以散步的城牆。",
+     "stand": "西南邊的城牆上，讓河彎在身後。",
+     "tip": "人比布拉格城堡少很多。",
+     "hours": "全天開放"
+    }
+   }
+  }
+ }
+}
