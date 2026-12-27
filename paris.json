@@ -1,6 +1,6 @@
 {
  "checked": "2026-12-27",
- "updated": "2026-12-27T21:24:52Z",
+ "updated": "2026-12-27T21:35:16Z",
  "news": [
   {
    "id": "nye-transport-2026",
@@ -92,7 +92,9 @@
    "night": true,
    "stand": "Stand left of centre, 3 m from the phone.",
    "tip": "Few people at sunrise, but the sun is behind the tower. For bright faces, come before sunset.",
-   "closed": []
+   "closed": [],
+   "classic": true,
+   "subject": "eiffel"
   },
   {
    "id": "camoens",
@@ -123,7 +125,8 @@
    "stand": "Lean on the balustrade and keep the tower beside your head.",
    "tip": "People queue for the balcony. Half way down the steps works too.",
    "night": false,
-   "closed": []
+   "closed": [],
+   "subject": "eiffel"
   },
   {
    "id": "birhakeim",
@@ -154,7 +157,8 @@
    "stand": "Stand in the middle of the walkway under the metro line.",
    "tip": "The iron columns give you depth. Sunset light is the softest.",
    "night": false,
-   "closed": []
+   "closed": [],
+   "subject": "eiffel"
   },
   {
    "id": "debilly",
@@ -181,7 +185,8 @@
    "night": true,
    "stand": "Stand mid-bridge and shoot along the railing.",
    "tip": "Best from sunset into the blue hour.",
-   "closed": []
+   "closed": [],
+   "subject": "eiffel"
   },
   {
    "id": "champdemars",
@@ -208,7 +213,9 @@
    "stand": "Walk back along the centre line until the whole tower fits.",
    "tip": "Step slightly off the axis and zoom in for a bigger tower.",
    "night": false,
-   "closed": []
+   "closed": [],
+   "classic": true,
+   "subject": "eiffel"
   },
   {
    "id": "universite",
@@ -235,7 +242,8 @@
    "stand": "Stand in the middle of the lane, near the corner.",
    "tip": "Early morning is calmest. Watch for cars.",
    "night": false,
-   "closed": []
+   "closed": [],
+   "subject": "eiffel"
   },
   {
    "id": "buenosayres",
@@ -258,7 +266,8 @@
    "stand": "Stand on the pavement and tilt the phone up a little.",
    "tip": "Creators suggest it when Rue de l’Université is packed.",
    "night": false,
-   "closed": []
+   "closed": [],
+   "subject": "eiffel"
   },
   {
    "id": "stmichel",
@@ -358,7 +367,8 @@
    "officialURL": "https://www.sacre-coeur-montmartre.com/",
    "stand": "Stand on the lower steps and shoot up.",
    "tip": "Stay for the lights after sunset.",
-   "closed": []
+   "closed": [],
+   "classic": true
   },
   {
    "id": "saintechapelle",
@@ -494,7 +504,8 @@
    "buy": "Time slot required. Book online ahead.",
    "officialURL": "https://www.sainte-chapelle.fr/en",
    "tip": "Be there at 9:00 and go straight to the upper floor.",
-   "night": false
+   "night": false,
+   "classic": true
   },
   {
    "id": "orsay",
@@ -617,7 +628,8 @@
    "buy": "Book a time slot online. The free Sunday needs one too.",
    "officialURL": "https://www.musee-orsay.fr/en/visit",
    "tip": "Start on level 5 and work your way down.",
-   "night": false
+   "night": false,
+   "classic": true
   },
   {
    "id": "orangerie",
@@ -778,7 +790,8 @@
    "address": "Jardin des Tuileries",
    "buy": "Book a time slot online and arrive within 30 minutes of it.",
    "officialURL": "https://billetterie.musee-orangerie.fr/",
-   "night": false
+   "night": false,
+   "classic": true
   },
   {
    "id": "vosges",
@@ -1004,7 +1017,8 @@
    "address": "Place des Vosges",
    "buy": "No ticket needed.",
    "night": false,
-   "closed": []
+   "closed": [],
+   "classic": true
   },
   {
    "id": "carette",
@@ -3503,6 +3517,367 @@
    "level": 1,
    "recs": 1,
    "tiktok": 5
+  },
+  {
+   "id": "petitpalais",
+   "name": "Petit Palais",
+   "kind": "sight",
+   "lat": 48.86605,
+   "lon": 2.31459,
+   "minutes": 75,
+   "why": "A free fine arts museum with a painted dome and a quiet garden with columns.",
+   "hoursText": "Tuesday to Sunday 10:00 to 18:00, closed Monday",
+   "priceText": "Free",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ]
+     ],
+     "last": 45
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.petitpalais.paris.fr/en/plan-your-visit/basic-information",
+     "label": "Official site"
+    }
+   ],
+   "closed": [
+    "01-01",
+    "05-01",
+    "12-25",
+    "07-14",
+    "11-11"
+   ],
+   "night": false,
+   "address": "Avenue Winston Churchill",
+   "buy": "The permanent collection is free. Exhibitions need a ticket.",
+   "officialURL": "https://www.petitpalais.paris.fr/en/plan-your-visit/basic-information",
+   "fee": 0,
+   "tag": "Second visit"
+  },
+  {
+   "id": "carnavalet",
+   "name": "Musée Carnavalet",
+   "kind": "sight",
+   "lat": 48.85707,
+   "lon": 2.36286,
+   "minutes": 75,
+   "why": "The history of Paris in two Marais mansions, with old shop signs and a garden.",
+   "hoursText": "Tuesday to Sunday 10:00 to 18:00, closed Monday",
+   "priceText": "Free",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        600,
+        1020
+       ]
+      ],
+      [
+       [
+        600,
+        1020
+       ]
+      ],
+      [
+       [
+        600,
+        1020
+       ]
+      ],
+      [
+       [
+        600,
+        1020
+       ]
+      ],
+      [
+       [
+        600,
+        1020
+       ]
+      ],
+      [
+       [
+        600,
+        1020
+       ]
+      ],
+      [
+       [
+        600,
+        1020
+       ]
+      ]
+     ],
+     "on": "2026-12-31"
+    },
+    {
+     "week": [
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ]
+     ],
+     "last": 45
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.carnavalet.paris.fr/en/visit/pratical-information",
+     "label": "Official site"
+    }
+   ],
+   "closed": [
+    "01-01",
+    "05-01",
+    "12-25"
+   ],
+   "night": false,
+   "address": "23 Rue de Sévigné",
+   "buy": "The permanent collection is free, no booking needed.",
+   "officialURL": "https://www.carnavalet.paris.fr/en/visit/pratical-information",
+   "fee": 0,
+   "tag": "Second visit"
+  },
+  {
+   "id": "bnfrichelieu",
+   "name": "BnF Richelieu, Salle Ovale",
+   "kind": "sight",
+   "lat": 48.86738,
+   "lon": 2.33848,
+   "minutes": 40,
+   "why": "An oval reading room under a glass roof, open to everyone.",
+   "hoursText": "Tuesday 10:00 to 20:00, Wednesday to Sunday 10:00 to 18:00, closed Monday",
+   "priceText": "Free",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [],
+      [
+       [
+        600,
+        1200
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ]
+     ],
+     "last": 30
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=BnF%20Richelieu%2C%20Salle%20Ovale",
+     "label": "Google Maps"
+    }
+   ],
+   "closed": [
+    "01-01",
+    "05-01",
+    "12-25"
+   ],
+   "night": false,
+   "address": "5 Rue Vivienne",
+   "buy": "The oval room is free, the museum needs a ticket. There can be a line.",
+   "fee": 0,
+   "tag": "Second visit"
+  },
+  {
+   "id": "vivienne",
+   "name": "Galerie Vivienne",
+   "kind": "photo",
+   "lat": 48.86636,
+   "lon": 2.33949,
+   "minutes": 25,
+   "why": "A covered arcade with mosaic floors, old bookshops and a glass roof.",
+   "hoursText": "Daily 8:30 to 20:00",
+   "priceText": "Free",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        510,
+        1200
+       ]
+      ],
+      [
+       [
+        510,
+        1200
+       ]
+      ],
+      [
+       [
+        510,
+        1200
+       ]
+      ],
+      [
+       [
+        510,
+        1200
+       ]
+      ],
+      [
+       [
+        510,
+        1200
+       ]
+      ],
+      [
+       [
+        510,
+        1200
+       ]
+      ],
+      [
+       [
+        510,
+        1200
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Galerie%20Vivienne",
+     "label": "Google Maps"
+    }
+   ],
+   "closed": [],
+   "night": true,
+   "address": "4 Rue des Petits Champs",
+   "stand": "Stand in the middle of the arcade, so the mosaic floor runs away behind you.",
+   "tip": "Works on a rainy day too.",
+   "fee": 0,
+   "tag": "Second visit"
+  },
+  {
+   "id": "canalstmartin",
+   "name": "Canal Saint-Martin",
+   "kind": "photo",
+   "lat": 48.86978,
+   "lon": 2.36646,
+   "minutes": 30,
+   "why": "Iron footbridges, locks and small cafés, in a part of Paris many first visits miss.",
+   "hoursText": "Always open",
+   "priceText": "Free",
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Canal%20Saint-Martin",
+     "label": "Google Maps"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "47 Quai de Valmy",
+   "stand": "Stand on the footbridge with the canal behind you.",
+   "tip": "Walk on along the water afterwards.",
+   "fee": 0,
+   "tag": "Second visit"
   }
  ],
  "text": {
@@ -3887,7 +4262,25 @@
     "TikTok, best matcha in Paris": "TikTok，巴黎最好的抹茶",
     "TikTok, a first hotpot": "TikTok，第一次吃火鍋",
     "TikTok, a hotpot palace": "TikTok，像宮殿的火鍋",
-    "TikTok, new in Montparnasse": "TikTok，蒙帕納斯新店"
+    "TikTok, new in Montparnasse": "TikTok，蒙帕納斯新店",
+    "Official site": "官方網站",
+    "Google Maps": "Google 地圖",
+    "Second visit": "適合第二次來",
+    "Food picks from RedNote and TikTok. Hours and prices checked %@.": "美食推薦來自小紅書和 TikTok。營業時間和價格查證於 %@。",
+    "I have been to %@ before": "我來過%@",
+    "Skips the classics and everything you have been to": "跳過經典景點和你去過的地方",
+    "The classics are included": "會排進經典景點",
+    "Places I have been to": "我去過的地方",
+    "Tick what you have done. It will not come back in your route, unless you add it yourself.": "勾選去過的地方，之後不會再排進路線，除非你自己加回來。",
+    "I have been here": "我去過了",
+    "Not been here yet": "還沒去過",
+    "Been there": "去過了",
+    "Been there, show me something new": "去過了，換新的",
+    "I did this day, do not repeat it": "這天走完了，之後不要再排",
+    "Marked %@ places as done": "已標記 %@ 個地方",
+    "Undo": "復原",
+    "Clear all": "全部清除",
+    "%@ places": "%@ 個地方"
    },
    "places": {
     "trocadero": {
@@ -4129,6 +4522,38 @@
      "order": "巧克力巴布卡",
      "hours": "週二至週五 8:00 至 20:00，週六至 19:00",
      "buy": "沒有座位，外帶。"
+    },
+    "petitpalais": {
+     "name": "小皇宮 Petit Palais",
+     "why": "免費的美術館，有彩繪穹頂和安靜的柱廊花園。",
+     "hours": "週二至週日 10:00 至 18:00，週一休息",
+     "buy": "常設展免費，特展要買票。"
+    },
+    "carnavalet": {
+     "name": "卡納瓦雷博物館",
+     "why": "瑪黑區兩座宅邸裡的巴黎歷史，有老招牌和花園。",
+     "hours": "週二至週日 10:00 至 18:00，週一休息",
+     "buy": "常設展免費，不用預約。"
+    },
+    "bnfrichelieu": {
+     "name": "法國國家圖書館 橢圓廳",
+     "why": "玻璃天頂下的橢圓形閱覽室，任何人都能進。",
+     "hours": "週二 10:00 至 20:00，週三至週日 10:00 至 18:00，週一休息",
+     "buy": "橢圓廳免費，博物館要買票。有時要排隊。"
+    },
+    "vivienne": {
+     "name": "薇薇安拱廊街",
+     "why": "有馬賽克地板、舊書店和玻璃天頂的室內拱廊。",
+     "hours": "每天 8:30 至 20:00",
+     "stand": "站在長廊中間，讓馬賽克地板往後延伸。",
+     "tip": "下雨天也能拍。"
+    },
+    "canalstmartin": {
+     "name": "聖馬丁運河",
+     "why": "鐵橋、水閘和小咖啡店，很多人第一次來不會到的巴黎。",
+     "hours": "全天開放",
+     "stand": "站在鐵橋上，讓運河在身後延伸。",
+     "tip": "拍完可以沿著運河散步。"
     }
    }
   }

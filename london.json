@@ -1,6 +1,6 @@
 {
  "checked": "2026-12-27",
- "updated": "2026-12-27T21:24:52Z",
+ "updated": "2026-12-27T21:35:16Z",
  "news": [
   {
    "id": "ldn-nye-stations",
@@ -104,7 +104,9 @@
    "night": true,
    "address": "Corner of Parliament Street and Great George Street",
    "stand": "Put the box on one side of the frame and the tower on the other.",
-   "tip": "There is a line for most of the day. Come early in the morning."
+   "tip": "There is a line for most of the day. Come early in the morning.",
+   "classic": true,
+   "subject": "bigben"
   },
   {
    "id": "archway",
@@ -226,7 +228,8 @@
    "night": true,
    "address": "South end of Westminster Bridge, down the steps",
    "stand": "Stand inside the arch with the tower in the middle of the opening.",
-   "tip": "Take the steps down at the south end of the bridge. Fewer people than at the phone box."
+   "tip": "Take the steps down at the south end of the bridge. Fewer people than at the phone box.",
+   "subject": "bigben"
   },
   {
    "id": "seacole",
@@ -344,7 +347,8 @@
    "night": false,
    "address": "St Thomas’ Hospital, by Westminster Bridge",
    "stand": "Sit on a bench, or stand at the edge of the lawn below.",
-   "tip": "Search for the Mary Seacole statue. It is hospital ground, so keep quiet."
+   "tip": "Search for the Mary Seacole statue. It is hospital ground, so keep quiet.",
+   "subject": "bigben"
   },
   {
    "id": "towerbridge",
@@ -371,7 +375,8 @@
    "night": true,
    "address": "Queen’s Walk, south bank",
    "stand": "Take the stairs at the south end, then walk west until the whole bridge fits.",
-   "tip": "Avoid midday, when the sun is behind it. At blue hour the lights come on."
+   "tip": "Avoid midday, when the sun is behind it. At blue hour the lights come on.",
+   "classic": true
   },
   {
    "id": "millennium",
@@ -394,7 +399,8 @@
    "night": true,
    "address": "Between Tate Modern and St Paul’s",
    "stand": "Stand on the centre line with the dome above your head.",
-   "tip": "Early morning gives you clean lines without people."
+   "tip": "Early morning gives you clean lines without people.",
+   "subject": "stpauls"
   },
   {
    "id": "newchange",
@@ -468,7 +474,8 @@
    "address": "One New Change, level 6",
    "stand": "Take the glass lift to level 6 and go to the cathedral side.",
    "tip": "The glass walls by the lift reflect the dome. Shoot that too.",
-   "officialURL": "https://onenewchange.com/"
+   "officialURL": "https://onenewchange.com/",
+   "subject": "stpauls"
   },
   {
    "id": "trafalgar",
@@ -491,7 +498,8 @@
    "night": true,
    "address": "Trafalgar Square",
    "stand": "Stand by the pool facing the gallery, or on the far corner and wait for a bus.",
-   "tip": "The water is bluest on a sunny day. A coffee cup makes a good prop."
+   "tip": "The water is bluest on a sunny day. A coffee cup makes a good prop.",
+   "classic": true
   },
   {
    "id": "nottinghill",
@@ -514,7 +522,8 @@
    "night": false,
    "address": "Lancaster Road",
    "stand": "Stand on the opposite pavement and fit in three or four houses.",
-   "tip": "People live here. Stay off the doorsteps."
+   "tip": "People live here. Stay off the doorsteps.",
+   "classic": true
   },
   {
    "id": "tower",
@@ -645,7 +654,8 @@
    "fee": 38,
    "buy": "Book on the official site first.",
    "tip": "Go to the Crown Jewels as soon as it opens. The line grows fast.",
-   "officialURL": "https://www.hrp.org.uk/tower-of-london/"
+   "officialURL": "https://www.hrp.org.uk/tower-of-london/",
+   "classic": true
   },
   {
    "id": "abbey",
@@ -717,7 +727,8 @@
    "fee": 32,
    "buy": "Book a time slot online. It can close at short notice for services, so check before you go.",
    "tip": "The audio guide is included.",
-   "officialURL": "https://www.westminster-abbey.org/visit-us/"
+   "officialURL": "https://www.westminster-abbey.org/visit-us/",
+   "classic": true
   },
   {
    "id": "stpauls",
@@ -836,7 +847,9 @@
    "fee": 27,
    "buy": "The ticket includes the dome and the crypt.",
    "tip": "Go early and climb the dome first.",
-   "officialURL": "https://www.stpauls.co.uk/"
+   "officialURL": "https://www.stpauls.co.uk/",
+   "classic": true,
+   "subject": "stpauls"
   },
   {
    "id": "britishmuseum",
@@ -965,7 +978,8 @@
    "address": "Great Russell Street",
    "buy": "Book a free time slot online to get in faster.",
    "tip": "The glass roof of the Great Court is best right at opening.",
-   "officialURL": "https://www.britishmuseum.org/visit"
+   "officialURL": "https://www.britishmuseum.org/visit",
+   "classic": true
   },
   {
    "id": "nationalgallery",
@@ -1046,7 +1060,8 @@
    "address": "Trafalgar Square",
    "buy": "The main collection is free. You can book a slot online.",
    "tip": "Friday evening is calmer.",
-   "officialURL": "https://www.nationalgallery.org.uk/visiting"
+   "officialURL": "https://www.nationalgallery.org.uk/visiting",
+   "classic": true
   },
   {
    "id": "tate",
@@ -1122,7 +1137,8 @@
    "address": "Bankside",
    "buy": "The main collection is free. Special shows need a ticket.",
    "tip": "Leave over the Millennium Bridge to St Paul’s.",
-   "officialURL": "https://www.tate.org.uk/visit/tate-modern"
+   "officialURL": "https://www.tate.org.uk/visit/tate-modern",
+   "classic": true
   },
   {
    "id": "blacklock",
@@ -5157,6 +5173,376 @@
    "level": 2,
    "recs": 1,
    "tiktok": 5
+  },
+  {
+   "id": "soane",
+   "name": "Sir John Soane’s Museum",
+   "kind": "sight",
+   "lat": 51.51704,
+   "lon": -0.11747,
+   "minutes": 60,
+   "why": "An architect’s house packed with sculptures, paintings and a pharaoh’s sarcophagus.",
+   "hoursText": "Wednesday to Sunday 10:00 to 17:00, closed Monday and Tuesday",
+   "priceText": "Free",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        600,
+        1020
+       ]
+      ],
+      [],
+      [],
+      [
+       [
+        600,
+        1020
+       ]
+      ],
+      [
+       [
+        600,
+        1020
+       ]
+      ],
+      [
+       [
+        600,
+        1020
+       ]
+      ],
+      [
+       [
+        600,
+        1020
+       ]
+      ]
+     ],
+     "last": 30
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.soane.org/visit",
+     "label": "Official site"
+    }
+   ],
+   "closed": [
+    "12-24",
+    "12-25",
+    "12-26",
+    "01-01"
+   ],
+   "night": false,
+   "address": "13 Lincoln’s Inn Fields",
+   "buy": "Free entry.",
+   "officialURL": "https://www.soane.org/visit",
+   "fee": 0,
+   "tag": "Second visit"
+  },
+  {
+   "id": "vanda",
+   "name": "Victoria and Albert Museum",
+   "kind": "sight",
+   "lat": 51.49664,
+   "lon": -0.17218,
+   "minutes": 100,
+   "why": "Fashion, jewellery and design from around the world, with a courtyard to rest in.",
+   "hoursText": "Daily 10:00 to 17:45, Friday until 22:00",
+   "priceText": "Free",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        600,
+        1065
+       ]
+      ],
+      [
+       [
+        600,
+        1065
+       ]
+      ],
+      [
+       [
+        600,
+        1065
+       ]
+      ],
+      [
+       [
+        600,
+        1065
+       ]
+      ],
+      [
+       [
+        600,
+        1065
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1065
+       ]
+      ]
+     ],
+     "last": 30
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://vam.ac.uk/info/plan-your-visit",
+     "label": "Official site"
+    }
+   ],
+   "closed": [
+    "12-24",
+    "12-25",
+    "12-26"
+   ],
+   "night": false,
+   "address": "Cromwell Road",
+   "buy": "Free entry. Some exhibitions need a ticket.",
+   "officialURL": "https://vam.ac.uk/info/plan-your-visit",
+   "fee": 0,
+   "tag": "Second visit"
+  },
+  {
+   "id": "wallace",
+   "name": "The Wallace Collection",
+   "kind": "sight",
+   "lat": 51.51732,
+   "lon": -0.15309,
+   "minutes": 70,
+   "why": "Armour, old masters and gilded rooms in a townhouse near Oxford Street.",
+   "hoursText": "Daily 10:00 to 17:00",
+   "priceText": "Free",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        600,
+        1020
+       ]
+      ],
+      [
+       [
+        600,
+        1020
+       ]
+      ],
+      [
+       [
+        600,
+        1020
+       ]
+      ],
+      [
+       [
+        600,
+        1020
+       ]
+      ],
+      [
+       [
+        600,
+        1020
+       ]
+      ],
+      [
+       [
+        600,
+        1020
+       ]
+      ],
+      [
+       [
+        600,
+        1020
+       ]
+      ]
+     ],
+     "last": 30
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.wallacecollection.org/visit/",
+     "label": "Official site"
+    }
+   ],
+   "closed": [
+    "12-24",
+    "12-25",
+    "12-26"
+   ],
+   "night": false,
+   "address": "Hertford House, Manchester Square",
+   "buy": "The permanent collection is free.",
+   "officialURL": "https://www.wallacecollection.org/visit/",
+   "fee": 0,
+   "tag": "Second visit"
+  },
+  {
+   "id": "leadenhall",
+   "name": "Leadenhall Market",
+   "kind": "photo",
+   "lat": 51.51277,
+   "lon": -0.08353,
+   "minutes": 25,
+   "why": "A painted Victorian market hall between the towers of the City.",
+   "hoursText": "The hall is a public passage, the shops keep their own hours",
+   "priceText": "Free",
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Leadenhall%20Market",
+     "label": "Google Maps"
+    }
+   ],
+   "closed": [],
+   "night": true,
+   "address": "Gracechurch Street",
+   "stand": "Stand at the central crossing and shoot up towards the roof.",
+   "tip": "Many shops close at weekends, but it is emptier for photos.",
+   "fee": 0,
+   "tag": "Second visit"
+  },
+  {
+   "id": "littlevenice",
+   "name": "Little Venice",
+   "kind": "photo",
+   "lat": 51.5212,
+   "lon": -0.18278,
+   "minutes": 35,
+   "why": "Painted narrowboats and white houses where two canals meet.",
+   "hoursText": "Always open",
+   "priceText": "Free",
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Little%20Venice",
+     "label": "Google Maps"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Blomfield Road",
+   "stand": "Stand by the bridge with the boats lined up behind you.",
+   "tip": "Walk a little way along the canal.",
+   "fee": 0,
+   "tag": "Second visit"
+  },
+  {
+   "id": "stdunstan",
+   "name": "St Dunstan in the East",
+   "kind": "photo",
+   "lat": 51.50972,
+   "lon": -0.08246,
+   "minutes": 25,
+   "why": "A bombed church turned into a garden, with ivy in the window arches.",
+   "hoursText": "Daily 8:00 to 16:30 in winter",
+   "priceText": "Free",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        480,
+        990
+       ]
+      ],
+      [
+       [
+        480,
+        990
+       ]
+      ],
+      [
+       [
+        480,
+        990
+       ]
+      ],
+      [
+       [
+        480,
+        990
+       ]
+      ],
+      [
+       [
+        480,
+        990
+       ]
+      ],
+      [
+       [
+        480,
+        990
+       ]
+      ],
+      [
+       [
+        480,
+        990
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=St%20Dunstan%20in%20the%20East",
+     "label": "Google Maps"
+    }
+   ],
+   "closed": [
+    "01-01",
+    "12-25"
+   ],
+   "night": false,
+   "address": "St Dunstan’s Hill",
+   "stand": "Stand under a window arch, so the ivy frames you.",
+   "tip": "Mornings are quietest.",
+   "fee": 0,
+   "tag": "Second visit"
+  },
+  {
+   "id": "nealsyard",
+   "name": "Neal’s Yard",
+   "kind": "photo",
+   "lat": 51.51447,
+   "lon": -0.12635,
+   "minutes": 20,
+   "why": "A tiny courtyard in Covent Garden painted in every colour.",
+   "hoursText": "Always open",
+   "priceText": "Free",
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Neal%E2%80%99s%20Yard",
+     "label": "Google Maps"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Neal’s Yard, Covent Garden",
+   "stand": "Stand in a corner with the coloured window frames behind you.",
+   "tip": "Emptier in the morning.",
+   "fee": 0,
+   "tag": "Second visit"
   }
  ],
  "text": {
@@ -5517,7 +5903,49 @@
     "TikTok, everything was good": "TikTok，每樣都好吃",
     "Recommended by %@ people on TikTok": "TikTok %@ 人推薦",
     "Recommended by %@ people on RedNote and %@ on TikTok": "小紅書 %@ 人、TikTok %@ 人推薦",
-    "Persian": "波斯菜"
+    "Persian": "波斯菜",
+    "TikTok, the fish market room": "TikTok，魚市場場景",
+    "RedNote, 12 Asian places, 400 likes": "小紅書，12 家亞洲餐，400 讚",
+    "RedNote, 7 places in Paris, 1,115 likes": "小紅書，在巴黎吃的 7 家，1,115 讚",
+    "RedNote, 11 places, 1,173 likes": "小紅書，11 家合集，1,173 讚",
+    "TikTok, 8,949 likes": "TikTok，8,949 讚",
+    "TikTok, the full order with prices": "TikTok，完整點單和價格",
+    "RedNote, my favourite Korean food": "小紅書，巴黎的摯愛韓餐",
+    "RedNote, with the bill, 769 likes": "小紅書，附帳單，769 讚",
+    "RedNote, nine dishes ranked, 275 likes": "小紅書，九道菜排名，275 讚",
+    "RedNote, Chinese food I keep, 99 likes": "小紅書，留子自存中餐，99 讚",
+    "RedNote, Chinese food guide": "小紅書，巴黎中餐攻略",
+    "RedNote, my Paris guide": "小紅書，我的巴黎餐廳 Guide",
+    "RedNote, second trip, 498 likes": "小紅書，二刷巴黎，498 讚",
+    "RedNote, tested in Paris, 994 likes": "小紅書，巴黎親測，994 讚",
+    "RedNote, best croissants, 361 likes": "小紅書，好吃可頌總結，361 讚",
+    "TikTok, ranked first of 8 bakeries": "TikTok，8 家麵包店排第一",
+    "TikTok, 39.1K likes": "TikTok，3.9 萬讚",
+    "TikTok, 23.3K likes": "TikTok，2.3 萬讚",
+    "TikTok, worth the hype": "TikTok，名符其實",
+    "RedNote, matcha specialists, 155 likes": "小紅書，抹茶專門店，155 讚",
+    "TikTok, best matcha in Paris": "TikTok，巴黎最好的抹茶",
+    "TikTok, a first hotpot": "TikTok，第一次吃火鍋",
+    "TikTok, a hotpot palace": "TikTok，像宮殿的火鍋",
+    "TikTok, new in Montparnasse": "TikTok，蒙帕納斯新店",
+    "Official site": "官方網站",
+    "Google Maps": "Google 地圖",
+    "Second visit": "適合第二次來",
+    "Food picks from RedNote and TikTok. Hours and prices checked %@.": "美食推薦來自小紅書和 TikTok。營業時間和價格查證於 %@。",
+    "I have been to %@ before": "我來過%@",
+    "Skips the classics and everything you have been to": "跳過經典景點和你去過的地方",
+    "The classics are included": "會排進經典景點",
+    "Places I have been to": "我去過的地方",
+    "Tick what you have done. It will not come back in your route, unless you add it yourself.": "勾選去過的地方，之後不會再排進路線，除非你自己加回來。",
+    "I have been here": "我去過了",
+    "Not been here yet": "還沒去過",
+    "Been there": "去過了",
+    "Been there, show me something new": "去過了，換新的",
+    "I did this day, do not repeat it": "這天走完了，之後不要再排",
+    "Marked %@ places as done": "已標記 %@ 個地方",
+    "Undo": "復原",
+    "Clear all": "全部清除",
+    "%@ places": "%@ 個地方"
    },
    "places": {
     "k2box": {
@@ -5801,6 +6229,52 @@
      "order": "-86°C 紫薯或抹茶拿鐵",
      "hours": "每天 8:30 至 21:00，週五、週六至 22:00",
      "buy": "內用常要排隊，外帶比較快。"
+    },
+    "soane": {
+     "name": "約翰·索恩爵士博物館",
+     "why": "建築師的家，塞滿雕像、畫作和一具法老石棺。",
+     "hours": "週三至週日 10:00 至 17:00，週一、週二休息",
+     "buy": "免費入場。"
+    },
+    "vanda": {
+     "name": "V&A 博物館",
+     "why": "世界各地的時裝、珠寶和設計，中庭可以休息。",
+     "hours": "每天 10:00 至 17:45，週五至 22:00",
+     "buy": "免費入場，部分特展要買票。"
+    },
+    "wallace": {
+     "name": "華萊士收藏館",
+     "why": "牛津街附近的宅邸，有盔甲、名畫和金色房間。",
+     "hours": "每天 10:00 至 17:00",
+     "buy": "常設展免費。"
+    },
+    "leadenhall": {
+     "name": "利德賀市集",
+     "why": "金融城高樓之間的彩繪維多利亞市集。",
+     "hours": "市集是公共通道，店家時間各自不同",
+     "stand": "站在中央十字路口，往上拍屋頂。",
+     "tip": "週末很多店沒開，但人少好拍。"
+    },
+    "littlevenice": {
+     "name": "小威尼斯",
+     "why": "兩條運河交會處，有彩色窄船和白色房子。",
+     "hours": "全天開放",
+     "stand": "站在橋邊，讓船排在身後。",
+     "tip": "可以沿運河走一小段。"
+    },
+    "stdunstan": {
+     "name": "東聖鄧斯坦教堂花園",
+     "why": "被轟炸過的教堂變成花園，窗拱上爬滿常春藤。",
+     "hours": "冬季每天 8:00 至 16:30",
+     "stand": "站在窗拱下，讓藤蔓框住你。",
+     "tip": "早上人最少。"
+    },
+    "nealsyard": {
+     "name": "尼爾巷 Neal’s Yard",
+     "why": "柯芬園裡的彩色小院子。",
+     "hours": "全天開放",
+     "stand": "站在院子一角，背對彩色窗框。",
+     "tip": "早上比較空。"
     }
    }
   }
