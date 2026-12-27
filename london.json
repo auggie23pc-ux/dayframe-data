@@ -1,6 +1,6 @@
 {
  "checked": "2026-12-27",
- "updated": "2026-12-27T20:45:59Z",
+ "updated": "2026-12-27T21:08:41Z",
  "news": [
   {
    "id": "ldn-nye-stations",
@@ -1125,13 +1125,1775 @@
    "officialURL": "https://www.tate.org.uk/visit/tate-modern"
   },
   {
+   "id": "blacklock",
+   "name": "Blacklock Soho",
+   "kind": "food",
+   "lat": 51.51178,
+   "lon": -0.1347,
+   "minutes": 75,
+   "why": "A basement chophouse for steaks and lamb chops by weight. Meat is cheaper on Mondays.",
+   "hoursText": "Weekdays 12:00 to 15:00 and 17:00 to 22:30, Saturday 12:00 to 22:30, Sunday 11:45 to 20:00",
+   "priceText": "££",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        705,
+        1200
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1020,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1020,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1020,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1020,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1020,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ]
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.xiaohongshu.com/explore/6a95c4f2000000002603b3fa",
+     "label": "RedNote, fourth visit, 455 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6a687425000000002201b260",
+     "label": "RedNote, 4 London favourites, 860 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6a47a762000000000f01d2c0",
+     "label": "RedNote, two weeks with mum, 1,485 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6ad35878000000001c02c35a",
+     "label": "RedNote, missed after 5 years, 643 likes"
+    }
+   ],
+   "closed": [
+    "12-25",
+    "01-01"
+   ],
+   "night": false,
+   "address": "24 Great Windmill Street",
+   "cuisine": "Steak",
+   "tag": "RedNote pick",
+   "order": "Prime rib, mushrooms on toast and the white chocolate cheesecake",
+   "buy": "Book ahead. Mondays go first.",
+   "meal": "meal",
+   "level": 2,
+   "recs": 6
+  },
+  {
+   "id": "nanhotpot",
+   "name": "Nan Hotpot",
+   "kind": "food",
+   "lat": 51.51106,
+   "lon": -0.13017,
+   "minutes": 100,
+   "why": "The London hotpot RedNote users name most often. The shaved ice is part of the meal.",
+   "hoursText": "Daily 12:00 to 3:00, Sunday until 23:00",
+   "priceText": "££",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        1710
+       ]
+      ],
+      [
+       [
+        720,
+        1710
+       ]
+      ],
+      [
+       [
+        720,
+        1710
+       ]
+      ],
+      [
+       [
+        720,
+        1710
+       ]
+      ],
+      [
+       [
+        720,
+        1710
+       ]
+      ],
+      [
+       [
+        720,
+        1710
+       ]
+      ],
+      [
+       [
+        720,
+        1710
+       ]
+      ]
+     ],
+     "on": "2026-12-31"
+    },
+    {
+     "week": [
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1620
+       ]
+      ],
+      [
+       [
+        720,
+        1620
+       ]
+      ],
+      [
+       [
+        720,
+        1620
+       ]
+      ],
+      [
+       [
+        720,
+        1620
+       ]
+      ],
+      [
+       [
+        720,
+        1620
+       ]
+      ],
+      [
+       [
+        720,
+        1620
+       ]
+      ]
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.xiaohongshu.com/explore/6ac2be6c0000000015006689",
+     "label": "RedNote, London hotpot ranking"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6ae95a42000000001a033bc9",
+     "label": "RedNote, 9 places, 129 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6aa0de3b000000000b00204b",
+     "label": "RedNote, good and affordable, 444 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6a75163b0000000024026805",
+     "label": "RedNote, Chinese food in London"
+    }
+   ],
+   "closed": [
+    "12-25"
+   ],
+   "night": false,
+   "address": "1 Leicester Place",
+   "cuisine": "Hotpot",
+   "tag": "RedNote pick",
+   "order": "Beef tallow or Guizhou sour broth, then shaved ice",
+   "buy": "Phone to book, or walk in outside busy hours.",
+   "photo": "Yuanyang Chongqing Hotpot Box Hill.jpg",
+   "meal": "meal",
+   "level": 2,
+   "recs": 8
+  },
+  {
+   "id": "theeight",
+   "name": "The Eight",
+   "kind": "food",
+   "lat": 51.51183,
+   "lon": -0.13204,
+   "minutes": 60,
+   "why": "A Hong Kong café on the edge of Chinatown, and one of the most liked answers in a 406-comment thread.",
+   "hoursText": "Daily 12:00 to 22:30",
+   "priceText": "££",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ]
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.xiaohongshu.com/explore/6aaedac7000000002502c9db",
+     "label": "RedNote, which Chinese place 5 times, 406 comments"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6ac7a2db000000000b005885",
+     "label": "RedNote, 11 must-eats, 825 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6ae95a42000000001a033bc9",
+     "label": "RedNote, 9 places, 129 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6a720be800000000320222b5",
+     "label": "RedNote, back many times, 72 likes"
+    }
+   ],
+   "closed": [
+    "12-25"
+   ],
+   "night": false,
+   "address": "68 to 70 Shaftesbury Avenue",
+   "cuisine": "Chinese",
+   "tag": "RedNote pick",
+   "order": "Three roast meats, prawn and egg rice, salted egg French toast",
+   "buy": "Expect a line. Some say only the signature dishes are good.",
+   "meal": "meal",
+   "level": 2,
+   "recs": 7
+  },
+  {
+   "id": "jincheng",
+   "name": "JinCheng Alley",
+   "kind": "food",
+   "lat": 51.51701,
+   "lon": -0.12542,
+   "minutes": 65,
+   "why": "Sichuan cooking a short walk from the British Museum.",
+   "hoursText": "Daily 12:00 to 22:30, Friday until 23:00, Sunday until 22:00",
+   "priceText": "££",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ]
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.xiaohongshu.com/explore/6aaedac7000000002502c9db",
+     "label": "RedNote, which Chinese place 5 times, 406 comments"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6a8111be0000000033010802",
+     "label": "RedNote, 10 Chinese places in Holborn, 67 likes"
+    }
+   ],
+   "closed": [
+    "12-25"
+   ],
+   "night": false,
+   "address": "43 New Oxford Street",
+   "cuisine": "Chinese",
+   "tag": "RedNote pick",
+   "order": "Bullfrog pot and mapo tofu",
+   "meal": "meal",
+   "level": 2,
+   "recs": 7
+  },
+  {
+   "id": "threeuncles",
+   "name": "Three Uncles",
+   "kind": "food",
+   "lat": 51.51691,
+   "lon": -0.08008,
+   "minutes": 40,
+   "why": "Hong Kong roast meats near Liverpool Street, with a chilli oil people talk about.",
+   "hoursText": "Daily 11:45 to 21:00",
+   "priceText": "£",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        705,
+        1080
+       ]
+      ],
+      [
+       [
+        705,
+        1080
+       ]
+      ],
+      [
+       [
+        705,
+        1080
+       ]
+      ],
+      [
+       [
+        705,
+        1080
+       ]
+      ],
+      [
+       [
+        705,
+        1080
+       ]
+      ],
+      [
+       [
+        705,
+        1080
+       ]
+      ],
+      [
+       [
+        705,
+        1080
+       ]
+      ]
+     ],
+     "on": "2026-12-31"
+    },
+    {
+     "week": [
+      [
+       [
+        705,
+        1260
+       ]
+      ],
+      [
+       [
+        705,
+        1260
+       ]
+      ],
+      [
+       [
+        705,
+        1260
+       ]
+      ],
+      [
+       [
+        705,
+        1260
+       ]
+      ],
+      [
+       [
+        705,
+        1260
+       ]
+      ],
+      [
+       [
+        705,
+        1260
+       ]
+      ],
+      [
+       [
+        705,
+        1260
+       ]
+      ]
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.xiaohongshu.com/explore/6aaedac7000000002502c9db",
+     "label": "RedNote, which Chinese place 5 times, 406 comments"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6929a8b9000000000d00d218",
+     "label": "RedNote, 5 best Chinese"
+    }
+   ],
+   "closed": [
+    "12-25"
+   ],
+   "night": false,
+   "address": "12 Devonshire Row",
+   "cuisine": "Chinese",
+   "tag": "RedNote pick",
+   "order": "Char siu noodles with chilli oil, or roast duck",
+   "buy": "Only a few tables, and busy at lunch.",
+   "photo": "Roast duck fs.JPG",
+   "meal": "meal",
+   "level": 1,
+   "recs": 5
+  },
+  {
+   "id": "chillipoint",
+   "name": "Chilli Point",
+   "kind": "food",
+   "lat": 51.52647,
+   "lon": -0.13828,
+   "minutes": 60,
+   "why": "Fiery Zigong cooking near Euston, with a line most evenings.",
+   "hoursText": "Daily 12:00 to 21:30, Sunday until 21:00",
+   "priceText": "££",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        1260
+       ]
+      ],
+      [
+       [
+        720,
+        1290
+       ]
+      ],
+      [
+       [
+        720,
+        1290
+       ]
+      ],
+      [
+       [
+        720,
+        1290
+       ]
+      ],
+      [
+       [
+        720,
+        1290
+       ]
+      ],
+      [
+       [
+        720,
+        1290
+       ]
+      ],
+      [
+       [
+        720,
+        1290
+       ]
+      ]
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.xiaohongshu.com/explore/6ad92dcd000000002c037e1d",
+     "label": "RedNote, six dishes for four, 400 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6ae95a42000000001a033bc9",
+     "label": "RedNote, 9 places, 129 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6aa0de3b000000000b00204b",
+     "label": "RedNote, good and affordable, 444 likes"
+    }
+   ],
+   "closed": [
+    "12-25"
+   ],
+   "night": false,
+   "address": "161 to 163 Drummond Street",
+   "cuisine": "Chinese",
+   "tag": "RedNote pick",
+   "order": "Zigong stir-fried chicken and chilli century egg",
+   "buy": "Very hot. Ask first if you do not eat much chilli. One user queued half an hour.",
+   "meal": "meal",
+   "level": 2,
+   "recs": 4
+  },
+  {
+   "id": "wangguiren",
+   "name": "Mr Wong Malatang",
+   "kind": "food",
+   "lat": 51.51852,
+   "lon": -0.11684,
+   "minutes": 50,
+   "why": "Claypot malatang in Holborn with one of the widest choices of ingredients.",
+   "hoursText": "Daily 11:30 to 21:30",
+   "priceText": "£",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        690,
+        1290
+       ]
+      ],
+      [
+       [
+        690,
+        1290
+       ]
+      ],
+      [
+       [
+        690,
+        1290
+       ]
+      ],
+      [
+       [
+        690,
+        1290
+       ]
+      ],
+      [
+       [
+        690,
+        1290
+       ]
+      ],
+      [
+       [
+        690,
+        1290
+       ]
+      ],
+      [
+       [
+        690,
+        1290
+       ]
+      ]
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.xiaohongshu.com/explore/6b1f2702000000001100e300",
+     "label": "RedNote, the wide choice"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6aaedac7000000002502c9db",
+     "label": "RedNote, which Chinese place 5 times, 406 comments"
+    }
+   ],
+   "closed": [
+    "12-25"
+   ],
+   "night": false,
+   "address": "71 Red Lion Street",
+   "cuisine": "Malatang",
+   "tag": "RedNote pick",
+   "order": "Spicy or milk broth, with braised chicken feet",
+   "photo": "Malatang bowl.jpg",
+   "meal": "meal",
+   "level": 1,
+   "recs": 6
+  },
+  {
+   "id": "mealtime",
+   "name": "Mealtime Malatang",
+   "kind": "food",
+   "lat": 51.51968,
+   "lon": -0.13524,
+   "minutes": 45,
+   "why": "Known for being clean and fresh. One RedNote user calls it the best malatang in London.",
+   "hoursText": "Daily 12:00 to 21:00",
+   "priceText": "£",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        1170
+       ]
+      ],
+      [
+       [
+        720,
+        1170
+       ]
+      ],
+      [
+       [
+        720,
+        1170
+       ]
+      ],
+      [
+       [
+        720,
+        1170
+       ]
+      ],
+      [
+       [
+        720,
+        1170
+       ]
+      ],
+      [
+       [
+        720,
+        1170
+       ]
+      ],
+      [
+       [
+        720,
+        1170
+       ]
+      ]
+     ],
+     "on": "2026-12-30"
+    },
+    {
+     "week": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+     ],
+     "on": "2026-12-31"
+    },
+    {
+     "week": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+     ],
+     "on": "2027-01-01"
+    },
+    {
+     "week": [
+      [
+       [
+        720,
+        1260
+       ]
+      ],
+      [
+       [
+        720,
+        1260
+       ]
+      ],
+      [
+       [
+        720,
+        1260
+       ]
+      ],
+      [
+       [
+        720,
+        1260
+       ]
+      ],
+      [
+       [
+        720,
+        1260
+       ]
+      ],
+      [
+       [
+        720,
+        1260
+       ]
+      ],
+      [
+       [
+        720,
+        1260
+       ]
+      ]
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.xiaohongshu.com/explore/69be8991000000001a023c5a",
+     "label": "RedNote, number one malatang, 758 likes"
+    }
+   ],
+   "closed": [
+    "12-25"
+   ],
+   "night": false,
+   "address": "34 Goodge Street",
+   "cuisine": "Malatang",
+   "tag": "RedNote pick",
+   "order": "Signature spicy broth with a soy milk",
+   "buy": "You pay by weight, about £14 to £20 a bowl.",
+   "photo": "Bowl of YGF Malatang.jpg",
+   "meal": "meal",
+   "level": 1,
+   "recs": 4
+  },
+  {
+   "id": "kangnam",
+   "name": "Kangnam Pocha",
+   "kind": "food",
+   "lat": 51.51558,
+   "lon": -0.12335,
+   "minutes": 70,
+   "why": "The Korean place that comes up most often on RedNote.",
+   "hoursText": "Daily 12:00 to 15:30 and 17:00 to 0:00, Sunday until 23:00",
+   "priceText": "££",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        1260
+       ]
+      ],
+      [
+       [
+        720,
+        1260
+       ]
+      ],
+      [
+       [
+        720,
+        1260
+       ]
+      ],
+      [
+       [
+        720,
+        1260
+       ]
+      ],
+      [
+       [
+        720,
+        1260
+       ]
+      ],
+      [
+       [
+        720,
+        1260
+       ]
+      ],
+      [
+       [
+        720,
+        1260
+       ]
+      ]
+     ],
+     "on": "2026-12-31"
+    },
+    {
+     "week": [
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ]
+     ],
+     "on": "2027-01-01"
+    },
+    {
+     "week": [
+      [
+       [
+        720,
+        930
+       ],
+       [
+        1020,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        930
+       ],
+       [
+        1020,
+        1440
+       ]
+      ],
+      [
+       [
+        720,
+        930
+       ],
+       [
+        1020,
+        1440
+       ]
+      ],
+      [
+       [
+        720,
+        930
+       ],
+       [
+        1020,
+        1440
+       ]
+      ],
+      [
+       [
+        720,
+        930
+       ],
+       [
+        1020,
+        1440
+       ]
+      ],
+      [
+       [
+        720,
+        930
+       ],
+       [
+        1020,
+        1440
+       ]
+      ],
+      [
+       [
+        720,
+        930
+       ],
+       [
+        1020,
+        1440
+       ]
+      ]
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.xiaohongshu.com/explore/6ae95a42000000001a033bc9",
+     "label": "RedNote, 9 places, 129 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6b2a998d000000001201ceb0",
+     "label": "RedNote, 9 picks for students"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6ac7a2db000000000b005885",
+     "label": "RedNote, 11 must-eats, 825 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6b1732c20000000014012f2a",
+     "label": "RedNote, Korean food compared, 80 likes"
+    }
+   ],
+   "closed": [
+    "12-25"
+   ],
+   "night": false,
+   "address": "176 Drury Lane",
+   "cuisine": "Korean",
+   "tag": "RedNote pick",
+   "order": "Korean fried chicken and sizzling cheese dakgalbi",
+   "buy": "The dinner line can take one to two hours. Come before 17:00.",
+   "meal": "meal",
+   "level": 2,
+   "recs": 6
+  },
+  {
+   "id": "hankang",
+   "name": "Han Kang",
+   "kind": "food",
+   "lat": 51.51693,
+   "lon": -0.13181,
+   "minutes": 75,
+   "why": "Stews and spicy chicken feet, open for dinner only.",
+   "hoursText": "Monday to Saturday 17:00 to 23:00, closed Sunday",
+   "priceText": "££",
+   "rules": [
+    {
+     "week": [
+      [],
+      [
+       [
+        1020,
+        1380
+       ]
+      ],
+      [
+       [
+        1020,
+        1380
+       ]
+      ],
+      [
+       [
+        1020,
+        1380
+       ]
+      ],
+      [
+       [
+        1020,
+        1380
+       ]
+      ],
+      [
+       [
+        1020,
+        1380
+       ]
+      ],
+      [
+       [
+        1020,
+        1380
+       ]
+      ]
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.xiaohongshu.com/explore/6b1732c20000000014012f2a",
+     "label": "RedNote, Korean food compared, 80 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6ad35878000000001c02c35a",
+     "label": "RedNote, missed after 5 years, 643 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6aa0de3b000000000b00204b",
+     "label": "RedNote, good and affordable, 444 likes"
+    }
+   ],
+   "closed": [
+    "12-25"
+   ],
+   "night": false,
+   "address": "16 Hanway Street",
+   "cuisine": "Korean",
+   "tag": "RedNote pick",
+   "order": "Pork bone and potato stew, and chicken feet",
+   "buy": "Book ahead.",
+   "meal": "meal",
+   "level": 2,
+   "recs": 3
+  },
+  {
+   "id": "taka",
+   "name": "Taka Marylebone",
+   "kind": "food",
+   "lat": 51.51895,
+   "lon": -0.15182,
+   "minutes": 80,
+   "why": "The A5 wagyu sandwich that RedNote users travel across London for.",
+   "hoursText": "Tuesday to Thursday 17:30 to 23:00, Friday and Saturday also lunch, closed Sunday and Monday",
+   "priceText": "£££",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        750,
+        900
+       ],
+       [
+        1050,
+        1260
+       ]
+      ],
+      [
+       [
+        750,
+        900
+       ],
+       [
+        1050,
+        1260
+       ]
+      ],
+      [
+       [
+        750,
+        900
+       ],
+       [
+        1050,
+        1260
+       ]
+      ],
+      [
+       [
+        750,
+        900
+       ],
+       [
+        1050,
+        1260
+       ]
+      ],
+      [
+       [
+        750,
+        900
+       ],
+       [
+        1050,
+        1260
+       ]
+      ],
+      [
+       [
+        750,
+        900
+       ],
+       [
+        1050,
+        1260
+       ]
+      ],
+      [
+       [
+        750,
+        900
+       ],
+       [
+        1050,
+        1260
+       ]
+      ]
+     ],
+     "on": "2026-12-27"
+    },
+    {
+     "week": [
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1050,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1050,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1050,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1050,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1050,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1050,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1050,
+        1320
+       ]
+      ]
+     ],
+     "on": "2026-12-30"
+    },
+    {
+     "week": [
+      [
+       [
+        750,
+        900
+       ],
+       [
+        1050,
+        1320
+       ]
+      ],
+      [
+       [
+        750,
+        900
+       ],
+       [
+        1050,
+        1320
+       ]
+      ],
+      [
+       [
+        750,
+        900
+       ],
+       [
+        1050,
+        1320
+       ]
+      ],
+      [
+       [
+        750,
+        900
+       ],
+       [
+        1050,
+        1320
+       ]
+      ],
+      [
+       [
+        750,
+        900
+       ],
+       [
+        1050,
+        1320
+       ]
+      ],
+      [
+       [
+        750,
+        900
+       ],
+       [
+        1050,
+        1320
+       ]
+      ],
+      [
+       [
+        750,
+        900
+       ],
+       [
+        1050,
+        1320
+       ]
+      ]
+     ],
+     "on": "2026-12-31"
+    },
+    {
+     "week": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+     ],
+     "on": "2027-01-01"
+    },
+    {
+     "week": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+     ],
+     "on": "2027-01-02"
+    },
+    {
+     "week": [
+      [],
+      [],
+      [
+       [
+        1050,
+        1380
+       ]
+      ],
+      [
+       [
+        1050,
+        1380
+       ]
+      ],
+      [
+       [
+        1050,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1050,
+        1320
+       ]
+      ],
+      [
+       [
+        750,
+        930
+       ],
+       [
+        1050,
+        1380
+       ]
+      ]
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.xiaohongshu.com/explore/6973e134000000000c035371",
+     "label": "RedNote, the famous one in Marylebone, 600 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6a59f331000000000c017d1a",
+     "label": "RedNote, wagyu sandwich, 305 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6a47a762000000000f01d2c0",
+     "label": "RedNote, two weeks with mum, 1,485 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6ad55a44000000002203cb85",
+     "label": "RedNote, 7 snacks to go back for, 229 likes"
+    }
+   ],
+   "closed": [
+    "12-25"
+   ],
+   "night": false,
+   "address": "109 Marylebone High Street",
+   "cuisine": "Japanese",
+   "tag": "RedNote pick",
+   "order": "Wagyu sandwich and the tuna rice bowl",
+   "buy": "About £50 to £100 a person. Book ahead.",
+   "meal": "meal",
+   "level": 3,
+   "recs": 6
+  },
+  {
+   "id": "dozo",
+   "name": "Dozo Soho",
+   "kind": "food",
+   "lat": 51.51337,
+   "lon": -0.13102,
+   "minutes": 65,
+   "why": "Sushi rolls and eel rice in the middle of Soho.",
+   "hoursText": "Weekdays 12:00 to 15:00 and 17:00 to 22:30, weekends without a break, Sunday until 22:00",
+   "priceText": "££",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ]
+     ],
+     "on": "2026-12-28"
+    },
+    {
+     "week": [
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ]
+     ],
+     "on": "2027-01-01"
+    },
+    {
+     "week": [
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1020,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1020,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1020,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1020,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1020,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ]
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.xiaohongshu.com/explore/6ac7a2db000000000b005885",
+     "label": "RedNote, 11 must-eats, 825 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6b1f6485000000001203a6e4",
+     "label": "RedNote, 7 Japanese places"
+    }
+   ],
+   "closed": [
+    "12-25"
+   ],
+   "night": false,
+   "address": "32 Old Compton Street",
+   "cuisine": "Japanese",
+   "tag": "RedNote pick",
+   "order": "Volcano roll and eel rice",
+   "meal": "meal",
+   "level": 2,
+   "recs": 3
+  },
+  {
+   "id": "eattokyo",
+   "name": "Eat Tokyo Soho",
+   "kind": "food",
+   "lat": 51.51371,
+   "lon": -0.1302,
+   "minutes": 55,
+   "why": "Large, affordable Japanese sets that students keep coming back for.",
+   "hoursText": "Daily 12:00 to 23:00, Sunday until 22:00",
+   "priceText": "££",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ]
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.xiaohongshu.com/explore/6ac109a9000000001802f894",
+     "label": "RedNote, eating alone, 477 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/694f521e000000002202d331",
+     "label": "RedNote, worth a second visit"
+    }
+   ],
+   "closed": [
+    "12-25"
+   ],
+   "night": false,
+   "address": "16 Old Compton Street",
+   "cuisine": "Japanese",
+   "tag": "RedNote pick",
+   "order": "Bento box",
+   "buy": "About £20 a person. There is a line, but it moves fast.",
+   "meal": "meal",
+   "level": 2,
+   "recs": 3
+  },
+  {
    "id": "dishoom",
    "name": "Dishoom Carnaby",
    "kind": "food",
    "lat": 51.51311,
    "lon": -0.13978,
    "minutes": 75,
-   "why": "Bombay café food, probably the most TikTok-famous restaurant in London.",
+   "why": "Bombay café food, famous on both RedNote and TikTok.",
    "hoursText": "Daily 8:00 to 23:00, weekends from 9:00, Friday and Saturday until 0:00",
    "priceText": "££",
    "rules": [
@@ -1231,12 +2993,16 @@
    ],
    "sources": [
     {
-     "url": "https://getplotline.app/blog/best-london-restaurants-tiktok",
-     "label": "Plotline, London on TikTok"
+     "url": "https://www.xiaohongshu.com/explore/6ae95a42000000001a033bc9",
+     "label": "RedNote, 9 places, 129 likes"
     },
     {
-     "url": "https://geotok.co/blog/viral-london-restaurants-tiktok-2026",
-     "label": "GeoTok, saved from TikTok"
+     "url": "https://www.xiaohongshu.com/explore/6ac92e1f000000001a026c5d",
+     "label": "RedNote, food and coffee guide, 113 likes"
+    },
+    {
+     "url": "https://getplotline.app/blog/best-london-restaurants-tiktok",
+     "label": "Plotline, London on TikTok"
     }
    ],
    "closed": [
@@ -1245,11 +3011,93 @@
    "night": false,
    "address": "22 Kingly Street",
    "cuisine": "Indian",
-   "tag": "TikTok viral",
-   "order": "Black daal, or the bacon naan roll at breakfast",
-   "buy": "Dinner fills up, so book ahead.",
+   "tag": "RedNote pick",
+   "order": "Garlic naan with curry, and the lamb chops",
+   "buy": "Dinner fills up, so book ahead. Opinions are mixed.",
    "meal": "meal",
-   "level": 2
+   "level": 2,
+   "recs": 4
+  },
+  {
+   "id": "circolo",
+   "name": "Circolo Popolare",
+   "kind": "food",
+   "lat": 51.51719,
+   "lon": -0.13387,
+   "minutes": 80,
+   "why": "Walls of glowing bottles and greenery, one of the prettiest dining rooms in London.",
+   "hoursText": "Daily 12:00 to 22:30, weekends from 11:00, Sunday until 22:00",
+   "priceText": "££",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        660,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        660,
+        1350
+       ]
+      ]
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.xiaohongshu.com/explore/6ac92e1f000000001a026c5d",
+     "label": "RedNote, food and coffee guide, 113 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/694f521e000000002202d331",
+     "label": "RedNote, worth a second visit"
+    }
+   ],
+   "closed": [
+    "12-25"
+   ],
+   "night": false,
+   "address": "40 Rathbone Place",
+   "cuisine": "Italian",
+   "tag": "RedNote pick",
+   "order": "Black truffle pasta and tiramisu",
+   "buy": "Book ahead. Everyone likes the room, but two posts were let down by the food.",
+   "meal": "meal",
+   "level": 2,
+   "recs": 4
   },
   {
    "id": "flatiron",
@@ -1358,6 +3206,10 @@
    ],
    "sources": [
     {
+     "url": "https://www.xiaohongshu.com/explore/6a542f440000000017028705",
+     "label": "RedNote, what to eat besides Chinese, 428 likes"
+    },
+    {
      "url": "https://www.xiaohongshu.com/explore/6a50b739000000002003a887",
      "label": "RedNote, what to eat in London"
     }
@@ -1369,391 +3221,12 @@
    "address": "17 Beak Street",
    "cuisine": "Steak",
    "tag": "RedNote pick",
-   "order": "Flat iron steak with beef dripping chips",
+   "order": "Flat iron steak with bone marrow mash",
    "buy": "About £20 to £25 a person.",
    "photo": "Cafe de paris Steak and fries.jpg",
    "meal": "meal",
-   "level": 2
-  },
-  {
-   "id": "padella",
-   "name": "Padella",
-   "kind": "food",
-   "lat": 51.50517,
-   "lon": -0.08992,
-   "minutes": 50,
-   "why": "Fresh pasta by Borough Market with a line that starts before opening.",
-   "hoursText": "Daily 11:30 to 15:45 and 17:00 to 22:00, Sunday until 21:00",
-   "priceText": "££",
-   "rules": [
-    {
-     "week": [
-      [
-       [
-        690,
-        945
-       ],
-       [
-        1020,
-        1260
-       ]
-      ],
-      [
-       [
-        690,
-        945
-       ],
-       [
-        1020,
-        1260
-       ]
-      ],
-      [
-       [
-        690,
-        945
-       ],
-       [
-        1020,
-        1260
-       ]
-      ],
-      [
-       [
-        690,
-        945
-       ],
-       [
-        1020,
-        1260
-       ]
-      ],
-      [
-       [
-        690,
-        945
-       ],
-       [
-        1020,
-        1260
-       ]
-      ],
-      [
-       [
-        690,
-        945
-       ],
-       [
-        1020,
-        1260
-       ]
-      ],
-      [
-       [
-        690,
-        945
-       ],
-       [
-        1020,
-        1260
-       ]
-      ]
-     ],
-     "on": "2026-12-31"
-    },
-    {
-     "week": [
-      [
-       [
-        690,
-        945
-       ],
-       [
-        1020,
-        1260
-       ]
-      ],
-      [
-       [
-        690,
-        945
-       ],
-       [
-        1020,
-        1320
-       ]
-      ],
-      [
-       [
-        690,
-        945
-       ],
-       [
-        1020,
-        1320
-       ]
-      ],
-      [
-       [
-        690,
-        945
-       ],
-       [
-        1020,
-        1320
-       ]
-      ],
-      [
-       [
-        690,
-        945
-       ],
-       [
-        1020,
-        1350
-       ]
-      ],
-      [
-       [
-        690,
-        945
-       ],
-       [
-        1020,
-        1350
-       ]
-      ],
-      [
-       [
-        690,
-        945
-       ],
-       [
-        1020,
-        1350
-       ]
-      ]
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://getplotline.app/blog/best-london-restaurants-tiktok",
-     "label": "Plotline, London on TikTok"
-    }
-   ],
-   "closed": [
-    "12-25"
-   ],
-   "night": false,
-   "address": "6 Southwark Street",
-   "cuisine": "Italian",
-   "tag": "TikTok viral",
-   "order": "Pici cacio e pepe",
-   "buy": "Scan the QR code at the door around 16:30 to join the dinner queue.",
-   "photo": "Cacio e pepe.jpg",
-   "meal": "meal",
-   "level": 2
-  },
-  {
-   "id": "swissbutterldn",
-   "name": "Swiss Butter Holborn",
-   "kind": "food",
-   "lat": 51.52059,
-   "lon": -0.12276,
-   "minutes": 55,
-   "why": "Steak frites in a butter sauce that people queue an hour for.",
-   "hoursText": "Daily 12:00 to 0:00, Sunday until 23:00",
-   "priceText": "££",
-   "rules": [
-    {
-     "week": [
-      [
-       [
-        720,
-        1380
-       ]
-      ],
-      [
-       [
-        720,
-        1440
-       ]
-      ],
-      [
-       [
-        720,
-        1440
-       ]
-      ],
-      [
-       [
-        720,
-        1440
-       ]
-      ],
-      [
-       [
-        720,
-        1440
-       ]
-      ],
-      [
-       [
-        720,
-        1440
-       ]
-      ],
-      [
-       [
-        720,
-        1440
-       ]
-      ]
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://www.tiktok.com/discover/what-is-the-quietest-time-to-go-to-swiss-butter",
-     "label": "TikTok, queue times"
-    }
-   ],
-   "closed": [
-    "12-25"
-   ],
-   "night": false,
-   "address": "114 Southampton Row",
-   "cuisine": "Steak",
-   "tag": "TikTok viral",
-   "order": "Steak frites with the house butter sauce",
-   "buy": "No reservations.",
-   "photo": "Cafe de paris Steak and fries.jpg",
-   "meal": "meal",
-   "level": 2
-  },
-  {
-   "id": "kiln",
-   "name": "Kiln",
-   "kind": "food",
-   "lat": 51.5114,
-   "lon": -0.13606,
-   "minutes": 65,
-   "why": "Thai food cooked over a wood fire. Sit at the counter and watch.",
-   "hoursText": "Daily 12:00 to 23:00, Sunday until 21:00",
-   "priceText": "£££",
-   "rules": [
-    {
-     "week": [
-      [
-       [
-        720,
-        1260
-       ]
-      ],
-      [
-       [
-        720,
-        1260
-       ]
-      ],
-      [
-       [
-        720,
-        1260
-       ]
-      ],
-      [
-       [
-        720,
-        1260
-       ]
-      ],
-      [
-       [
-        720,
-        1260
-       ]
-      ],
-      [
-       [
-        720,
-        1260
-       ]
-      ],
-      [
-       [
-        720,
-        1260
-       ]
-      ]
-     ],
-     "on": "2027-01-01"
-    },
-    {
-     "week": [
-      [
-       [
-        720,
-        1260
-       ]
-      ],
-      [
-       [
-        720,
-        1380
-       ]
-      ],
-      [
-       [
-        720,
-        1380
-       ]
-      ],
-      [
-       [
-        720,
-        1380
-       ]
-      ],
-      [
-       [
-        720,
-        1380
-       ]
-      ],
-      [
-       [
-        720,
-        1380
-       ]
-      ],
-      [
-       [
-        720,
-        1380
-       ]
-      ]
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://geotok.co/blog/tiktok-food-london-week-of-2026-05-19",
-     "label": "GeoTok, new on TikTok"
-    }
-   ],
-   "closed": [
-    "12-25"
-   ],
-   "night": false,
-   "address": "58 Brewer Street",
-   "cuisine": "Thai",
-   "tag": "TikTok viral",
-   "order": "Claypot glass noodles",
-   "buy": "Expect to queue. A weekend dinner can mean an hour.",
-   "meal": "meal",
-   "level": 3
+   "level": 2,
+   "recs": 3
   },
   {
    "id": "burgerlobster",
@@ -1877,213 +3350,168 @@
    "buy": "About £40 a person. Book ahead.",
    "photo": "Lobster roll (3692349983).jpg",
    "meal": "meal",
-   "level": 3
+   "level": 3,
+   "recs": 3
   },
   {
-   "id": "circolo",
-   "name": "Circolo Popolare",
-   "kind": "food",
-   "lat": 51.51719,
-   "lon": -0.13387,
-   "minutes": 80,
-   "why": "Walls of glowing bottles and greenery, one of the prettiest dining rooms in London.",
-   "hoursText": "Daily 12:00 to 22:30, weekends from 11:00, Sunday until 22:00",
+   "id": "arome",
+   "name": "Arôme Bakery",
+   "kind": "cafe",
+   "lat": 51.51299,
+   "lon": -0.12609,
+   "minutes": 25,
+   "why": "French baking with Asian flavours, and not too sweet.",
+   "hoursText": "Tuesday to Saturday 8:00 to 17:00, Sunday 9:00 to 16:00, closed Monday",
    "priceText": "££",
    "rules": [
     {
      "week": [
-      [
-       [
-        660,
-        1320
-       ]
-      ],
-      [
-       [
-        720,
-        1350
-       ]
-      ],
-      [
-       [
-        720,
-        1350
-       ]
-      ],
-      [
-       [
-        720,
-        1350
-       ]
-      ],
-      [
-       [
-        720,
-        1350
-       ]
-      ],
-      [
-       [
-        720,
-        1350
-       ]
-      ],
-      [
-       [
-        660,
-        1350
-       ]
-      ]
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://www.xiaohongshu.com/explore/694f521e000000002202d331",
-     "label": "RedNote, worth a second visit"
-    }
-   ],
-   "closed": [
-    "12-25"
-   ],
-   "night": false,
-   "address": "40 Rathbone Place",
-   "cuisine": "Italian",
-   "tag": "RedNote pick",
-   "order": "Black truffle pasta",
-   "buy": "About £30 to £35 a person. Book ahead.",
-   "meal": "meal",
-   "level": 2
-  },
-  {
-   "id": "poppies",
-   "name": "Poppies Fish & Chips",
-   "kind": "food",
-   "lat": 51.51257,
-   "lon": -0.13271,
-   "minutes": 50,
-   "why": "Fish and chips in a 1950s-style diner in Soho.",
-   "hoursText": "Daily 11:00 to 22:00, Thursday to Saturday until 23:00",
-   "priceText": "££",
-   "rules": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+     ],
+     "on": "2026-12-27"
+    },
     {
      "week": [
       [
        [
-        660,
-        1320
+        540,
+        1020
        ]
       ],
       [
        [
-        660,
-        1320
+        540,
+        1020
        ]
       ],
       [
        [
-        660,
-        1320
+        540,
+        1020
        ]
       ],
       [
        [
-        660,
-        1320
+        540,
+        1020
        ]
       ],
       [
        [
-        660,
-        1380
+        540,
+        1020
        ]
       ],
       [
        [
-        660,
-        1380
+        540,
+        1020
        ]
       ],
       [
        [
-        660,
-        1380
+        540,
+        1020
        ]
       ]
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://wanderlustannie.com.tw/london-restaurant/",
-     "label": "Wanderlust Annie, 20 London restaurants"
-    }
-   ],
-   "closed": [
-    "12-25"
-   ],
-   "night": false,
-   "address": "55 Old Compton Street",
-   "cuisine": "British",
-   "tag": "Classic",
-   "order": "Haddock and chips with tartare sauce",
-   "photo": "Fish and chips Portobello Road.jpg",
-   "meal": "meal",
-   "level": 2
-  },
-  {
-   "id": "threeuncles",
-   "name": "Three Uncles",
-   "kind": "food",
-   "lat": 51.51691,
-   "lon": -0.08008,
-   "minutes": 40,
-   "why": "Hong Kong roast meats near Liverpool Street, with a chilli oil people talk about.",
-   "hoursText": "Daily 11:45 to 21:00",
-   "priceText": "£",
-   "rules": [
+     ],
+     "on": "2026-12-29"
+    },
     {
      "week": [
       [
        [
-        705,
-        1080
+        540,
+        1020
        ]
       ],
       [
        [
-        705,
-        1080
+        540,
+        1020
        ]
       ],
       [
        [
-        705,
-        1080
+        540,
+        1020
        ]
       ],
       [
        [
-        705,
-        1080
+        540,
+        1020
        ]
       ],
       [
        [
-        705,
-        1080
+        540,
+        1020
        ]
       ],
       [
        [
-        705,
-        1080
+        540,
+        1020
        ]
       ],
       [
        [
-        705,
-        1080
+        540,
+        1020
+       ]
+      ]
+     ],
+     "on": "2026-12-30"
+    },
+    {
+     "week": [
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
        ]
       ]
      ],
@@ -2093,44 +3521,133 @@
      "week": [
       [
        [
-        705,
-        1260
+        540,
+        1020
        ]
       ],
       [
        [
-        705,
-        1260
+        540,
+        1020
        ]
       ],
       [
        [
-        705,
-        1260
+        540,
+        1020
        ]
       ],
       [
        [
-        705,
-        1260
+        540,
+        1020
        ]
       ],
       [
        [
-        705,
-        1260
+        540,
+        1020
        ]
       ],
       [
        [
-        705,
-        1260
+        540,
+        1020
        ]
       ],
       [
        [
-        705,
-        1260
+        540,
+        1020
+       ]
+      ]
+     ],
+     "on": "2027-01-01"
+    },
+    {
+     "week": [
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ]
+     ],
+     "on": "2027-01-02"
+    },
+    {
+     "week": [
+      [
+       [
+        540,
+        960
+       ]
+      ],
+      [],
+      [
+       [
+        480,
+        1020
+       ]
+      ],
+      [
+       [
+        480,
+        1020
+       ]
+      ],
+      [
+       [
+        480,
+        1020
+       ]
+      ],
+      [
+       [
+        480,
+        1020
+       ]
+      ],
+      [
+       [
+        480,
+        1020
        ]
       ]
      ]
@@ -2138,76 +3655,83 @@
    ],
    "sources": [
     {
-     "url": "https://www.xiaohongshu.com/explore/6929a8b9000000000d00d218",
-     "label": "RedNote, 5 best Chinese"
+     "url": "https://www.xiaohongshu.com/explore/69026efc0000000007033de9",
+     "label": "RedNote, honey butter toast, 1,211 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6970ab89000000002203b2e0",
+     "label": "RedNote, desserts to buy again, 1,194 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6a6f6831000000002c0007d6",
+     "label": "RedNote, third visit, 412 likes"
     }
    ],
    "closed": [
     "12-25"
    ],
    "night": false,
-   "address": "12 Devonshire Row",
-   "cuisine": "Chinese",
+   "address": "9 Mercer Street",
+   "cuisine": "Desserts",
    "tag": "RedNote pick",
-   "order": "Char siu noodles with chilli oil, or roast duck",
-   "buy": "Only a few tables, and busy at lunch.",
-   "photo": "Roast duck fs.JPG",
-   "meal": "meal",
-   "level": 1
+   "order": "Honey butter toast",
+   "meal": "snack",
+   "level": 2,
+   "recs": 6
   },
   {
-   "id": "sonoodle",
-   "name": "So Noodle",
-   "kind": "food",
-   "lat": 51.50639,
-   "lon": -0.10189,
-   "minutes": 45,
-   "why": "Big bowls of rice noodles a few steps from Tate Modern.",
-   "hoursText": "Daily 12:00 to 22:45, Sunday until 22:00",
+   "id": "bunsfromhome",
+   "name": "Buns From Home",
+   "kind": "cafe",
+   "lat": 51.5129,
+   "lon": -0.13784,
+   "minutes": 20,
+   "why": "Layered buns that people cannot walk past. Weekend specials sell out.",
+   "hoursText": "Daily 9:00 to 19:30, Thursday to Saturday until 20:00 or later",
    "priceText": "£",
    "rules": [
     {
      "week": [
       [
        [
-        720,
-        1320
+        660,
+        1200
        ]
       ],
       [
        [
-        720,
-        1365
+        540,
+        1170
        ]
       ],
       [
        [
-        720,
-        1365
+        540,
+        1170
        ]
       ],
       [
        [
-        720,
-        1365
+        540,
+        1170
        ]
       ],
       [
        [
-        720,
-        1365
+        540,
+        1200
        ]
       ],
       [
        [
-        720,
-        1365
+        540,
+        1260
        ]
       ],
       [
        [
-        720,
-        1365
+        600,
+        1260
        ]
       ]
      ]
@@ -2215,74 +3739,95 @@
    ],
    "sources": [
     {
-     "url": "https://www.xiaohongshu.com/explore/697fbedd000000000e03ead5",
-     "label": "RedNote, take your parents here"
+     "url": "https://www.xiaohongshu.com/explore/6a6e6e1400000000270212ec",
+     "label": "RedNote, must-buy bread list, 112 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6970ab89000000002203b2e0",
+     "label": "RedNote, desserts to buy again, 1,194 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6ad55a44000000002203cb85",
+     "label": "RedNote, 7 snacks to go back for, 229 likes"
     }
    ],
    "closed": [
     "12-25"
    ],
    "night": false,
-   "address": "134 Southwark Street",
-   "cuisine": "Chinese",
+   "address": "63 Broadwick Street",
+   "cuisine": "Desserts",
    "tag": "RedNote pick",
-   "order": "Rice noodles in bone broth, and pounded chilli with century egg",
-   "meal": "meal",
-   "level": 1
+   "order": "Pistachio cinnamon bun, warm",
+   "meal": "snack",
+   "level": 1,
+   "recs": 5
   },
   {
-   "id": "nanhotpot",
-   "name": "Nan Hotpot",
-   "kind": "food",
-   "lat": 51.51106,
-   "lon": -0.13017,
-   "minutes": 100,
-   "why": "Beef-tallow hotpot by Leicester Square. The shaved ice looks like a work of art.",
-   "hoursText": "Daily 12:00 to 3:00, Sunday until 23:00",
-   "priceText": "££",
+   "id": "monmouth",
+   "name": "Monmouth Coffee",
+   "kind": "cafe",
+   "lat": 51.51439,
+   "lon": -0.1268,
+   "minutes": 20,
+   "why": "The classic London coffee stop, with the longest list of beans.",
+   "hoursText": "Monday to Saturday 8:00 to 19:00, closed Sunday",
+   "priceText": "£",
    "rules": [
+    {
+     "week": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+     ],
+     "on": "2026-12-28"
+    },
     {
      "week": [
       [
        [
-        720,
-        1710
+        480,
+        900
        ]
       ],
       [
        [
-        720,
-        1710
+        480,
+        900
        ]
       ],
       [
        [
-        720,
-        1710
+        480,
+        900
        ]
       ],
       [
        [
-        720,
-        1710
+        480,
+        900
        ]
       ],
       [
        [
-        720,
-        1710
+        480,
+        900
        ]
       ],
       [
        [
-        720,
-        1710
+        480,
+        900
        ]
       ],
       [
        [
-        720,
-        1710
+        480,
+        900
        ]
       ]
      ],
@@ -2290,46 +3835,53 @@
     },
     {
      "week": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+     ],
+     "on": "2027-01-01"
+    },
+    {
+     "week": [
+      [],
       [
        [
-        720,
-        1380
+        480,
+        1140
        ]
       ],
       [
        [
-        720,
-        1620
+        480,
+        1140
        ]
       ],
       [
        [
-        720,
-        1620
+        480,
+        1140
        ]
       ],
       [
        [
-        720,
-        1620
+        480,
+        1140
        ]
       ],
       [
        [
-        720,
-        1620
+        480,
+        1140
        ]
       ],
       [
        [
-        720,
-        1620
-       ]
-      ],
-      [
-       [
-        720,
-        1620
+        480,
+        1140
        ]
       ]
      ]
@@ -2337,312 +3889,147 @@
    ],
    "sources": [
     {
-     "url": "https://www.xiaohongshu.com/explore/68d9a7980000000013011b9f",
-     "label": "RedNote, Chinatown guide"
+     "url": "https://www.xiaohongshu.com/explore/6ae96c4e0000000010011a71",
+     "label": "RedNote, 5 coffee shops, 67 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6ad8eb2e000000002c018a74",
+     "label": "RedNote, 4 cafés"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6ab00a6d0000000010000589",
+     "label": "RedNote, cafés worth a trip, 238 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6ac92e1f000000001a026c5d",
+     "label": "RedNote, food and coffee guide, 113 likes"
     }
    ],
    "closed": [
     "12-25"
    ],
    "night": false,
-   "address": "1 Leicester Place",
-   "cuisine": "Hotpot",
+   "address": "27 Monmouth Street",
+   "cuisine": "Coffee",
    "tag": "RedNote pick",
-   "order": "Beef tallow broth, then shaved ice",
-   "buy": "Book ahead to skip the queue.",
-   "photo": "Yuanyang Chongqing Hotpot Box Hill.jpg",
-   "meal": "meal",
-   "level": 2
+   "order": "Flat white, and beans to take home",
+   "buy": "No paper cups. Takeaway needs a refundable cup deposit.",
+   "meal": "snack",
+   "level": 1,
+   "recs": 5
   },
   {
-   "id": "zhangliang",
-   "name": "ZhangLiang Malatang",
-   "kind": "food",
-   "lat": 51.51238,
-   "lon": -0.13075,
-   "minutes": 50,
-   "why": "Pick your own ingredients, choose a broth and pay by weight.",
-   "hoursText": "Daily 12:00 to 22:00",
-   "priceText": "££",
+   "id": "specialguests",
+   "name": "Special Guests Coffee",
+   "kind": "cafe",
+   "lat": 51.51913,
+   "lon": -0.15289,
+   "minutes": 25,
+   "why": "Bright, fruity espresso that coffee fans rate among the best in London.",
+   "hoursText": "Weekdays 7:30 to 17:00, weekends 8:00 to 16:00",
+   "priceText": "£",
    "rules": [
     {
      "week": [
       [
        [
-        720,
-        1320
+        480,
+        960
        ]
       ],
       [
        [
-        720,
-        1320
+        480,
+        960
        ]
       ],
       [
        [
-        720,
-        1320
+        480,
+        960
        ]
       ],
       [
        [
-        720,
-        1320
+        480,
+        960
        ]
       ],
       [
        [
-        720,
-        1320
+        480,
+        960
        ]
       ],
       [
        [
-        720,
-        1320
+        480,
+        960
        ]
       ],
       [
        [
-        720,
-        1320
+        480,
+        960
        ]
       ]
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://www.tiktok.com/@londonfoodieexpat/video/7251171675062947098",
-     "label": "TikTok, 620 likes"
+     ],
+     "on": "2026-12-31"
     },
     {
-     "url": "https://www.tiktok.com/@tasteofsurprise/video/7224993300477005082",
-     "label": "TikTok, 208 likes"
-    }
-   ],
-   "closed": [
-    "12-25"
-   ],
-   "night": false,
-   "address": "112A Shaftesbury Avenue",
-   "cuisine": "Malatang",
-   "tag": "TikTok viral",
-   "order": "Your own bowl in beef bone broth",
-   "photo": "Malatang-Yangguofu.jpg",
-   "meal": "meal",
-   "level": 2
-  },
-  {
-   "id": "yangguofu",
-   "name": "Yangguofu Malatang",
-   "kind": "food",
-   "lat": 51.51188,
-   "lon": -0.12854,
-   "minutes": 50,
-   "why": "A big, bright malatang place on two floors, so you can usually sit.",
-   "hoursText": "Daily 11:30 to 22:30, Friday until 23:00, Saturday until 23:30",
-   "priceText": "££",
-   "rules": [
-    {
      "week": [
-      [
-       [
-        690,
-        1350
-       ]
-      ],
-      [
-       [
-        690,
-        1350
-       ]
-      ],
-      [
-       [
-        690,
-        1350
-       ]
-      ],
-      [
-       [
-        690,
-        1350
-       ]
-      ],
-      [
-       [
-        690,
-        1350
-       ]
-      ],
-      [
-       [
-        690,
-        1380
-       ]
-      ],
-      [
-       [
-        690,
-        1410
-       ]
-      ]
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://www.londontravelgeek.co.uk/articles/best-hot-pot-london/",
-     "label": "London Travel Geek, best hotpot"
-    }
-   ],
-   "closed": [
-    "12-25"
-   ],
-   "night": false,
-   "address": "47 Charing Cross Road",
-   "cuisine": "Malatang",
-   "tag": "Classic",
-   "order": "Dry-mixed malatang",
-   "photo": "Bowl of YGF Malatang.jpg",
-   "meal": "meal",
-   "level": 2
-  },
-  {
-   "id": "pochawa",
-   "name": "Pochawa Grill",
-   "kind": "food",
-   "lat": 51.51124,
-   "lon": -0.13214,
-   "minutes": 80,
-   "why": "Korean barbecue under neon lights, styled like a Seoul street bar.",
-   "hoursText": "Daily 11:45 to 23:00, Friday and Saturday until 0:00, Sunday until 22:30",
-   "priceText": "££",
-   "rules": [
-    {
-     "week": [
-      [
-       [
-        705,
-        1350
-       ]
-      ],
-      [
-       [
-        705,
-        1380
-       ]
-      ],
-      [
-       [
-        705,
-        1380
-       ]
-      ],
-      [
-       [
-        705,
-        1380
-       ]
-      ],
-      [
-       [
-        705,
-        1410
-       ]
-      ],
-      [
-       [
-        705,
-        1440
-       ]
-      ],
-      [
-       [
-        705,
-        1440
-       ]
-      ]
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://www.tiktok.com/@rollinjoint/video/7197825405686975786",
-     "label": "TikTok, 10.3K likes"
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+     ],
+     "on": "2027-01-01"
     },
     {
-     "url": "https://www.tiktok.com/@chinatownlondon/video/7270553951529962784",
-     "label": "TikTok, 1,004 likes"
-    }
-   ],
-   "closed": [
-    "12-25"
-   ],
-   "night": false,
-   "address": "29 Wardour Street",
-   "cuisine": "Korean",
-   "tag": "TikTok viral",
-   "order": "Marinated pork ribs for the grill",
-   "photo": "Samgyeopsal table.jpg",
-   "meal": "meal",
-   "level": 2
-  },
-  {
-   "id": "arang",
-   "name": "Arang",
-   "kind": "food",
-   "lat": 51.51171,
-   "lon": -0.1366,
-   "minutes": 75,
-   "why": "Korean barbecue near Piccadilly Circus with free side dishes and halal options.",
-   "hoursText": "Daily 12:00 to 23:00, Sunday until 22:00",
-   "priceText": "££",
-   "rules": [
-    {
      "week": [
       [
        [
-        720,
-        1320
+        480,
+        960
        ]
       ],
       [
        [
-        720,
-        1380
+        450,
+        1020
        ]
       ],
       [
        [
-        720,
-        1380
+        450,
+        1020
        ]
       ],
       [
        [
-        720,
-        1380
+        450,
+        1020
        ]
       ],
       [
        [
-        720,
-        1380
+        450,
+        1020
        ]
       ],
       [
        [
-        720,
-        1380
+        450,
+        1020
        ]
       ],
       [
        [
-        720,
-        1380
+        480,
+        960
        ]
       ]
      ]
@@ -2650,101 +4037,29 @@
    ],
    "sources": [
     {
-     "url": "https://www.tiktok.com/discover/arang-halal-london",
-     "label": "TikTok, up to 18.2K likes"
+     "url": "https://www.xiaohongshu.com/explore/6ae96c4e0000000010011a71",
+     "label": "RedNote, 5 coffee shops, 67 likes"
     },
     {
-     "url": "https://www.tiktok.com/@explorewithfallon/video/7311309246510026016",
-     "label": "TikTok, 1,307 likes"
+     "url": "https://www.xiaohongshu.com/explore/6ad8eb2e000000002c018a74",
+     "label": "RedNote, 4 cafés"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6ab00a6d0000000010000589",
+     "label": "RedNote, cafés worth a trip, 238 likes"
     }
    ],
    "closed": [
     "12-25"
    ],
    "night": false,
-   "address": "9 Golden Square",
-   "cuisine": "Korean",
-   "tag": "TikTok viral",
-   "order": "Beef ribs and tteokbokki",
-   "photo": "Korean barbecue and side dishes.jpg",
-   "meal": "meal",
-   "level": 2
-  },
-  {
-   "id": "eattokyo",
-   "name": "Eat Tokyo Soho",
-   "kind": "food",
-   "lat": 51.51371,
-   "lon": -0.1302,
-   "minutes": 55,
-   "why": "Large, affordable Japanese sets that students keep coming back for.",
-   "hoursText": "Daily 12:00 to 23:00, Sunday until 22:00",
-   "priceText": "££",
-   "rules": [
-    {
-     "week": [
-      [
-       [
-        720,
-        1320
-       ]
-      ],
-      [
-       [
-        720,
-        1380
-       ]
-      ],
-      [
-       [
-        720,
-        1380
-       ]
-      ],
-      [
-       [
-        720,
-        1380
-       ]
-      ],
-      [
-       [
-        720,
-        1380
-       ]
-      ],
-      [
-       [
-        720,
-        1380
-       ]
-      ],
-      [
-       [
-        720,
-        1380
-       ]
-      ]
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://www.xiaohongshu.com/explore/694f521e000000002202d331",
-     "label": "RedNote, worth a second visit"
-    }
-   ],
-   "closed": [
-    "12-25"
-   ],
-   "night": false,
-   "address": "16 Old Compton Street",
-   "cuisine": "Japanese",
+   "address": "8 Aybrook Street",
+   "cuisine": "Coffee",
    "tag": "RedNote pick",
-   "order": "Bento box",
-   "buy": "About £20 a person. There is a line, but it moves fast.",
-   "meal": "meal",
-   "level": 2
+   "order": "Latte with a floral or fruity bean",
+   "meal": "snack",
+   "level": 1,
+   "recs": 4
   },
   {
    "id": "fortitude",
@@ -2753,7 +4068,7 @@
    "lat": 51.52282,
    "lon": -0.1242,
    "minutes": 25,
-   "why": "A mews bakery whose filled beignets are all over TikTok.",
+   "why": "A mews bakery near the British Museum for filled beignets and apple buns.",
    "hoursText": "Weekdays 7:30 to 16:00, weekends from 8:30",
    "priceText": "£",
    "rules": [
@@ -2994,6 +4309,14 @@
    ],
    "sources": [
     {
+     "url": "https://www.xiaohongshu.com/explore/6ac92e1f000000001a026c5d",
+     "label": "RedNote, food and coffee guide, 113 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6aab877c000000002902e592",
+     "label": "RedNote, 8 dessert shops, by an agency"
+    },
+    {
      "url": "https://geotok.co/blog/viral-london-restaurants-tiktok-2026",
      "label": "GeoTok, saved from TikTok"
     }
@@ -3006,346 +4329,45 @@
    "night": false,
    "address": "35 Colonnade",
    "cuisine": "Desserts",
-   "tag": "TikTok viral",
-   "order": "Pistachio beignet",
-   "buy": "Go early. The best ones sell out.",
+   "tag": "RedNote pick",
+   "order": "Pistachio beignet or apple bun",
+   "buy": "Go early, the best ones sell out. Cards only.",
    "meal": "snack",
-   "level": 1
+   "level": 1,
+   "recs": 3
   },
   {
-   "id": "onsu",
-   "name": "Onsu Bakery",
+   "id": "breadahead",
+   "name": "Bread Ahead",
    "kind": "cafe",
-   "lat": 51.51252,
-   "lon": -0.13191,
-   "minutes": 30,
-   "why": "French pastry with Asian flavours, and a viral coffee served at -86°C.",
-   "hoursText": "Daily 8:30 to 21:00, Friday and Saturday until 22:00",
-   "priceText": "££",
-   "rules": [
-    {
-     "week": [
-      [
-       [
-        510,
-        1260
-       ]
-      ],
-      [
-       [
-        510,
-        1260
-       ]
-      ],
-      [
-       [
-        510,
-        1260
-       ]
-      ],
-      [
-       [
-        510,
-        1260
-       ]
-      ],
-      [
-       [
-        510,
-        1260
-       ]
-      ],
-      [
-       [
-        510,
-        1320
-       ]
-      ],
-      [
-       [
-        510,
-        1320
-       ]
-      ]
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://www.tiktok.com/discover/onsu-bakery-london",
-     "label": "TikTok, Onsu videos"
-    }
-   ],
-   "closed": [
-    "12-25"
-   ],
-   "night": false,
-   "address": "55A Dean Street",
-   "cuisine": "Coffee",
-   "tag": "TikTok viral",
-   "order": "-86°C coffee or matcha",
-   "buy": "The line to sit down is long. Takeaway is faster.",
-   "meal": "snack",
-   "level": 2
-  },
-  {
-   "id": "mrsbakery",
-   "name": "Mrs Bakery",
-   "kind": "cafe",
-   "lat": 51.51179,
-   "lon": -0.12885,
-   "minutes": 15,
-   "why": "The matcha mochi lava bun that took over Chinese social media, for about £3.50.",
-   "hoursText": "Daily 11:00 to 22:00",
+   "lat": 51.50579,
+   "lon": -0.09043,
+   "minutes": 20,
+   "why": "The crème brûlée doughnut of Borough Market.",
+   "hoursText": "Tuesday to Saturday 9:00 to 17:00, Sunday 10:00 to 16:00, closed Monday",
    "priceText": "£",
    "rules": [
     {
      "week": [
-      [
-       [
-        660,
-        1320
-       ]
-      ],
-      [
-       [
-        660,
-        1320
-       ]
-      ],
-      [
-       [
-        660,
-        1320
-       ]
-      ],
-      [
-       [
-        660,
-        1320
-       ]
-      ],
-      [
-       [
-        660,
-        1320
-       ]
-      ],
-      [
-       [
-        660,
-        1320
-       ]
-      ],
-      [
-       [
-        660,
-        1320
-       ]
-      ]
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://www.tiktok.com/@halalxplorer/video/7589050698810101014",
-     "label": "TikTok, Chinatown desserts"
-    },
-    {
-     "url": "https://www.tiktok.com/discover/london-matcha-mochi-bun",
-     "label": "TikTok, matcha mochi bun"
-    }
-   ],
-   "closed": [
-    "12-25"
-   ],
-   "night": false,
-   "address": "Little Newport Street",
-   "cuisine": "Desserts",
-   "tag": "TikTok viral",
-   "order": "Matcha mochi lava bun",
-   "meal": "snack",
-   "level": 1
-  },
-  {
-   "id": "moko",
-   "name": "Moko Made Café",
-   "kind": "cafe",
-   "lat": 51.53369,
-   "lon": -0.07732,
-   "minutes": 40,
-   "why": "A tiny Japanese café with a matcha float and home baking.",
-   "hoursText": "Daily 10:00 to 17:00",
-   "priceText": "£",
-   "rules": [
-    {
-     "week": [
-      [
-       [
-        600,
-        1020
-       ]
-      ],
-      [
-       [
-        600,
-        1020
-       ]
-      ],
-      [
-       [
-        600,
-        1020
-       ]
-      ],
-      [
-       [
-        600,
-        1020
-       ]
-      ],
-      [
-       [
-        600,
-        1020
-       ]
-      ],
-      [
-       [
-        600,
-        1020
-       ]
-      ],
-      [
-       [
-        600,
-        1020
-       ]
-      ]
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://www.tiktok.com/discover/moko-made-cafe-london",
-     "label": "TikTok, Moko videos"
-    }
-   ],
-   "closed": [
-    "12-25",
-    "01-01"
-   ],
-   "night": false,
-   "address": "211 Kingsland Road",
-   "cuisine": "Matcha",
-   "tag": "TikTok viral",
-   "order": "Matcha float",
-   "photo": "Matcha latte.jpg",
-   "meal": "snack",
-   "level": 1
-  },
-  {
-   "id": "maritxu",
-   "name": "La Maritxu",
-   "kind": "cafe",
-   "lat": 51.5147,
-   "lon": -0.16525,
-   "minutes": 30,
-   "why": "Basque cheesecake with a creamy middle, close to Hyde Park.",
-   "hoursText": "Daily 10:00 to 20:30",
-   "priceText": "£",
-   "rules": [
-    {
-     "week": [
-      [
-       [
-        600,
-        1080
-       ]
-      ],
-      [
-       [
-        600,
-        1080
-       ]
-      ],
-      [
-       [
-        600,
-        1080
-       ]
-      ],
-      [
-       [
-        600,
-        1080
-       ]
-      ],
-      [
-       [
-        600,
-        1080
-       ]
-      ],
-      [
-       [
-        600,
-        1080
-       ]
-      ],
-      [
-       [
-        600,
-        1080
-       ]
-      ]
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
      ],
-     "on": "2026-12-31"
+     "on": "2026-12-27"
     },
     {
      "week": [
-      [
-       [
-        720,
-        1230
-       ]
-      ],
-      [
-       [
-        720,
-        1230
-       ]
-      ],
-      [
-       [
-        720,
-        1230
-       ]
-      ],
-      [
-       [
-        720,
-        1230
-       ]
-      ],
-      [
-       [
-        720,
-        1230
-       ]
-      ],
-      [
-       [
-        720,
-        1230
-       ]
-      ],
-      [
-       [
-        720,
-        1230
-       ]
-      ]
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
      ],
      "on": "2027-01-01"
     },
@@ -3354,43 +4376,38 @@
       [
        [
         600,
-        1230
+        960
+       ]
+      ],
+      [],
+      [
+       [
+        540,
+        1020
        ]
       ],
       [
        [
-        600,
-        1230
+        540,
+        1020
        ]
       ],
       [
        [
-        600,
-        1230
+        540,
+        1020
        ]
       ],
       [
        [
-        600,
-        1230
+        540,
+        1020
        ]
       ],
       [
        [
-        600,
-        1230
-       ]
-      ],
-      [
-       [
-        600,
-        1230
-       ]
-      ],
-      [
-       [
-        600,
-        1230
+        540,
+        1020
        ]
       ]
      ]
@@ -3398,21 +4415,190 @@
    ],
    "sources": [
     {
-     "url": "https://www.xiaohongshu.com/explore/6a50b739000000002003a887",
-     "label": "RedNote, what to eat in London"
+     "url": "https://www.xiaohongshu.com/explore/6970ab89000000002203b2e0",
+     "label": "RedNote, desserts to buy again, 1,194 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6aab877c000000002902e592",
+     "label": "RedNote, 8 dessert shops, by an agency"
     }
    ],
    "closed": [
     "12-25"
    ],
    "night": false,
-   "address": "12 Connaught Street",
+   "address": "Borough Market, Cathedral Street",
    "cuisine": "Desserts",
    "tag": "RedNote pick",
-   "order": "Original Basque cheesecake",
-   "photo": "Basque-cheesecake.jpg",
+   "order": "Crème brûlée doughnut",
    "meal": "snack",
-   "level": 1
+   "level": 1,
+   "recs": 3
+  },
+  {
+   "id": "katsute",
+   "name": "Katsute 100",
+   "kind": "cafe",
+   "lat": 51.51232,
+   "lon": -0.1256,
+   "minutes": 35,
+   "why": "A quiet Japanese tea room on top of Uniqlo, with a terrace.",
+   "hoursText": "Daily 10:00 to 20:00, Sunday 12:00 to 18:00",
+   "priceText": "£",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1200
+       ]
+      ],
+      [
+       [
+        600,
+        1200
+       ]
+      ],
+      [
+       [
+        600,
+        1200
+       ]
+      ],
+      [
+       [
+        600,
+        1200
+       ]
+      ],
+      [
+       [
+        600,
+        1200
+       ]
+      ],
+      [
+       [
+        600,
+        1200
+       ]
+      ]
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.xiaohongshu.com/explore/6a7c5f120000000025004d0c",
+     "label": "RedNote, the two best matcha shops, 92 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6aa291f300000000120021de",
+     "label": "RedNote, 45 matcha shops, 518 likes"
+    }
+   ],
+   "closed": [
+    "12-25"
+   ],
+   "night": false,
+   "address": "19 to 20 Long Acre, Uniqlo 2nd floor",
+   "cuisine": "Matcha",
+   "tag": "RedNote pick",
+   "order": "Matcha parfait or soft serve",
+   "photo": "Matcha latte.jpg",
+   "meal": "snack",
+   "level": 1,
+   "recs": 3
+  },
+  {
+   "id": "kova",
+   "name": "Kova Patisserie",
+   "kind": "cafe",
+   "lat": 51.5143,
+   "lon": -0.134,
+   "minutes": 35,
+   "why": "Japanese-French cakes and big matcha shaved ice.",
+   "hoursText": "Daily 12:00 to 21:00, Thursday until 22:00, Friday and Saturday until 22:30",
+   "priceText": "££",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        1260
+       ]
+      ],
+      [
+       [
+        720,
+        1260
+       ]
+      ],
+      [
+       [
+        720,
+        1260
+       ]
+      ],
+      [
+       [
+        720,
+        1260
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ]
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.xiaohongshu.com/explore/6aa291f300000000120021de",
+     "label": "RedNote, 45 matcha shops, 518 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6aadbd130000000012037c5f",
+     "label": "RedNote, matcha map, 66 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6aab877c000000002902e592",
+     "label": "RedNote, 8 dessert shops, by an agency"
+    }
+   ],
+   "closed": [
+    "12-25"
+   ],
+   "night": false,
+   "address": "9 to 12 St Anne’s Court",
+   "cuisine": "Matcha",
+   "tag": "RedNote pick",
+   "order": "Matcha strawberry shaved ice",
+   "meal": "snack",
+   "level": 2,
+   "recs": 3
   }
  ],
  "text": {
@@ -3724,7 +4910,43 @@
     "%@ each, never worth it": "每張 %@，不划算",
     "From Heathrow to zone 1, tap the same card: %@ on the Tube.": "希斯洛機場搭地鐵到 1 區，刷同一張卡：%@。",
     "Entry price, adult": "成人門票",
-    "Adult fares for %@, Transport for London. Checked %@.": "%@ 年成人票價，倫敦交通局。查核日期 %@。"
+    "Adult fares for %@, Transport for London. Checked %@.": "%@ 年成人票價，倫敦交通局。查核日期 %@。",
+    "RedNote, fourth visit, 455 likes": "小紅書，四刷的牛排，455 讚",
+    "RedNote, 4 London favourites, 860 likes": "小紅書，倫敦篇 4 家，860 讚",
+    "RedNote, two weeks with mum, 1,485 likes": "小紅書，帶媽媽吃兩週，1,485 讚",
+    "RedNote, missed after 5 years, 643 likes": "小紅書，五年留子會想念的店，643 讚",
+    "RedNote, London hotpot ranking": "小紅書，吃遍倫敦火鍋",
+    "RedNote, 9 places, 129 likes": "小紅書，9 家餐廳，129 讚",
+    "RedNote, good and affordable, 444 likes": "小紅書，平價不踩雷，444 讚",
+    "RedNote, Chinese food in London": "小紅書，倫敦中餐分享",
+    "RedNote, which Chinese place 5 times, 406 comments": "小紅書，去過 5 次以上的中餐，406 則留言",
+    "RedNote, 11 must-eats, 825 likes": "小紅書，必吃榜 11 家，825 讚",
+    "RedNote, back many times, 72 likes": "小紅書，百吃不厭，72 讚",
+    "RedNote, 10 Chinese places in Holborn, 67 likes": "小紅書，Holborn 10 家中餐，67 讚",
+    "RedNote, six dishes for four, 400 likes": "小紅書，四人六道菜，400 讚",
+    "RedNote, the wide choice": "小紅書，選料最多",
+    "RedNote, number one malatang, 758 likes": "小紅書，心中第一的麻辣燙，758 讚",
+    "RedNote, 9 picks for students": "小紅書，留學生 9 家推薦",
+    "RedNote, Korean food compared, 80 likes": "小紅書，韓餐測評合集，80 讚",
+    "RedNote, the famous one in Marylebone, 600 likes": "小紅書，爆火日料名不虛傳，600 讚",
+    "RedNote, wagyu sandwich, 305 likes": "小紅書，和牛三明治，305 讚",
+    "RedNote, 7 snacks to go back for, 229 likes": "小紅書，反覆去吃的 7 家，229 讚",
+    "RedNote, 7 Japanese places": "小紅書，7 家日料",
+    "RedNote, eating alone, 477 likes": "小紅書，一人食合集，477 讚",
+    "RedNote, food and coffee guide, 113 likes": "小紅書，餐酒咖攻略，113 讚",
+    "RedNote, what to eat besides Chinese, 428 likes": "小紅書，不吃中餐吃什麼，428 讚",
+    "RedNote, honey butter toast, 1,211 likes": "小紅書，蜂蜜黃油吐司，1,211 讚",
+    "RedNote, desserts to buy again, 1,194 likes": "小紅書，無限回購甜品，1,194 讚",
+    "RedNote, third visit, 412 likes": "小紅書，三刷超全測評，412 讚",
+    "RedNote, must-buy bread list, 112 likes": "小紅書，麵包必買榜，112 讚",
+    "RedNote, 5 coffee shops, 67 likes": "小紅書，五家咖啡店，67 讚",
+    "RedNote, 4 cafés": "小紅書，4 家咖啡館",
+    "RedNote, cafés worth a trip, 238 likes": "小紅書，最值得去的咖啡甜點店，238 讚",
+    "RedNote, 8 dessert shops, by an agency": "小紅書，8 家甜品店（留學簽證機構帳號）",
+    "RedNote, the two best matcha shops, 92 likes": "小紅書，抹茶無敵手兩家，92 讚",
+    "RedNote, 45 matcha shops, 518 likes": "小紅書，45 家抹茶地圖，518 讚",
+    "RedNote, matcha map, 66 likes": "小紅書，倫敦抹茶地圖，66 讚",
+    "Recommended by %@ people on RedNote": "小紅書 %@ 人推薦"
    },
    "places": {
     "k2box": {
@@ -3828,52 +5050,31 @@
      "hours": "每天 10:00 至 18:00，週五、週六至 21:00",
      "buy": "常設展免費，特展另外買票。"
     },
-    "dishoom": {
-     "why": "孟買風咖啡館，可能是 TikTok 上最紅的倫敦餐廳。",
-     "order": "黑扁豆咖哩，早餐點培根烤餅捲",
-     "hours": "每天 8:00 至 23:00，週末 9:00 開門，週五、週六至 0:00",
-     "buy": "晚餐常客滿，請先訂位。"
+    "blacklock": {
+     "why": "地下室牛排館，按重量點。週一肉類有折扣。",
+     "order": "Prime rib、蘑菇吐司、白巧克力起司蛋糕",
+     "hours": "平日 12:00 至 15:00、17:00 至 22:30，週六 12:00 至 22:30，週日 11:45 至 20:00",
+     "buy": "一定要先訂位，週一最難訂。"
     },
-    "flatiron": {
-     "why": "約 £15 的平價好牛排，吃完送冰淇淋。",
-     "order": "Flat iron 牛排配牛油薯條",
-     "hours": "每天 11:30 至 22:00，週三至週六至 23:00 或更晚",
-     "buy": "人均約 £20 至 £25。"
+    "nanhotpot": {
+     "name": "楠火鍋",
+     "why": "小紅書上最多人推薦的倫敦火鍋，甜品也是重點。",
+     "order": "牛油鍋底或貴州酸湯，最後點雪冰",
+     "hours": "每天 12:00 至 3:00，週日至 23:00",
+     "buy": "打電話訂位，或避開尖峰直接去。"
     },
-    "padella": {
-     "why": "波羅市場旁的手工義大利麵，開門前就有人排隊。",
-     "order": "黑胡椒起司粗麵（Pici cacio e pepe）",
-     "hours": "每天 11:30 至 15:45、17:00 至 22:00，週日至 21:00",
-     "buy": "16:30 到門口掃 QR code 排晚餐，會傳簡訊叫號。"
+    "theeight": {
+     "name": "八大八小 The Eight",
+     "why": "中國城邊的港式茶餐廳，406 則留言的中餐討論裡，讚數最高的答案之一。",
+     "order": "燒臘三拼、滑蛋蝦仁飯、鹹蛋黃西多士",
+     "hours": "每天 12:00 至 22:30",
+     "buy": "常要排隊。也有人覺得只有招牌菜好吃。"
     },
-    "swissbutterldn": {
-     "why": "招牌奶油醬牛排薯條，有人排一小時。",
-     "order": "牛排薯條配招牌奶油醬",
-     "hours": "每天 12:00 至 0:00，週日至 23:00",
-     "buy": "不接受訂位。"
-    },
-    "kiln": {
-     "why": "柴火料理的泰國菜，坐吧台可以看廚師做菜。",
-     "order": "砂鍋冬粉",
-     "hours": "每天 12:00 至 23:00，週日至 21:00",
-     "buy": "晚餐多半要現場候位，週末可能等一小時。"
-    },
-    "burgerlobster": {
-     "why": "中國城邊的龍蝦專賣，整隻龍蝦配龍蝦捲可以分著吃。",
-     "order": "龍蝦加龍蝦捲套餐",
-     "hours": "每天 12:00 至 22:30，週五、週六至 23:00",
-     "buy": "人均約 £40，建議先訂位。"
-    },
-    "circolo": {
-     "why": "整面發光酒瓶牆和綠植，環境絕美的義大利餐廳。",
-     "order": "黑松露義大利麵",
-     "hours": "每天 12:00 至 22:30，週末 11:00 開門，週日至 22:00",
-     "buy": "人均約 £30 至 £35，請先訂位。"
-    },
-    "poppies": {
-     "why": "蘇活區復古餐館的炸魚薯條，第一次來英國必吃。",
-     "order": "黑線鱈炸魚薯條配塔塔醬",
-     "hours": "每天 11:00 至 22:00，週四至週六至 23:00"
+    "jincheng": {
+     "name": "錦城小巷",
+     "why": "大英博物館附近的川菜。",
+     "order": "牛蛙鍋、麻婆豆腐",
+     "hours": "每天 12:00 至 22:30，週五至 23:00，週日至 22:00"
     },
     "threeuncles": {
      "name": "三叔 Three Uncles",
@@ -3882,41 +5083,51 @@
      "hours": "每天 11:45 至 21:00",
      "buy": "座位只有幾張，中午人多。"
     },
-    "sonoodle": {
-     "name": "一湯一粉 So Noodle",
-     "why": "泰特現代美術館旁的米粉店，份量很大。",
-     "order": "骨湯米粉和擂辣椒皮蛋",
-     "hours": "每天 12:00 至 22:45，週日至 22:00"
+    "chillipoint": {
+     "name": "椒點猛火自貢",
+     "why": "尤斯頓站旁的自貢菜，很辣，晚餐常排隊。",
+     "order": "小煎雞、燒椒皮蛋",
+     "hours": "每天 12:00 至 21:30，週日至 21:00",
+     "buy": "很辣，怕辣先問店員。有人排了半小時。"
     },
-    "nanhotpot": {
-     "name": "楠火鍋",
-     "why": "萊斯特廣場旁的牛油火鍋，冰粉和甜品像藝術品。",
-     "order": "牛油鍋底，最後點刨冰或冰粉",
-     "hours": "每天 12:00 至 3:00，週日至 23:00",
-     "buy": "先訂位可以少排隊。"
+    "wangguiren": {
+     "name": "王貴仁砂鍋麻辣燙",
+     "why": "Holborn 的砂鍋麻辣燙，選料特別多。",
+     "order": "麻辣或牛奶湯底，加滷雞爪",
+     "hours": "每天 11:30 至 21:30"
     },
-    "zhangliang": {
-     "name": "張亮麻辣燙",
-     "why": "自己夾料、選湯底，秤重計價。",
-     "order": "牛骨湯底自選麻辣燙",
-     "hours": "每天 12:00 至 22:00"
+    "mealtime": {
+     "name": "食刻麻辣燙",
+     "why": "大家誇乾淨、食材新鮮，有人心中的倫敦第一。",
+     "order": "招牌麻辣鍋底配豆奶",
+     "hours": "每天 12:00 至 21:00。12/31 和 1/1 休息",
+     "buy": "秤重計價，一碗約 £14 至 £20。"
     },
-    "yangguofu": {
-     "name": "楊國福麻辣燙",
-     "why": "兩層樓的明亮大店，比較容易有位子。",
-     "order": "麻辣拌",
-     "hours": "每天 11:30 至 22:30，週五至 23:00，週六至 23:30"
+    "kangnam": {
+     "name": "Kangnam Pocha 江南布帳",
+     "why": "小紅書上最常被推薦的倫敦韓餐。",
+     "order": "韓式炸雞、芝士辣炒雞",
+     "hours": "每天 12:00 至 15:30、17:00 至 0:00，週日至 23:00",
+     "buy": "晚餐可能排 1 到 2 小時，17:00 前到最好。"
     },
-    "pochawa": {
-     "name": "Pochawa 韓式烤肉",
-     "why": "霓虹燈下的韓式烤肉，像首爾的街邊小店。",
-     "order": "醃豬排骨烤肉",
-     "hours": "每天 11:45 至 23:00，週五、週六至 0:00，週日至 22:30"
+    "hankang": {
+     "name": "Han Kang 漢江",
+     "why": "湯鍋和辣雞爪出名，只開晚餐。",
+     "order": "土豆脊骨湯、辣雞爪",
+     "hours": "週一至週六 17:00 至 23:00，週日休息",
+     "buy": "請先訂位。"
     },
-    "arang": {
-     "why": "皮卡迪利圓環附近的韓式烤肉，小菜免費，有清真選擇。",
-     "order": "牛排骨和辣炒年糕",
-     "hours": "每天 12:00 至 23:00，週日至 22:00"
+    "taka": {
+     "name": "Taka",
+     "why": "很多人專程來吃 A5 和牛三明治。",
+     "order": "和牛三明治、中腹鮪魚飯",
+     "hours": "週二至週四 17:30 至 23:00，週五、週六另有午餐，週日、週一休息",
+     "buy": "人均約 £50 至 £100，請先訂位。"
+    },
+    "dozo": {
+     "why": "蘇活區中心的日料，卷壽司和鰻魚飯最多人點。",
+     "order": "火山卷、鰻魚飯",
+     "hours": "平日 12:00 至 15:00、17:00 至 22:30，週末不休息，週日至 22:00"
     },
     "eattokyo": {
      "why": "份量大、價格實在的日本料理，留學生的倫敦食堂。",
@@ -3924,32 +5135,71 @@
      "hours": "每天 12:00 至 23:00，週日至 22:00",
      "buy": "人均約 £20。排隊但翻桌很快。"
     },
+    "dishoom": {
+     "why": "孟買風咖啡館，小紅書和 TikTok 都很紅。",
+     "order": "蒜香烤餅配咖哩、烤羊排",
+     "hours": "每天 8:00 至 23:00，週末 9:00 開門，週五、週六至 0:00",
+     "buy": "晚餐常客滿，請先訂位。評價有好有壞。"
+    },
+    "circolo": {
+     "why": "整面發光酒瓶牆和綠植，環境絕美的義大利餐廳。",
+     "order": "黑松露義大利麵、提拉米蘇",
+     "hours": "每天 12:00 至 22:30，週末 11:00 開門，週日至 22:00",
+     "buy": "請先訂位。大家都誇環境，但有兩篇說味道普通。"
+    },
+    "flatiron": {
+     "why": "約 £15 的平價好牛排，吃完拿小斧頭換冰淇淋。",
+     "order": "Flat iron 牛排配牛骨髓薯泥",
+     "hours": "每天 11:30 至 22:00，週三至週六至 23:00 或更晚",
+     "buy": "人均約 £20 至 £25。"
+    },
+    "burgerlobster": {
+     "why": "中國城邊的龍蝦專賣，整隻龍蝦配龍蝦捲可以分著吃。",
+     "order": "龍蝦加龍蝦捲套餐",
+     "hours": "每天 12:00 至 22:30，週五、週六至 23:00",
+     "buy": "人均約 £40，建議先訂位。"
+    },
+    "arome": {
+     "why": "法式工藝加亞洲口味，不太甜。",
+     "order": "蜂蜜奶油吐司",
+     "hours": "週二至週六 8:00 至 17:00，週日 9:00 至 16:00，週一休息"
+    },
+    "bunsfromhome": {
+     "why": "千層卷麵包，路過很難忍住，週末有限定款。",
+     "order": "開心果肉桂卷，趁熱吃",
+     "hours": "每天 9:00 至 19:30，週四至週六至 20:00 或更晚"
+    },
+    "monmouth": {
+     "why": "倫敦的經典咖啡店，可選的豆子最多。",
+     "order": "馥芮白，順便帶豆子",
+     "hours": "週一至週六 8:00 至 19:00，週日休息",
+     "buy": "不給紙杯，外帶要付可退的杯子押金。"
+    },
+    "specialguests": {
+     "why": "果酸明亮，咖啡迷認為是倫敦前幾名。",
+     "order": "花香或果香豆的拿鐵",
+     "hours": "平日 7:30 至 17:00，週末 8:00 至 16:00"
+    },
     "fortitude": {
-     "why": "小巷裡的麵包店，爆餡甜甜圈在 TikTok 很紅。",
-     "order": "雙倍開心果貝涅餅",
+     "why": "大英博物館附近小巷裡的麵包店，爆餡甜甜圈很紅。",
+     "order": "開心果貝涅餅或蘋果包",
      "hours": "平日 7:30 至 16:00，週末 8:30 開門",
-     "buy": "早點去，熱門款會賣完。"
+     "buy": "早點去，熱門款會賣完。只收卡。"
     },
-    "onsu": {
-     "why": "亞洲口味的法式甜點，招牌是爆紅的 -86°C 咖啡。",
-     "order": "-86°C 咖啡或抹茶",
-     "hours": "每天 8:30 至 21:00，週五、週六至 22:00",
-     "buy": "內用常要排隊，外帶比較快。"
+    "breadahead": {
+     "why": "波羅市場的焦糖烤布蕾甜甜圈。",
+     "order": "焦糖烤布蕾甜甜圈",
+     "hours": "週二至週六 9:00 至 17:00，週日 10:00 至 16:00，週一休息"
     },
-    "mrsbakery": {
-     "why": "在華語社群爆紅的抹茶麻糬流心包，約 £3.50。",
-     "order": "抹茶麻糬流心包",
-     "hours": "每天 11:00 至 22:00"
+    "katsute": {
+     "why": "藏在 Uniqlo 樓上的日式茶室，有露台，很安靜。",
+     "order": "抹茶芭菲或抹茶霜淇淋",
+     "hours": "每天 10:00 至 20:00，週日 12:00 至 18:00"
     },
-    "moko": {
-     "why": "像在日本人家裡的小咖啡館，抹茶漂浮和自製甜點很受歡迎。",
-     "order": "抹茶漂浮",
-     "hours": "每天 10:00 至 17:00"
-    },
-    "maritxu": {
-     "why": "海德公園旁的巴斯克起司蛋糕，中間綿密不甜膩。",
-     "order": "原味巴斯克起司蛋糕配黑咖啡",
-     "hours": "每天 10:00 至 20:30"
+    "kova": {
+     "why": "日法甜點和大份抹茶雪冰。",
+     "order": "抹茶草莓雪花冰",
+     "hours": "每天 12:00 至 21:00，週四至 22:00，週五、週六至 22:30"
     }
    }
   }
