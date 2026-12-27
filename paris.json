@@ -1,6 +1,6 @@
 {
  "checked": "2026-12-27",
- "updated": "2026-12-27T21:08:41Z",
+ "updated": "2026-12-27T21:24:52Z",
  "news": [
   {
    "id": "nye-transport-2026",
@@ -1068,95 +1068,23 @@
     {
      "url": "https://www.tiktok.com/@jacksdiningroom/video/7550054463034182926",
      "label": "TikTok, 398K likes"
+    },
+    {
+     "url": "https://www.tiktok.com/@zozomccormack/video/7306863599136312582",
+     "label": "TikTok, worth the hype"
     }
    ],
    "meal": "snack",
    "level": 2,
    "cuisine": "Desserts",
-   "tag": "Classic",
+   "tag": "TikTok viral",
    "order": "Hot chocolate with whipped cream",
    "address": "4 Place du Trocadéro",
    "night": false,
    "closed": [],
-   "photo": "Becher Kakao mit Sahnehäubchen.JPG"
-  },
-  {
-   "id": "recrutement",
-   "name": "Le Recrutement Café",
-   "kind": "food",
-   "lat": 48.86,
-   "lon": 2.31,
-   "minutes": 75,
-   "why": "Famous for the view, not the food: the tower rises at the end of the street.",
-   "hoursText": "Daily 7:00 to 2:00, weekends from 8:00",
-   "priceText": "€€",
-   "rules": [
-    {
-     "week": [
-      [
-       [
-        480,
-        1500
-       ]
-      ],
-      [
-       [
-        420,
-        1560
-       ]
-      ],
-      [
-       [
-        420,
-        1560
-       ]
-      ],
-      [
-       [
-        420,
-        1560
-       ]
-      ],
-      [
-       [
-        420,
-        1560
-       ]
-      ],
-      [
-       [
-        420,
-        1560
-       ]
-      ],
-      [
-       [
-        480,
-        1560
-       ]
-      ]
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://www.rednote.com/discovery/item/699cc2af000000002801daf2",
-     "label": "RedNote, 8 tower spots, 428 likes"
-    },
-    {
-     "url": "https://www.tiktok.com/@marissamcgarr/video/7375517266940644641",
-     "label": "TikTok, best tower view"
-    }
-   ],
-   "meal": "meal",
-   "level": 2,
-   "cuisine": "French",
-   "tag": "For the view",
-   "order": "Steak frites or mussels",
-   "address": "36 Boulevard de la Tour-Maubourg",
-   "night": false,
-   "closed": [],
-   "photo": "Cafe de paris Steak and fries.jpg"
+   "photo": "Becher Kakao mit Sahnehäubchen.JPG",
+   "recs": 2,
+   "tiktok": 6
   },
   {
    "id": "janou",
@@ -1224,18 +1152,24 @@
     {
      "url": "https://www.rednote.com/discovery/item/6b2a9629000000000d03be40",
      "label": "RedNote, tested in 2026"
+    },
+    {
+     "url": "https://www.tiktok.com/@hayleygen/video/7395694711396191489",
+     "label": "TikTok, worth the hype"
     }
    ],
    "meal": "meal",
    "level": 2,
    "cuisine": "French",
-   "tag": "Classic",
+   "tag": "TikTok viral",
    "order": "Duck breast, then chocolate mousse",
    "address": "2 Rue Roger Verlomme",
    "buy": "Book about two weeks ahead.",
    "night": false,
    "closed": [],
-   "photo": "Mousse au chocolat - Patisserie - 001.jpg"
+   "photo": "Mousse au chocolat - Patisserie - 001.jpg",
+   "recs": 1,
+   "tiktok": 8
   },
   {
    "id": "cortado",
@@ -1303,6 +1237,10 @@
     {
      "url": "https://www.tiktok.com/@sovanna.mv/video/7389677010659937568",
      "label": "TikTok, 860 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6a70bc7600000000220150dc",
+     "label": "RedNote, my Paris guide"
     }
    ],
    "meal": "snack",
@@ -1314,7 +1252,9 @@
    "buy": "Few seats, good to take away.",
    "night": false,
    "closed": [],
-   "photo": "Pan con tomate y cafe (34797252203).jpg"
+   "photo": "Pan con tomate y cafe (34797252203).jpg",
+   "recs": 2,
+   "tiktok": 1
   },
   {
    "id": "malro",
@@ -1406,6 +1346,10 @@
     {
      "url": "https://www.rednote.com/discovery/item/6a60bfec000000000100d54e",
      "label": "RedNote, 5 favourites, 1,120 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6a70bc7600000000220150dc",
+     "label": "RedNote, my Paris guide"
     }
    ],
    "meal": "meal",
@@ -1416,81 +1360,8 @@
    "address": "7 Rue Froissart",
    "night": false,
    "closed": [],
-   "photo": "Grilled octopus at Other Mama.jpg"
-  },
-  {
-   "id": "paname",
-   "name": "Le Paname Art Café",
-   "kind": "food",
-   "lat": 48.8684,
-   "lon": 2.3701,
-   "minutes": 75,
-   "why": "A comedy club that helped French stand-up take off. The show is the main draw.",
-   "hoursText": "Daily 9:00 to 1:00",
-   "priceText": "€€",
-   "rules": [
-    {
-     "week": [
-      [
-       [
-        540,
-        1500
-       ]
-      ],
-      [
-       [
-        540,
-        1500
-       ]
-      ],
-      [
-       [
-        540,
-        1500
-       ]
-      ],
-      [
-       [
-        540,
-        1500
-       ]
-      ],
-      [
-       [
-        540,
-        1500
-       ]
-      ],
-      [
-       [
-        540,
-        1500
-       ]
-      ],
-      [
-       [
-        540,
-        1500
-       ]
-      ]
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://www.rednote.com/discovery/item/6aabc0090000000028039198",
-     "label": "RedNote, 991 likes"
-    }
-   ],
-   "meal": "meal",
-   "level": 2,
-   "cuisine": "French",
-   "tag": "RedNote pick",
-   "order": "€20 three-course lunch, some days only",
-   "address": "14 Rue de la Fontaine au Roi",
-   "buy": "The €20 lunch is not served every day.",
-   "night": false,
-   "closed": []
+   "photo": "Grilled octopus at Other Mama.jpg",
+   "recs": 3
   },
   {
    "id": "stohrer",
@@ -1558,83 +1429,28 @@
     {
      "url": "https://www.rednote.com/discovery/item/6b2a9629000000000d03be40",
      "label": "RedNote, tested in 2026"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6a9e6f4d000000002802adba",
+     "label": "RedNote, tested in Paris, 994 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6a81a91f0000000005021de3",
+     "label": "RedNote, 11 places, 1,173 likes"
     }
    ],
    "meal": "snack",
    "level": 1,
    "cuisine": "Desserts",
-   "tag": "Classic",
+   "tag": "RedNote pick",
    "order": "Rum baba",
    "address": "51 Rue Montorgueil",
    "buy": "Take away only.",
    "night": false,
    "closed": [],
-   "photo": "Baba au rhum (Brasserie Mollard).jpg"
-  },
-  {
-   "id": "pregonda",
-   "name": "Casa Pregonda",
-   "kind": "food",
-   "lat": 48.8651,
-   "lon": 2.3482,
-   "minutes": 90,
-   "why": "Cooking from the island of Menorca, opened in 2025.",
-   "hoursText": "Dinner from 19:00, Wednesday to Sunday",
-   "priceText": "€€€",
-   "rules": [
-    {
-     "week": [
-      [
-       [
-        1140,
-        1440
-       ]
-      ],
-      [],
-      [],
-      [
-       [
-        1140,
-        1440
-       ]
-      ],
-      [
-       [
-        1140,
-        1440
-       ]
-      ],
-      [
-       [
-        1140,
-        1440
-       ]
-      ],
-      [
-       [
-        1140,
-        1440
-       ]
-      ]
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://www.rednote.com/discovery/item/6a60bfec000000000100d54e",
-     "label": "RedNote, 5 favourites, 1,120 likes"
-    }
-   ],
-   "meal": "meal",
-   "level": 3,
-   "cuisine": "Spanish",
-   "tag": "RedNote pick",
-   "order": "Squid-ink rice",
-   "address": "6 Rue Marie Stuart",
-   "buy": "Some listings also show Monday and Tuesday. Check first.",
-   "night": false,
-   "closed": [],
-   "photo": "Arròs negre.jpg"
+   "photo": "Baba au rhum (Brasserie Mollard).jpg",
+   "recs": 4,
+   "tiktok": 1
   },
   {
    "id": "com",
@@ -1698,6 +1514,10 @@
     {
      "url": "https://www.rednote.com/discovery/item/6a60bfec000000000100d54e",
      "label": "RedNote, 5 favourites, 1,120 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6ab2e269000000000202bd98",
+     "label": "RedNote, 12 Asian places, 400 likes"
     }
    ],
    "meal": "meal",
@@ -1708,7 +1528,8 @@
    "address": "9 Rue des Petits Champs",
    "night": false,
    "closed": [],
-   "photo": "Phở bò, Cầu Giấy, Hà Nội.jpg"
+   "photo": "Phở bò, Cầu Giấy, Hà Nội.jpg",
+   "recs": 3
   },
   {
    "id": "grolet",
@@ -1787,7 +1608,8 @@
    "night": false,
    "closed": [],
    "buy": "Expect a queue and high prices.",
-   "photo": "Trompe l'oeil en pâtisserie Paris.jpg"
+   "photo": "Trompe l'oeil en pâtisserie Paris.jpg",
+   "tiktok": 3
   },
   {
    "id": "louvard",
@@ -1865,663 +1687,8 @@
    "address": "11 Rue de Châteaudun",
    "night": false,
    "closed": [],
-   "photo": "Crookie.jpg"
-  },
-  {
-   "id": "couvreur",
-   "name": "Yann Couvreur",
-   "kind": "cafe",
-   "lat": 48.857517,
-   "lon": 2.358736,
-   "minutes": 25,
-   "why": "Marais pastry shop with a fox logo, praised on RedNote for its vanilla flan.",
-   "hoursText": "Daily 10:00 to 20:00",
-   "priceText": "€€",
-   "rules": [
-    {
-     "week": [
-      [
-       [
-        600,
-        1080
-       ]
-      ],
-      [
-       [
-        600,
-        1080
-       ]
-      ],
-      [
-       [
-        600,
-        1080
-       ]
-      ],
-      [
-       [
-        600,
-        1080
-       ]
-      ],
-      [
-       [
-        600,
-        1080
-       ]
-      ],
-      [
-       [
-        600,
-        1080
-       ]
-      ],
-      [
-       [
-        600,
-        1080
-       ]
-      ]
-     ],
-     "on": "2026-12-31"
-    },
-    {
-     "week": [
-      [
-       [
-        600,
-        1200
-       ]
-      ],
-      [
-       [
-        600,
-        1200
-       ]
-      ],
-      [
-       [
-        600,
-        1200
-       ]
-      ],
-      [
-       [
-        600,
-        1200
-       ]
-      ],
-      [
-       [
-        600,
-        1200
-       ]
-      ],
-      [
-       [
-        600,
-        1200
-       ]
-      ],
-      [
-       [
-        600,
-        1200
-       ]
-      ]
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://www.xiaohongshu.com/explore/68db822c0000000007036c9a",
-     "label": "RedNote, eating in the Marais"
-    }
-   ],
-   "meal": "snack",
-   "level": 2,
-   "cuisine": "Desserts",
-   "tag": "RedNote pick",
-   "order": "Vanilla flan",
-   "address": "23 bis Rue des Rosiers",
-   "night": false,
-   "closed": [
-    "01-01"
-   ],
-   "photo": "Flan pâtissier ou flan parisien.jpg"
-  },
-  {
-   "id": "bachir",
-   "name": "Bachir",
-   "kind": "cafe",
-   "lat": 48.861791,
-   "lon": 2.35145,
-   "minutes": 20,
-   "why": "Lebanese ice cream rolled in crushed pistachio.",
-   "hoursText": "Daily 12:30 to 22:30, Friday and Saturday until 23:00",
-   "priceText": "€",
-   "rules": [
-    {
-     "week": [
-      [
-       [
-        870,
-        1380
-       ]
-      ],
-      [
-       [
-        870,
-        1380
-       ]
-      ],
-      [
-       [
-        870,
-        1380
-       ]
-      ],
-      [
-       [
-        870,
-        1380
-       ]
-      ],
-      [
-       [
-        870,
-        1380
-       ]
-      ],
-      [
-       [
-        870,
-        1380
-       ]
-      ],
-      [
-       [
-        870,
-        1380
-       ]
-      ]
-     ],
-     "on": "2027-01-01"
-    },
-    {
-     "week": [
-      [
-       [
-        750,
-        1020
-       ]
-      ],
-      [
-       [
-        750,
-        1020
-       ]
-      ],
-      [
-       [
-        750,
-        1020
-       ]
-      ],
-      [
-       [
-        750,
-        1020
-       ]
-      ],
-      [
-       [
-        750,
-        1020
-       ]
-      ],
-      [
-       [
-        750,
-        1020
-       ]
-      ],
-      [
-       [
-        750,
-        1020
-       ]
-      ]
-     ],
-     "on": "2026-12-31"
-    },
-    {
-     "week": [
-      [
-       [
-        750,
-        1350
-       ]
-      ],
-      [
-       [
-        750,
-        1350
-       ]
-      ],
-      [
-       [
-        750,
-        1350
-       ]
-      ],
-      [
-       [
-        750,
-        1350
-       ]
-      ],
-      [
-       [
-        750,
-        1350
-       ]
-      ],
-      [
-       [
-        750,
-        1380
-       ]
-      ],
-      [
-       [
-        750,
-        1380
-       ]
-      ]
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://www.xiaohongshu.com/explore/69b0178800000000220239ec",
-     "label": "RedNote, bread and dessert list"
-    }
-   ],
-   "meal": "snack",
-   "level": 1,
-   "cuisine": "Desserts",
-   "tag": "RedNote pick",
-   "order": "Pistachio ice cream with whipped cream",
-   "address": "58 Rue Rambuteau",
-   "night": false,
-   "closed": [],
-   "buy": "Say yes when they offer cream.",
-   "photo": "Pistachio ice cream.jpg"
-  },
-  {
-   "id": "jaipain",
-   "name": "J’ai pain",
-   "kind": "cafe",
-   "lat": 48.869451,
-   "lon": 2.347955,
-   "minutes": 40,
-   "why": "Taiwanese-run café with shaved ice, roomy tables, sockets and fast Wi-Fi.",
-   "hoursText": "Daily from 8:00 or 8:30 to 20:30, Tuesday from 11:00, Friday 9:00 to 17:00",
-   "priceText": "€",
-   "rules": [
-    {
-     "week": [
-      [
-       [
-        510,
-        1200
-       ]
-      ],
-      [
-       [
-        480,
-        1230
-       ]
-      ],
-      [
-       [
-        660,
-        1230
-       ]
-      ],
-      [
-       [
-        480,
-        1230
-       ]
-      ],
-      [
-       [
-        480,
-        1230
-       ]
-      ],
-      [
-       [
-        540,
-        1020
-       ]
-      ],
-      [
-       [
-        510,
-        1230
-       ]
-      ]
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://www.xiaohongshu.com/explore/69fc61d8000000003601833e",
-     "label": "RedNote, café to work in"
-    }
-   ],
-   "meal": "snack",
-   "level": 1,
-   "cuisine": "Coffee",
-   "tag": "RedNote pick",
-   "order": "Strawberry shaved ice",
-   "address": "20 Rue Poissonnière",
-   "night": false,
-   "closed": [],
-   "photo": "Bing guan cau mei.jpg"
-  },
-  {
-   "id": "partisan",
-   "name": "Partisan Café Artisanal",
-   "kind": "cafe",
-   "lat": 48.864681,
-   "lon": 2.353093,
-   "minutes": 30,
-   "why": "Roasts its own coffee. TikTok’s pick for people-watching in fashion week.",
-   "hoursText": "Weekdays 8:30 to 18:00, weekends 9:00 to 18:30",
-   "priceText": "€",
-   "rules": [
-    {
-     "week": [
-      [
-       [
-        510,
-        1020
-       ]
-      ],
-      [
-       [
-        510,
-        1020
-       ]
-      ],
-      [
-       [
-        510,
-        1020
-       ]
-      ],
-      [
-       [
-        510,
-        1020
-       ]
-      ],
-      [
-       [
-        510,
-        1020
-       ]
-      ],
-      [
-       [
-        510,
-        1020
-       ]
-      ],
-      [
-       [
-        510,
-        1020
-       ]
-      ]
-     ],
-     "on": "2026-12-31"
-    },
-    {
-     "week": [
-      [
-       [
-        540,
-        1110
-       ]
-      ],
-      [
-       [
-        510,
-        1080
-       ]
-      ],
-      [
-       [
-        510,
-        1080
-       ]
-      ],
-      [
-       [
-        510,
-        1080
-       ]
-      ],
-      [
-       [
-        510,
-        1080
-       ]
-      ],
-      [
-       [
-        510,
-        1080
-       ]
-      ],
-      [
-       [
-        540,
-        1110
-       ]
-      ]
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://www.tiktok.com/@frenchguytheo/video/7410067499628219681",
-     "label": "TikTok, 25.1K likes"
-    }
-   ],
-   "meal": "snack",
-   "level": 1,
-   "cuisine": "Coffee",
-   "tag": "TikTok viral",
-   "order": "Filter coffee",
-   "address": "36 Rue de Turbigo",
-   "night": false,
-   "closed": [
-    "01-01"
-   ]
-  },
-  {
-   "id": "copains",
-   "name": "Copains Le Studio",
-   "kind": "cafe",
-   "lat": 48.870571,
-   "lon": 2.363462,
-   "minutes": 30,
-   "why": "Gluten-free bakery café that a Paris creator called maybe the best coffee shop in town.",
-   "hoursText": "Daily 8:00 to 20:00",
-   "priceText": "€€",
-   "rules": [
-    {
-     "week": [
-      [
-       [
-        540,
-        1140
-       ]
-      ],
-      [
-       [
-        540,
-        1140
-       ]
-      ],
-      [
-       [
-        540,
-        1140
-       ]
-      ],
-      [
-       [
-        540,
-        1140
-       ]
-      ],
-      [
-       [
-        540,
-        1140
-       ]
-      ],
-      [
-       [
-        540,
-        1140
-       ]
-      ],
-      [
-       [
-        540,
-        1140
-       ]
-      ]
-     ],
-     "on": "2027-01-01"
-    },
-    {
-     "week": [
-      [
-       [
-        480,
-        1080
-       ]
-      ],
-      [
-       [
-        480,
-        1080
-       ]
-      ],
-      [
-       [
-        480,
-        1080
-       ]
-      ],
-      [
-       [
-        480,
-        1080
-       ]
-      ],
-      [
-       [
-        480,
-        1080
-       ]
-      ],
-      [
-       [
-        480,
-        1080
-       ]
-      ],
-      [
-       [
-        480,
-        1080
-       ]
-      ]
-     ],
-     "on": "2026-12-31"
-    },
-    {
-     "week": [
-      [
-       [
-        480,
-        1200
-       ]
-      ],
-      [
-       [
-        480,
-        1200
-       ]
-      ],
-      [
-       [
-        480,
-        1200
-       ]
-      ],
-      [
-       [
-        480,
-        1200
-       ]
-      ],
-      [
-       [
-        480,
-        1200
-       ]
-      ],
-      [
-       [
-        480,
-        1200
-       ]
-      ],
-      [
-       [
-        480,
-        1200
-       ]
-      ]
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://www.tiktok.com/@frenchguytheo/video/7419734700073176353",
-     "label": "TikTok, 11.9K likes"
-    }
-   ],
-   "meal": "snack",
-   "level": 2,
-   "cuisine": "Coffee",
-   "tag": "TikTok viral",
-   "order": "Golden latte and a pastry",
-   "address": "22 Rue Yves Toudic",
-   "night": false,
-   "closed": [],
-   "buy": "Everything is gluten free."
+   "photo": "Crookie.jpg",
+   "tiktok": 3
   },
   {
    "id": "maurice",
@@ -2599,7 +1766,8 @@
    "address": "14 Rue Rambuteau",
    "night": false,
    "closed": [],
-   "photo": "Matcha latte.jpg"
+   "photo": "Matcha latte.jpg",
+   "tiktok": 3
   },
   {
    "id": "kurage",
@@ -2757,6 +1925,14 @@
     {
      "url": "https://www.tiktok.com/discover/kurage-matcha-paris",
      "label": "TikTok, Kura-ge videos"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6a7b66130000000026035178",
+     "label": "RedNote, matcha specialists, 155 likes"
+    },
+    {
+     "url": "https://www.tiktok.com/@wellnessbyserena_/video/7629803040538660109",
+     "label": "TikTok, best matcha in Paris"
     }
    ],
    "meal": "snack",
@@ -2768,93 +1944,9 @@
    "night": false,
    "closed": [],
    "buy": "Almost no seats, best to take away.",
-   "photo": "Matcha Green Tea Latte (35487991553).jpg"
-  },
-  {
-   "id": "umami",
-   "name": "Umami Matcha Café",
-   "kind": "cafe",
-   "lat": 48.866523,
-   "lon": 2.363585,
-   "minutes": 40,
-   "why": "Calm Japanese café with a grocery corner and matcha in drinks and cakes.",
-   "hoursText": "Weekdays 9:00 to 19:00, weekends 10:00 to 19:00. Closed until 2 January 2027.",
-   "priceText": "€",
-   "rules": [
-    {
-     "week": [
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      []
-     ],
-     "until": "2027-01-02"
-    },
-    {
-     "week": [
-      [
-       [
-        600,
-        1140
-       ]
-      ],
-      [
-       [
-        540,
-        1140
-       ]
-      ],
-      [
-       [
-        540,
-        1140
-       ]
-      ],
-      [
-       [
-        540,
-        1140
-       ]
-      ],
-      [
-       [
-        540,
-        1140
-       ]
-      ],
-      [
-       [
-        540,
-        1140
-       ]
-      ],
-      [
-       [
-        600,
-        1140
-       ]
-      ]
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://www.tiktok.com/@leparisfoodalex/video/7460550540246764822",
-     "label": "TikTok, 4 matcha addresses"
-    }
-   ],
-   "meal": "snack",
-   "level": 1,
-   "cuisine": "Matcha",
-   "tag": "TikTok viral",
-   "order": "Matcha cappuccino and matcha babka",
-   "address": "22 Rue Béranger",
-   "night": false,
-   "closed": [],
-   "photo": "Matcha tea latte with rosetta latte art.jpg"
+   "photo": "Matcha Green Tea Latte (35487991553).jpg",
+   "recs": 2,
+   "tiktok": 6
   },
   {
    "id": "biubiu",
@@ -2941,372 +2033,29 @@
     {
      "url": "https://worldjournal.com/wj/story/121343/9797374",
      "label": "World Journal, the queue story"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6ab2e269000000000202bd98",
+     "label": "RedNote, 12 Asian places, 400 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6a95f7a3000000000d025fc6",
+     "label": "RedNote, second trip, 498 likes"
     }
    ],
    "meal": "meal",
    "level": 1,
    "cuisine": "Malatang",
-   "tag": "TikTok viral",
+   "tag": "RedNote pick",
    "order": "Your own malatang bowl",
    "address": "36 Rue de Richelieu",
    "night": false,
    "closed": [],
    "buy": "Come 30 minutes before opening to avoid the queue.",
    "photo": "Malatang bowl.jpg",
-   "hotUntil": "2027-01-27"
-  },
-  {
-   "id": "malamala",
-   "name": "Mala Mala",
-   "kind": "food",
-   "lat": 48.868237,
-   "lon": 2.355477,
-   "minutes": 50,
-   "why": "Build-your-own malatang with a choice of broths, open all afternoon.",
-   "hoursText": "Daily 12:00 to 22:00",
-   "priceText": "€",
-   "rules": [
-    {
-     "week": [
-      [
-       [
-        720,
-        1320
-       ]
-      ],
-      [
-       [
-        720,
-        1320
-       ]
-      ],
-      [
-       [
-        720,
-        1320
-       ]
-      ],
-      [
-       [
-        720,
-        1320
-       ]
-      ],
-      [
-       [
-        720,
-        1320
-       ]
-      ],
-      [
-       [
-        720,
-        1320
-       ]
-      ],
-      [
-       [
-        720,
-        1320
-       ]
-      ]
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://www.tiktok.com/@hunterfood.fr/video/7620882948174138646",
-     "label": "TikTok, 31.1K likes, invited visit"
-    }
-   ],
-   "meal": "meal",
-   "level": 1,
-   "cuisine": "Malatang",
-   "tag": "TikTok viral",
-   "order": "Malatang in bone broth",
-   "address": "324 Rue Saint-Martin",
-   "night": false,
-   "closed": [],
-   "photo": "Malatang-Yangguofu.jpg"
-  },
-  {
-   "id": "ateliermalatang",
-   "name": "Atelier Malatang",
-   "kind": "food",
-   "lat": 48.873971,
-   "lon": 2.347508,
-   "minutes": 50,
-   "why": "Homemade broths, from old-style Shenyang to green pepper. Known for its cold beef-tendon noodles.",
-   "hoursText": "12:00 to 14:30 and 18:30 to 22:30, closed Thursday",
-   "priceText": "€",
-   "rules": [
-    {
-     "week": [
-      [
-       [
-        720,
-        870
-       ],
-       [
-        1110,
-        1350
-       ]
-      ],
-      [
-       [
-        720,
-        870
-       ],
-       [
-        1110,
-        1350
-       ]
-      ],
-      [
-       [
-        720,
-        870
-       ],
-       [
-        1110,
-        1350
-       ]
-      ],
-      [
-       [
-        720,
-        870
-       ],
-       [
-        1110,
-        1350
-       ]
-      ],
-      [
-       [
-        720,
-        870
-       ],
-       [
-        1110,
-        1350
-       ]
-      ],
-      [
-       [
-        720,
-        870
-       ],
-       [
-        1110,
-        1350
-       ]
-      ],
-      [
-       [
-        720,
-        870
-       ],
-       [
-        1110,
-        1350
-       ]
-      ]
-     ],
-     "on": "2026-12-31"
-    },
-    {
-     "week": [
-      [
-       [
-        720,
-        870
-       ],
-       [
-        1110,
-        1350
-       ]
-      ],
-      [
-       [
-        720,
-        870
-       ],
-       [
-        1110,
-        1350
-       ]
-      ],
-      [
-       [
-        720,
-        870
-       ],
-       [
-        1110,
-        1350
-       ]
-      ],
-      [
-       [
-        720,
-        870
-       ],
-       [
-        1110,
-        1350
-       ]
-      ],
-      [],
-      [
-       [
-        720,
-        870
-       ],
-       [
-        1110,
-        1350
-       ]
-      ],
-      [
-       [
-        720,
-        870
-       ],
-       [
-        1110,
-        1350
-       ]
-      ]
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://playinparis.com/atelier-malatang-2024/",
-     "label": "Play in Paris, full review"
-    },
-    {
-     "url": "https://www.tiktok.com/@hunterfood.fr/video/7581920757320666390",
-     "label": "TikTok, 3,211 likes, invited visit"
-    }
-   ],
-   "meal": "meal",
-   "level": 1,
-   "cuisine": "Malatang",
-   "tag": "TikTok viral",
-   "order": "Malatang and beef-tendon cold noodles",
-   "address": "3 Rue Richer",
-   "night": false,
-   "closed": [],
-   "photo": "Bowl of YGF Malatang.jpg"
-  },
-  {
-   "id": "qianxi",
-   "name": "Qianxi Hot Pot",
-   "kind": "food",
-   "lat": 48.860406,
-   "lon": 2.345904,
-   "minutes": 100,
-   "why": "Hotpot by Châtelet with a big sauce, side dish and fruit bar. RedNote loves the fish-maw chicken broth.",
-   "hoursText": "Daily 11:30 to 15:00 and 18:15 to 23:00",
-   "priceText": "€€",
-   "rules": [
-    {
-     "week": [
-      [
-       [
-        690,
-        900
-       ],
-       [
-        1095,
-        1380
-       ]
-      ],
-      [
-       [
-        690,
-        900
-       ],
-       [
-        1095,
-        1380
-       ]
-      ],
-      [
-       [
-        690,
-        900
-       ],
-       [
-        1095,
-        1380
-       ]
-      ],
-      [
-       [
-        690,
-        900
-       ],
-       [
-        1095,
-        1380
-       ]
-      ],
-      [
-       [
-        690,
-        900
-       ],
-       [
-        1095,
-        1380
-       ]
-      ],
-      [
-       [
-        690,
-        900
-       ],
-       [
-        1095,
-        1380
-       ]
-      ],
-      [
-       [
-        690,
-        900
-       ],
-       [
-        1095,
-        1380
-       ]
-      ]
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://www.xiaohongshu.com/explore/69cc1988000000001f001dc1",
-     "label": "RedNote, hotpot of my life"
-    },
-    {
-     "url": "https://www.tiktok.com/@qianxihotpot",
-     "label": "TikTok, Qianxi"
-    }
-   ],
-   "meal": "meal",
-   "level": 2,
-   "cuisine": "Hotpot",
-   "tag": "RedNote pick",
-   "order": "Fish-maw chicken broth and brown sugar rice cakes",
-   "address": "19 Rue des Halles",
-   "night": false,
-   "closed": [],
-   "buy": "About €50 each with premium beef.",
-   "photo": "Chinese hotpot.jpg"
+   "hotUntil": "2027-01-27",
+   "recs": 4,
+   "tiktok": 4
   },
   {
    "id": "xiaolongkan",
@@ -3398,6 +2147,10 @@
     {
      "url": "https://www.tiktok.com/discover/xiaolongkan-paris",
      "label": "TikTok, 37.9K likes"
+    },
+    {
+     "url": "https://www.tiktok.com/@manon.mange/video/7303180269148785953",
+     "label": "TikTok, a first hotpot"
     }
    ],
    "meal": "meal",
@@ -3409,7 +2162,8 @@
    "night": false,
    "closed": [],
    "buy": "Book ahead, it fills up.",
-   "photo": "Yuanyang Chongqing Hotpot Box Hill.jpg"
+   "photo": "Yuanyang Chongqing Hotpot Box Hill.jpg",
+   "tiktok": 3
   },
   {
    "id": "shudaxia",
@@ -3497,392 +2251,23 @@
     {
      "url": "https://www.tiktok.com/@resto.halal/video/7607407295076519190",
      "label": "TikTok, 12.1K likes"
+    },
+    {
+     "url": "https://www.tiktok.com/@laigre_douce/video/7448735076696870166",
+     "label": "TikTok, a hotpot palace"
     }
    ],
    "meal": "meal",
    "level": 2,
    "cuisine": "Hotpot",
-   "tag": "TikTok viral",
+   "tag": "RedNote pick",
    "order": "Milk-marinated beef",
    "address": "9 Rue Saint-Sabin",
    "night": false,
    "closed": [],
-   "photo": "Chongqing hotpot 2.jpg"
-  },
-  {
-   "id": "zuiyu",
-   "name": "Chengdu Kitchen Zui Yu",
-   "kind": "food",
-   "lat": 48.871813,
-   "lon": 2.327452,
-   "minutes": 75,
-   "why": "Sichuan cooking on a small street near Galeries Lafayette. The green-pepper sea bass is the reason to go.",
-   "hoursText": "Daily 12:00 to 15:00 and 18:00 to 22:30",
-   "priceText": "€€",
-   "rules": [
-    {
-     "week": [
-      [
-       [
-        720,
-        900
-       ],
-       [
-        1080,
-        1350
-       ]
-      ],
-      [
-       [
-        720,
-        900
-       ],
-       [
-        1080,
-        1350
-       ]
-      ],
-      [
-       [
-        720,
-        900
-       ],
-       [
-        1080,
-        1350
-       ]
-      ],
-      [
-       [
-        720,
-        900
-       ],
-       [
-        1080,
-        1350
-       ]
-      ],
-      [
-       [
-        720,
-        900
-       ],
-       [
-        1080,
-        1350
-       ]
-      ],
-      [
-       [
-        720,
-        900
-       ],
-       [
-        1080,
-        1350
-       ]
-      ],
-      [
-       [
-        720,
-        900
-       ],
-       [
-        1080,
-        1350
-       ]
-      ]
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://www.xiaohongshu.com/explore/69b84bde000000001b000d8d",
-     "label": "RedNote, real Sichuan food"
-    }
-   ],
-   "meal": "meal",
-   "level": 2,
-   "cuisine": "Chinese",
-   "tag": "RedNote pick",
-   "order": "Green-pepper sea bass",
-   "address": "28 Rue Godot de Mauroy",
-   "night": false,
-   "closed": [],
-   "buy": "Book for evenings and weekends."
-  },
-  {
-   "id": "orange",
-   "name": "Chez Orange",
-   "kind": "food",
-   "lat": 48.876397,
-   "lon": 2.342112,
-   "minutes": 75,
-   "why": "Small Sichuan place that students swear by, with huge casseroles to share.",
-   "hoursText": "12:00 to 14:30 and 18:30 to 22:30, closed Wednesday",
-   "priceText": "€€",
-   "rules": [
-    {
-     "week": [
-      [
-       [
-        720,
-        870
-       ],
-       [
-        1110,
-        1350
-       ]
-      ],
-      [
-       [
-        720,
-        870
-       ],
-       [
-        1110,
-        1350
-       ]
-      ],
-      [
-       [
-        720,
-        870
-       ],
-       [
-        1110,
-        1320
-       ]
-      ],
-      [],
-      [
-       [
-        720,
-        870
-       ],
-       [
-        1110,
-        1350
-       ]
-      ],
-      [
-       [
-        720,
-        870
-       ],
-       [
-        1110,
-        1350
-       ]
-      ],
-      [
-       [
-        720,
-        870
-       ],
-       [
-        1110,
-        1350
-       ]
-      ]
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://www.rednote.com/discovery/item/69764c19000000001a03056e",
-     "label": "RedNote, please never close"
-    }
-   ],
-   "meal": "meal",
-   "level": 2,
-   "cuisine": "Chinese",
-   "tag": "RedNote pick",
-   "order": "Green-pepper fish casserole",
-   "address": "15 Rue Lamartine",
-   "night": false,
-   "closed": [],
-   "buy": "Go in a group, the portions are big."
-  },
-  {
-   "id": "zhao",
-   "name": "La Taverne de Zhao",
-   "kind": "food",
-   "lat": 48.853865,
-   "lon": 2.338229,
-   "minutes": 55,
-   "why": "Hand-pulled noodles from Shaanxi for about €13, in Saint-Germain.",
-   "hoursText": "Daily 12:00 to 22:30, Friday to Sunday until 23:00",
-   "priceText": "€",
-   "rules": [
-    {
-     "week": [
-      [
-       [
-        720,
-        1380
-       ]
-      ],
-      [
-       [
-        720,
-        1350
-       ]
-      ],
-      [
-       [
-        720,
-        1350
-       ]
-      ],
-      [
-       [
-        720,
-        1350
-       ]
-      ],
-      [
-       [
-        720,
-        1350
-       ]
-      ],
-      [
-       [
-        720,
-        1380
-       ]
-      ],
-      [
-       [
-        720,
-        1380
-       ]
-      ]
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://www.tiktok.com/discover/la-taverne-zhao",
-     "label": "TikTok, 18.1K likes"
-    }
-   ],
-   "meal": "meal",
-   "level": 1,
-   "cuisine": "Chinese",
-   "tag": "TikTok viral",
-   "order": "Biang biang noodles",
-   "address": "82 Rue Mazarine",
-   "night": false,
-   "closed": [],
-   "photo": "Biang Biang Mian.jpg"
-  },
-  {
-   "id": "bigbang",
-   "name": "BIGBANG Marais",
-   "kind": "food",
-   "lat": 48.859369,
-   "lon": 2.349408,
-   "minutes": 90,
-   "why": "Korean barbecue you grill at the table, served with rice and six side dishes.",
-   "hoursText": "Daily 12:00 to 15:00 and 19:00 to 23:00",
-   "priceText": "€€",
-   "rules": [
-    {
-     "week": [
-      [
-       [
-        720,
-        900
-       ],
-       [
-        1140,
-        1380
-       ]
-      ],
-      [
-       [
-        720,
-        900
-       ],
-       [
-        1140,
-        1380
-       ]
-      ],
-      [
-       [
-        720,
-        900
-       ],
-       [
-        1140,
-        1380
-       ]
-      ],
-      [
-       [
-        720,
-        900
-       ],
-       [
-        1140,
-        1380
-       ]
-      ],
-      [
-       [
-        720,
-        900
-       ],
-       [
-        1140,
-        1380
-       ]
-      ],
-      [
-       [
-        720,
-        900
-       ],
-       [
-        1140,
-        1380
-       ]
-      ],
-      [
-       [
-        720,
-        900
-       ],
-       [
-        1140,
-        1380
-       ]
-      ]
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://www.tiktok.com/@leparisfoodalex/video/7223430904037821722",
-     "label": "TikTok, one of the best in Paris"
-    },
-    {
-     "url": "https://www.lebonbon.fr/paris/cuisine-du-monde/restaurant-coreen-paris/",
-     "label": "Le Bonbon, Korean picks"
-    }
-   ],
-   "meal": "meal",
-   "level": 2,
-   "cuisine": "Korean",
-   "tag": "TikTok viral",
-   "order": "Barbecue set and kimchi pancake",
-   "address": "20 Rue des Lombards",
-   "night": false,
-   "closed": [],
-   "photo": "Korean barbecue and side dishes.jpg"
+   "photo": "Chongqing hotpot 2.jpg",
+   "recs": 3,
+   "tiktok": 2
   },
   {
    "id": "jjin",
@@ -3962,6 +2347,10 @@
     {
      "url": "https://www.tiktok.com/@onigiri.spicy/video/7389322309288447264",
      "label": "TikTok, 42.4K likes, paid post"
+    },
+    {
+     "url": "https://www.tiktok.com/@paname_in_my_belly/video/7314708638487104800",
+     "label": "TikTok, new in Montparnasse"
     }
    ],
    "meal": "meal",
@@ -3973,71 +2362,147 @@
    "night": false,
    "closed": [],
    "buy": "Reserve, it gets crowded.",
-   "photo": "Samgyeopsal table.jpg"
+   "photo": "Samgyeopsal table.jpg",
+   "tiktok": 4
   },
   {
-   "id": "kbg",
-   "name": "KBG Korean Barbecue Grill",
+   "id": "kodawari",
+   "name": "Kodawari Ramen (Tsukiji)",
    "kind": "food",
-   "lat": 48.8536,
-   "lon": 2.331084,
-   "minutes": 85,
-   "why": "Halal, alcohol-free Korean barbecue and hotpot in Saint-Germain. Mocktails instead of soju.",
-   "hoursText": "Tuesday to Saturday 12:00 to 14:30 and 19:00 to 23:00",
+   "lat": 48.86434,
+   "lon": 2.33625,
+   "minutes": 50,
+   "why": "Ramen inside a full copy of a Tokyo fish market, next to the Louvre.",
+   "hoursText": "Daily 11:45 to 23:00",
+   "priceText": "€€",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        705,
+        1380
+       ]
+      ],
+      [
+       [
+        705,
+        1380
+       ]
+      ],
+      [
+       [
+        705,
+        1380
+       ]
+      ],
+      [
+       [
+        705,
+        1380
+       ]
+      ],
+      [
+       [
+        705,
+        1380
+       ]
+      ],
+      [
+       [
+        705,
+        1380
+       ]
+      ],
+      [
+       [
+        705,
+        1380
+       ]
+      ]
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.tiktok.com/@florianonair/video/7224151011647032602",
+     "label": "TikTok, best ramen in Paris"
+    },
+    {
+     "url": "https://www.tiktok.com/@helendeinefotografin/video/7293259783518358816",
+     "label": "TikTok, the fish market room"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6ab2e269000000000202bd98",
+     "label": "RedNote, 12 Asian places, 400 likes"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "12 Rue de Richelieu",
+   "cuisine": "Japanese",
+   "tag": "TikTok viral",
+   "order": "Sardine ramen or sea bream paitan",
+   "buy": "Expect a line. Some RedNote users found it too salty.",
+   "photo": "Tonkotsu ramen 2.jpg",
+   "meal": "meal",
+   "level": 2,
+   "recs": 2,
+   "tiktok": 7
+  },
+  {
+   "id": "escargot",
+   "name": "L’Escargot Montorgueil",
+   "kind": "food",
+   "lat": 48.86419,
+   "lon": 2.34672,
+   "minutes": 80,
+   "why": "A historic snail restaurant that many RedNote travellers put first.",
+   "hoursText": "Daily 12:00 to 22:00",
    "priceText": "€€€",
    "rules": [
     {
      "week": [
-      [],
-      [],
       [
        [
         720,
-        870
-       ],
-       [
-        1140,
-        1380
+        1320
        ]
       ],
       [
        [
         720,
-        870
-       ],
-       [
-        1140,
-        1380
+        1320
        ]
       ],
       [
        [
         720,
-        870
-       ],
-       [
-        1140,
-        1380
+        1320
        ]
       ],
       [
        [
         720,
-        870
-       ],
-       [
-        1140,
-        1380
+        1320
        ]
       ],
       [
        [
         720,
-        900
-       ],
+        1320
+       ]
+      ],
+      [
        [
-        1140,
-        1380
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
        ]
       ]
      ]
@@ -4045,120 +2510,86 @@
    ],
    "sources": [
     {
-     "url": "https://www.tiktok.com/@ali.labrigade/video/7428263143236766983",
-     "label": "TikTok, 54.7K likes"
+     "url": "https://www.xiaohongshu.com/explore/6a61f0a30000000013027a23",
+     "label": "RedNote, 7 places in Paris, 1,115 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6a81a91f0000000005021de3",
+     "label": "RedNote, 11 places, 1,173 likes"
     }
    ],
+   "closed": [],
+   "night": false,
+   "address": "38 Rue Montorgueil",
+   "cuisine": "French",
+   "tag": "RedNote pick",
+   "order": "Three-flavour snails, then beef with foie gras",
+   "buy": "Book ahead. Opinions are split.",
    "meal": "meal",
    "level": 3,
-   "cuisine": "Korean",
-   "tag": "TikTok viral",
-   "order": "Marinated beef for the grill",
-   "address": "14 Rue du Dragon",
-   "night": false,
-   "closed": [],
-   "photo": "Korean BBQ (30252991226).jpg"
+   "recs": 4
   },
   {
-   "id": "jubey",
-   "name": "Udon Jubey",
+   "id": "renommee",
+   "name": "La Renommée",
    "kind": "food",
-   "lat": 48.86646,
-   "lon": 2.335525,
-   "minutes": 45,
-   "why": "Udon bar in the Japanese quarter. The counter by the kitchen is the best seat.",
-   "hoursText": "Daily 11:30 to 22:00",
-   "priceText": "€",
+   "lat": 48.86113,
+   "lon": 2.34315,
+   "minutes": 90,
+   "why": "A 1920s-style dining room that TikTok calls the best dinner in Paris.",
+   "hoursText": "Daily 17:30 to 22:30, Friday and Saturday also 12:00 to 14:00",
+   "priceText": "€€€",
    "rules": [
     {
      "week": [
       [
        [
-        690,
-        900
+        1050,
+        1350
        ]
       ],
       [
        [
-        690,
-        900
+        1050,
+        1350
        ]
       ],
       [
        [
-        690,
-        900
+        1050,
+        1350
        ]
       ],
       [
        [
-        690,
-        900
+        1050,
+        1350
        ]
       ],
       [
        [
-        690,
-        900
+        1050,
+        1350
        ]
       ],
       [
        [
-        690,
-        900
+        720,
+        840
+       ],
+       [
+        1050,
+        1350
        ]
       ],
       [
        [
-        690,
-        900
-       ]
-      ]
-     ],
-     "on": "2026-12-31"
-    },
-    {
-     "week": [
-      [
+        720,
+        840
+       ],
        [
-        690,
-        1320
-       ]
-      ],
-      [
-       [
-        690,
-        1320
-       ]
-      ],
-      [
-       [
-        690,
-        1320
-       ]
-      ],
-      [
-       [
-        690,
-        1320
-       ]
-      ],
-      [
-       [
-        690,
-        1320
-       ]
-      ],
-      [
-       [
-        690,
-        1320
-       ]
-      ],
-      [
-       [
-        690,
-        1320
+        1050,
+        1350
        ]
       ]
      ]
@@ -4166,232 +2597,100 @@
    ],
    "sources": [
     {
-     "url": "https://www.tiktok.com/@onigiri.spicy/video/7243826775342484762",
-     "label": "TikTok, real udon"
+     "url": "https://www.tiktok.com/@briancantstopeating/video/7494452750093208878",
+     "label": "TikTok, 8,949 likes"
+    },
+    {
+     "url": "https://www.tiktok.com/@mattjames9191/video/7389024834358922538",
+     "label": "TikTok, the full order with prices"
     }
    ],
-   "meal": "meal",
-   "level": 1,
-   "cuisine": "Japanese",
-   "tag": "TikTok viral",
-   "order": "Hot udon with tempura",
-   "address": "39 Rue Sainte-Anne",
-   "night": false,
    "closed": [],
-   "photo": "Udon-M1336.jpg"
+   "night": false,
+   "address": "95 Rue Saint-Honoré",
+   "cuisine": "French",
+   "tag": "TikTok viral",
+   "order": "Filet aux poivres and escargots",
+   "buy": "Hard to book, so plan early. The fillet is about €75.",
+   "meal": "meal",
+   "level": 3,
+   "tiktok": 5
   },
   {
-   "id": "menkicchi",
-   "name": "Menkicchi Ramen",
+   "id": "jantchi",
+   "name": "JanTchi",
    "kind": "food",
-   "lat": 48.866521,
-   "lon": 2.335564,
-   "minutes": 45,
-   "why": "Called the best ramen in Paris on TikTok, about €14 a bowl.",
-   "hoursText": "Daily 11:30 to 15:00 and 18:30 to 22:15, Friday to Sunday without a break",
-   "priceText": "€",
+   "lat": 48.86602,
+   "lon": 2.33602,
+   "minutes": 60,
+   "why": "The Korean place near the Louvre that RedNote users keep going back to.",
+   "hoursText": "Daily 12:00 to 14:45 and 18:30 to 22:15, Saturday 11:45 to 22:30, Sunday 12:00 to 16:00",
+   "priceText": "€€",
    "rules": [
     {
      "week": [
-      [
-       [
-        690,
-        900
-       ]
-      ],
-      [
-       [
-        690,
-        900
-       ]
-      ],
-      [
-       [
-        690,
-        900
-       ]
-      ],
-      [
-       [
-        690,
-        900
-       ]
-      ],
-      [
-       [
-        690,
-        900
-       ]
-      ],
-      [
-       [
-        690,
-        900
-       ]
-      ],
-      [
-       [
-        690,
-        900
-       ]
-      ]
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
      ],
-     "on": "2026-12-31"
+     "on": "2027-01-01"
     },
     {
      "week": [
       [
        [
-        690,
-        1335
-       ]
-      ],
-      [
-       [
-        690,
-        900
-       ],
-       [
-        1110,
-        1335
-       ]
-      ],
-      [
-       [
-        690,
-        900
-       ],
-       [
-        1110,
-        1335
-       ]
-      ],
-      [
-       [
-        690,
-        900
-       ],
-       [
-        1110,
-        1335
-       ]
-      ],
-      [
-       [
-        690,
-        900
-       ],
-       [
-        1110,
-        1335
-       ]
-      ],
-      [
-       [
-        690,
-        1335
-       ]
-      ],
-      [
-       [
-        690,
-        1335
-       ]
-      ]
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://www.tiktok.com/@redhead.in.paris/video/7293556742686870817",
-     "label": "TikTok, best ramen in Paris"
-    }
-   ],
-   "meal": "meal",
-   "level": 1,
-   "cuisine": "Japanese",
-   "tag": "TikTok viral",
-   "order": "Ramen",
-   "address": "41 Rue Sainte-Anne",
-   "night": false,
-   "closed": [],
-   "buy": "No reservations.",
-   "photo": "Tonkotsu ramen 2.jpg"
-  },
-  {
-   "id": "hohei",
-   "name": "Gyoza Hohei",
-   "kind": "food",
-   "lat": 48.866208,
-   "lon": 2.335392,
-   "minutes": 45,
-   "why": "Paris branch of a Kyoto gyoza shop, with onigiri and small home-style dishes.",
-   "hoursText": "Daily from 11:30 to 14:30 or later, evenings from 18:00 or 18:30 to 22:30",
-   "priceText": "€",
-   "rules": [
-    {
-     "week": [
-      [
-       [
-        690,
-        900
-       ]
-      ],
-      [
-       [
-        690,
-        900
-       ]
-      ],
-      [
-       [
-        690,
-        900
-       ]
-      ],
-      [
-       [
-        690,
-        900
-       ]
-      ],
-      [
-       [
-        690,
-        900
-       ]
-      ],
-      [
-       [
-        690,
-        900
-       ]
-      ],
-      [
-       [
-        690,
-        900
-       ]
-      ]
-     ],
-     "on": "2026-12-31"
-    },
-    {
-     "week": [
-      [
-       [
-        690,
+        720,
         960
-       ],
-       [
-        1080,
-        1350
        ]
       ],
       [
        [
-        690,
-        870
+        720,
+        885
+       ],
+       [
+        1110,
+        1335
+       ]
+      ],
+      [
+       [
+        720,
+        885
+       ],
+       [
+        1110,
+        1335
+       ]
+      ],
+      [
+       [
+        720,
+        885
+       ],
+       [
+        1110,
+        1335
+       ]
+      ],
+      [
+       [
+        720,
+        885
+       ],
+       [
+        1110,
+        1335
+       ]
+      ],
+      [
+       [
+        720,
+        885
        ],
        [
         1110,
@@ -4400,51 +2699,7 @@
       ],
       [
        [
-        690,
-        900
-       ],
-       [
-        1080,
-        1350
-       ]
-      ],
-      [
-       [
-        690,
-        900
-       ],
-       [
-        1080,
-        1350
-       ]
-      ],
-      [
-       [
-        690,
-        900
-       ],
-       [
-        1080,
-        1350
-       ]
-      ],
-      [
-       [
-        690,
-        900
-       ],
-       [
-        1080,
-        1350
-       ]
-      ],
-      [
-       [
-        690,
-        960
-       ],
-       [
-        1080,
+        705,
         1350
        ]
       ]
@@ -4453,31 +2708,31 @@
    ],
    "sources": [
     {
-     "url": "https://www.tiktok.com/@onigiri.spicy/video/7376314203264634144",
-     "label": "TikTok, from Kyoto"
+     "url": "https://www.xiaohongshu.com/explore/6aff403e000000002b018c80",
+     "label": "RedNote, my favourite Korean food"
     }
    ],
-   "meal": "meal",
-   "level": 1,
-   "cuisine": "Japanese",
-   "tag": "TikTok viral",
-   "order": "House gyoza set",
-   "address": "11 bis Rue Sainte-Anne",
-   "night": false,
    "closed": [
     "01-01"
-   ]
+   ],
+   "night": false,
+   "address": "6 Rue Thérèse",
+   "cuisine": "Korean",
+   "tag": "RedNote pick",
+   "order": "Stone-pot bibimbap and kimchi pancake",
+   "meal": "meal",
+   "level": 2,
+   "recs": 4
   },
   {
-   "night": false,
-   "id": "swissbutter",
-   "name": "Swiss Butter",
+   "id": "otto",
+   "name": "Otto",
    "kind": "food",
-   "lat": 48.872363,
-   "lon": 2.342756,
-   "minutes": 60,
-   "why": "Steak frites with a butter sauce that keeps going viral on TikTok and Instagram. The first Paris branch opened in 2026.",
-   "hoursText": "Daily 12:00 to 0:00",
+   "lat": 48.84485,
+   "lon": 2.34937,
+   "minutes": 70,
+   "why": "Small creative plates at a counter around the kitchen, listed by Michelin.",
+   "hoursText": "Daily 12:00 to 14:15 and 19:00 to 0:00, weekends without a break",
    "priceText": "€€",
    "rules": [
     {
@@ -4491,30 +2746,50 @@
       [
        [
         720,
+        855
+       ],
+       [
+        1140,
         1440
        ]
       ],
       [
        [
         720,
+        855
+       ],
+       [
+        1140,
         1440
        ]
       ],
       [
        [
         720,
+        855
+       ],
+       [
+        1140,
         1440
        ]
       ],
       [
        [
         720,
+        855
+       ],
+       [
+        1140,
         1440
        ]
       ],
       [
        [
         720,
+        855
+       ],
+       [
+        1140,
         1440
        ]
       ],
@@ -4529,74 +2804,283 @@
    ],
    "sources": [
     {
-     "url": "https://www.vanityteen.com/paris-has-a-new-obsession-and-it-tastes-like-swiss-butter/",
-     "label": "Vanity Teen, the TikTok obsession"
+     "url": "https://www.xiaohongshu.com/explore/6a0d798f000000003701ef7a",
+     "label": "RedNote, with the bill, 769 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6a87397a000000001d01f5d8",
+     "label": "RedNote, nine dishes ranked, 275 likes"
     }
    ],
+   "closed": [],
+   "night": false,
+   "address": "5 Rue Mouffetard",
+   "cuisine": "French",
+   "tag": "RedNote pick",
+   "order": "Beef tataki and razor clams",
+   "buy": "Book ahead, or come right at opening.",
    "meal": "meal",
    "level": 2,
-   "cuisine": "French",
-   "tag": "TikTok viral",
-   "order": "Steak frites with the house butter sauce",
-   "address": "13 Rue du Faubourg Montmartre",
-   "buy": "No reservations. Mains cost about €20.",
-   "closed": [],
-   "hotUntil": "2027-01-27"
+   "recs": 3
   },
   {
-   "night": false,
-   "id": "buttershop",
-   "name": "Le Butter Shop",
-   "kind": "cafe",
-   "lat": 48.847517,
-   "lon": 2.309836,
-   "minutes": 25,
-   "why": "A tiny shop that sells only butter, in about 30 flavours. Its videos bring queues, and you can taste before you buy.",
-   "hoursText": "Monday to Saturday 11:00 to 19:00",
+   "id": "sanhe",
+   "name": "Carnet de Voyage",
+   "kind": "food",
+   "lat": 48.87607,
+   "lon": 2.32774,
+   "minutes": 50,
+   "why": "Big, cheap Yunnan rice noodles near Saint-Lazare.",
+   "hoursText": "Monday to Saturday 12:00 to 15:00 and 18:00 to 22:00, closed Sunday",
    "priceText": "€",
+   "rules": [
+    {
+     "week": [
+      [],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1080,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1080,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1080,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1080,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1080,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1080,
+        1320
+       ]
+      ]
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.xiaohongshu.com/explore/6aff6dde0000000016032b80",
+     "label": "RedNote, Chinese food I keep, 99 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6a791a760000000028005b97",
+     "label": "RedNote, Chinese food guide"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "4 Rue de Budapest",
+   "cuisine": "Chinese",
+   "tag": "RedNote pick",
+   "order": "Yunnan rice noodles",
+   "buy": "Small and crowded. Two RedNote posts were not happy.",
+   "meal": "meal",
+   "level": 1,
+   "recs": 4
+  },
+  {
+   "id": "benedict",
+   "name": "Benedict",
+   "kind": "food",
+   "lat": 48.85818,
+   "lon": 2.35614,
+   "minutes": 65,
+   "why": "The famous foie gras burger and egg brunch in the Marais.",
+   "hoursText": "Weekdays 12:00 to 15:00 and 19:30 to 23:00, weekends 11:00 to 17:30 and 18:45 to 23:00",
+   "priceText": "€€",
    "rules": [
     {
      "week": [
       [
        [
         660,
-        960
+        1050
+       ],
+       [
+        1125,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1170,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1170,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1170,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1170,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1170,
+        1380
        ]
       ],
       [
        [
         660,
-        960
+        1050
+       ],
+       [
+        1125,
+        1410
+       ]
+      ]
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.xiaohongshu.com/explore/6ab2e269000000000202bd98",
+     "label": "RedNote, 12 Asian places, 400 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6a70bc7600000000220150dc",
+     "label": "RedNote, my Paris guide"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "19 Rue Sainte-Croix de la Bretonnerie",
+   "cuisine": "French",
+   "tag": "RedNote pick",
+   "order": "Foie gras burger",
+   "buy": "Opinions are split. One user got cold foie gras.",
+   "meal": "meal",
+   "level": 2,
+   "recs": 3
+  },
+  {
+   "id": "carrepain",
+   "name": "Carré Pain de Mie",
+   "kind": "cafe",
+   "lat": 48.86019,
+   "lon": 2.35631,
+   "minutes": 35,
+   "why": "A Japanese milk-bread shop, the most recommended snack of our RedNote sample.",
+   "hoursText": "Daily 10:00 to 20:00",
+   "priceText": "€€",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        600,
+        1140
        ]
       ],
       [
        [
-        660,
-        960
+        600,
+        1140
        ]
       ],
       [
        [
-        660,
-        960
+        600,
+        1140
        ]
       ],
       [
        [
-        660,
-        960
+        600,
+        1140
        ]
       ],
       [
        [
-        660,
-        960
+        600,
+        1140
        ]
       ],
       [
        [
-        660,
-        960
+        600,
+        1140
+       ]
+      ],
+      [
+       [
+        600,
+        1140
        ]
       ]
      ],
@@ -4605,39 +3089,393 @@
     {
      "week": [
       [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+     ],
+     "on": "2027-01-01"
+    },
+    {
+     "week": [
       [
        [
-        660,
+        600,
+        1200
+       ]
+      ],
+      [
+       [
+        600,
+        1200
+       ]
+      ],
+      [
+       [
+        600,
+        1200
+       ]
+      ],
+      [
+       [
+        600,
+        1200
+       ]
+      ],
+      [
+       [
+        600,
+        1200
+       ]
+      ],
+      [
+       [
+        600,
+        1200
+       ]
+      ],
+      [
+       [
+        600,
+        1200
+       ]
+      ]
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.xiaohongshu.com/explore/6ab2e269000000000202bd98",
+     "label": "RedNote, 12 Asian places, 400 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6a95f7a3000000000d025fc6",
+     "label": "RedNote, second trip, 498 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6a9e6f4d000000002802adba",
+     "label": "RedNote, tested in Paris, 994 likes"
+    }
+   ],
+   "closed": [
+    "01-01"
+   ],
+   "night": false,
+   "address": "5 Rue Rambuteau",
+   "cuisine": "Desserts",
+   "tag": "RedNote pick",
+   "order": "Fried prawn toast or French toast",
+   "meal": "snack",
+   "level": 2,
+   "recs": 5
+  },
+  {
+   "id": "amamdacotan",
+   "name": "AMAM DACOTAN",
+   "kind": "cafe",
+   "lat": 48.86197,
+   "lon": 2.36728,
+   "minutes": 25,
+   "why": "A bakery from Fukuoka that looks like a storybook house.",
+   "hoursText": "Daily 9:00 to 18:00",
+   "priceText": "€€",
+   "rules": [
+    {
+     "week": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+     ],
+     "on": "2026-12-31"
+    },
+    {
+     "week": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+     ],
+     "on": "2027-01-01"
+    },
+    {
+     "week": [
+      [
+       [
+        540,
+        1080
+       ]
+      ],
+      [
+       [
+        540,
+        1080
+       ]
+      ],
+      [
+       [
+        540,
+        1080
+       ]
+      ],
+      [
+       [
+        540,
+        1080
+       ]
+      ],
+      [
+       [
+        540,
+        1080
+       ]
+      ],
+      [
+       [
+        540,
+        1080
+       ]
+      ],
+      [
+       [
+        540,
+        1080
+       ]
+      ]
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.xiaohongshu.com/explore/6ab2e269000000000202bd98",
+     "label": "RedNote, 12 Asian places, 400 likes"
+    }
+   ],
+   "closed": [
+    "01-01"
+   ],
+   "night": false,
+   "address": "20 Boulevard des Filles du Calvaire",
+   "cuisine": "Desserts",
+   "tag": "RedNote pick",
+   "order": "Mentaiko baguette",
+   "meal": "snack",
+   "level": 2,
+   "recs": 4
+  },
+  {
+   "id": "isabelle",
+   "name": "La Maison d’Isabelle",
+   "kind": "cafe",
+   "lat": 48.84984,
+   "lon": 2.34828,
+   "minutes": 15,
+   "why": "The 2018 best-croissant winner, still under €2.",
+   "hoursText": "Tuesday to Friday 6:00 to 20:00",
+   "priceText": "€",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        360,
         1140
        ]
       ],
       [
        [
-        660,
+        360,
         1140
        ]
       ],
       [
        [
-        660,
+        360,
         1140
        ]
       ],
       [
        [
-        660,
+        360,
         1140
        ]
       ],
       [
        [
-        660,
+        360,
         1140
        ]
       ],
       [
        [
-        660,
+        360,
+        1140
+       ]
+      ],
+      [
+       [
+        360,
+        1140
+       ]
+      ]
+     ],
+     "on": "2026-12-31"
+    },
+    {
+     "week": [
+      [
+       [
+        360,
+        1020
+       ]
+      ],
+      [
+       [
+        360,
+        1020
+       ]
+      ],
+      [
+       [
+        360,
+        1020
+       ]
+      ],
+      [
+       [
+        360,
+        1020
+       ]
+      ],
+      [
+       [
+        360,
+        1020
+       ]
+      ],
+      [
+       [
+        360,
+        1020
+       ]
+      ],
+      [
+       [
+        360,
+        1020
+       ]
+      ]
+     ],
+     "on": "2027-01-01"
+    },
+    {
+     "week": [
+      [],
+      [],
+      [
+       [
+        360,
+        1200
+       ]
+      ],
+      [
+       [
+        360,
+        1200
+       ]
+      ],
+      [
+       [
+        360,
+        1200
+       ]
+      ],
+      [
+       [
+        360,
+        1200
+       ]
+      ],
+      []
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.xiaohongshu.com/explore/6874c74100000000100105be",
+     "label": "RedNote, best croissants, 361 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6a9e6f4d000000002802adba",
+     "label": "RedNote, tested in Paris, 994 likes"
+    },
+    {
+     "url": "https://www.tiktok.com/@sistersnacking/video/7368571549789523243",
+     "label": "TikTok, ranked first of 8 bakeries"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "47 ter Boulevard Saint-Germain",
+   "cuisine": "Desserts",
+   "tag": "TikTok viral",
+   "order": "Butter croissant",
+   "buy": "Check weekends first. Google shows it closed now.",
+   "meal": "snack",
+   "level": 1,
+   "recs": 2,
+   "tiktok": 3
+  },
+  {
+   "id": "mamiche",
+   "name": "Mamiche",
+   "kind": "cafe",
+   "lat": 48.88009,
+   "lon": 2.34354,
+   "minutes": 15,
+   "why": "The bakery TikTok travellers name most, for babka and pain au chocolat.",
+   "hoursText": "Tuesday to Friday 8:00 to 20:00, Saturday until 19:00",
+   "priceText": "€",
+   "rules": [
+    {
+     "week": [
+      [],
+      [],
+      [
+       [
+        480,
+        1200
+       ]
+      ],
+      [
+       [
+        480,
+        1200
+       ]
+      ],
+      [
+       [
+        480,
+        1200
+       ]
+      ],
+      [
+       [
+        480,
+        1200
+       ]
+      ],
+      [
+       [
+        480,
         1140
        ]
       ]
@@ -4646,21 +3484,25 @@
    ],
    "sources": [
     {
-     "url": "https://www.irishtimes.com/food/2026/11/17/i-had-someone-ask-me-for-kerrygold-the-viral-paris-butter-shop-riding-a-wave-of-social-media-likes/",
-     "label": "Irish Times, the viral butter shop"
+     "url": "https://www.tiktok.com/@kaitlyneats/video/7508476585784184086",
+     "label": "TikTok, 39.1K likes"
+    },
+    {
+     "url": "https://www.tiktok.com/@suzyandaustin/video/7377475872900631841",
+     "label": "TikTok, 23.3K likes"
     }
    ],
+   "closed": [],
+   "night": false,
+   "address": "45 Rue Condorcet",
+   "cuisine": "Desserts",
+   "tag": "TikTok viral",
+   "order": "Chocolate babka",
+   "buy": "No seats, takeaway only.",
    "meal": "snack",
    "level": 1,
-   "cuisine": "Food shop",
-   "tag": "TikTok viral",
-   "order": "Flavoured butter to take home",
-   "address": "3 Rue Bouchut",
-   "buy": "They vacuum-pack butter for your luggage.",
-   "closed": [
-    "01-01"
-   ],
-   "hotUntil": "2027-01-27"
+   "recs": 1,
+   "tiktok": 5
   }
  ],
  "text": {
@@ -5008,7 +3850,44 @@
     "RedNote, the two best matcha shops, 92 likes": "小紅書，抹茶無敵手兩家，92 讚",
     "RedNote, 45 matcha shops, 518 likes": "小紅書，45 家抹茶地圖，518 讚",
     "RedNote, matcha map, 66 likes": "小紅書，倫敦抹茶地圖，66 讚",
-    "Recommended by %@ people on RedNote": "小紅書 %@ 人推薦"
+    "Recommended by %@ people on RedNote": "小紅書 %@ 人推薦",
+    "TikTok, 826 likes": "TikTok，826 讚",
+    "TikTok, is the queue worth it": "TikTok，值不值得排隊",
+    "TikTok, queue tips": "TikTok，排隊方法",
+    "TikTok, 13.6K likes": "TikTok，1.36 萬讚",
+    "TikTok, 2,852 likes": "TikTok，2,852 讚",
+    "RedNote, Chinatown routine, 215 likes": "小紅書，中國城固定吃的店，215 讚",
+    "TikTok, an honest try": "TikTok，實吃心得",
+    "TikTok, 6,502 likes": "TikTok，6,502 讚",
+    "TikTok, a regular’s order": "TikTok，常客點什麼",
+    "TikTok, everything was good": "TikTok，每樣都好吃",
+    "Recommended by %@ people on TikTok": "TikTok %@ 人推薦",
+    "Recommended by %@ people on RedNote and %@ on TikTok": "小紅書 %@ 人、TikTok %@ 人推薦",
+    "Persian": "波斯菜",
+    "TikTok, the fish market room": "TikTok，魚市場場景",
+    "RedNote, 12 Asian places, 400 likes": "小紅書，12 家亞洲餐，400 讚",
+    "RedNote, 7 places in Paris, 1,115 likes": "小紅書，在巴黎吃的 7 家，1,115 讚",
+    "RedNote, 11 places, 1,173 likes": "小紅書，11 家合集，1,173 讚",
+    "TikTok, 8,949 likes": "TikTok，8,949 讚",
+    "TikTok, the full order with prices": "TikTok，完整點單和價格",
+    "RedNote, my favourite Korean food": "小紅書，巴黎的摯愛韓餐",
+    "RedNote, with the bill, 769 likes": "小紅書，附帳單，769 讚",
+    "RedNote, nine dishes ranked, 275 likes": "小紅書，九道菜排名，275 讚",
+    "RedNote, Chinese food I keep, 99 likes": "小紅書，留子自存中餐，99 讚",
+    "RedNote, Chinese food guide": "小紅書，巴黎中餐攻略",
+    "RedNote, my Paris guide": "小紅書，我的巴黎餐廳 Guide",
+    "RedNote, second trip, 498 likes": "小紅書，二刷巴黎，498 讚",
+    "RedNote, tested in Paris, 994 likes": "小紅書，巴黎親測，994 讚",
+    "RedNote, best croissants, 361 likes": "小紅書，好吃可頌總結，361 讚",
+    "TikTok, ranked first of 8 bakeries": "TikTok，8 家麵包店排第一",
+    "TikTok, 39.1K likes": "TikTok，3.9 萬讚",
+    "TikTok, 23.3K likes": "TikTok，2.3 萬讚",
+    "TikTok, worth the hype": "TikTok，名符其實",
+    "RedNote, matcha specialists, 155 likes": "小紅書，抹茶專門店，155 讚",
+    "TikTok, best matcha in Paris": "TikTok，巴黎最好的抹茶",
+    "TikTok, a first hotpot": "TikTok，第一次吃火鍋",
+    "TikTok, a hotpot palace": "TikTok，像宮殿的火鍋",
+    "TikTok, new in Montparnasse": "TikTok，蒙帕納斯新店"
    },
    "places": {
     "trocadero": {
@@ -5110,11 +3989,6 @@
      "hours": "每天 7:00 至 23:00",
      "order": "熱巧克力配鮮奶油"
     },
-    "recrutement": {
-     "why": "有名的是景觀不是食物：街道盡頭就是鐵塔。",
-     "hours": "每天 7:00 至 2:00，週末 8:00 起",
-     "order": "牛排薯條或淡菜"
-    },
     "janou": {
      "why": "一大缸巧克力慕斯吃到飽，還有 80 多種茴香酒。",
      "hours": "每天 8:30 至 2:00",
@@ -5132,23 +4006,11 @@
      "hours": "午餐 12:00 起，晚餐 19:00 起",
      "order": "烤章魚、醬烤牛肋排"
     },
-    "paname": {
-     "why": "帶動法國單口喜劇的喜劇酒吧，表演才是重點。",
-     "hours": "每天 9:00 至 1:00",
-     "buy": "€20 午餐不是每天供應。",
-     "order": "€20 三道式午餐，限部分日子"
-    },
     "stohrer": {
      "why": "巴黎最古老的甜點店，1730 年營業至今。蘭姆巴巴相傳由創辦人發明。",
      "hours": "每天 8:00 至 20:30，週日至 20:00",
      "buy": "只能外帶。",
      "order": "蘭姆巴巴"
-    },
-    "pregonda": {
-     "why": "西班牙梅諾卡島料理，2025 年開幕。",
-     "hours": "晚餐 19:00 起，週三至週日",
-     "buy": "有些網站也寫週一、週二營業，請先確認。",
-     "order": "墨魚汁飯"
     },
     "com": {
      "why": "河內主廚做的河內家常菜，在小紅書比在旅遊書上更有名。",
@@ -5166,33 +4028,6 @@
      "hours": "每天 7:00 至 1:00，週日 8:00 起",
      "order": "Crookie 餅乾可頌"
     },
-    "couvreur": {
-     "why": "瑪黑區的狐狸標誌甜點店，小紅書推薦它的香草 flan。",
-     "hours": "每天 10:00 至 20:00",
-     "order": "香草 flan 布丁塔"
-    },
-    "bachir": {
-     "why": "黎巴嫩冰淇淋，外層裹滿開心果碎。",
-     "hours": "每天 12:30 至 22:30，週五、週六至 23:00",
-     "order": "開心果冰淇淋加鮮奶油",
-     "buy": "店員問要不要鮮奶油時，記得說要。"
-    },
-    "jaipain": {
-     "why": "台灣老闆開的店，有刨冰，空間大，插座多，網速快。",
-     "hours": "每天 8:00 或 8:30 至 20:30，週二 11:00 起，週五 9:00 至 17:00",
-     "order": "草莓綿綿冰"
-    },
-    "partisan": {
-     "why": "自家烘豆。TikTok 推薦時裝週來這裡看人。",
-     "hours": "平日 8:30 至 18:00，週末 9:00 至 18:30",
-     "order": "手沖咖啡"
-    },
-    "copains": {
-     "why": "無麩質烘焙咖啡館，巴黎創作者說可能是全城最好的咖啡店。",
-     "hours": "每天 8:00 至 20:00",
-     "order": "黃金拿鐵配糕點",
-     "buy": "全店無麩質。"
-    },
     "maurice": {
      "why": "冰抹茶裝在易開罐裡，入選 TikTok 巴黎抹茶前四名。",
      "hours": "平日 9:30 至 19:00，週末 10:00 至 19:30",
@@ -5204,36 +4039,12 @@
      "order": "抹茶拿鐵加抹茶冰淇淋",
      "buy": "幾乎沒有座位，適合外帶。"
     },
-    "umami": {
-     "why": "安靜的日式咖啡館，附食品小舖，飲料和蛋糕都有抹茶。",
-     "hours": "平日 9:00 至 19:00，週末 10:00 至 19:00。2027 年 1 月 2 日前休息。",
-     "order": "抹茶卡布奇諾和抹茶巴布卡"
-    },
     "biubiu": {
      "name": "Biu Biu 麻辣燙",
      "why": "羅浮宮旁的排隊麻辣燙，常要等半小時。自己夾料，秤重計價。",
      "hours": "週二至週日 12:00 至 14:30、18:30 至 22:30",
      "order": "自選麻辣燙",
      "buy": "開門前 30 分鐘到，可以少排隊。"
-    },
-    "malamala": {
-     "name": "Mala Mala 麻辣燙",
-     "why": "自選食材，多種湯底，下午不休息。",
-     "hours": "每天 12:00 至 22:00",
-     "order": "骨湯麻辣燙"
-    },
-    "ateliermalatang": {
-     "name": "Atelier 麻辣燙",
-     "why": "自熬湯底，有瀋陽老式和藤椒口味，牛筋涼麵也很有名。",
-     "hours": "12:00 至 14:30、18:30 至 22:30，週四公休",
-     "order": "麻辣燙和牛筋涼麵"
-    },
-    "qianxi": {
-     "name": "淺喜火鍋",
-     "why": "Châtelet 旁的火鍋，小料台有涼菜和水果。小紅書最推花膠雞鍋。",
-     "hours": "每天 11:30 至 15:00、18:15 至 23:00",
-     "order": "花膠雞鍋底和紅糖糍粑",
-     "buy": "點高級牛肉的話，人均約 €50。"
     },
     "xiaolongkan": {
      "name": "小龍坎火鍋",
@@ -5248,69 +4059,76 @@
      "hours": "每天 12:00 至 14:30、18:30 至 23:00，週五、週六至 1:00。週二中午不開。",
      "order": "牛奶嫩牛肉"
     },
-    "zuiyu": {
-     "name": "醉魚·成都廚房",
-     "why": "老佛爺百貨附近小巷裡的川菜，招牌是藤椒鱸魚。",
-     "hours": "每天 12:00 至 15:00、18:00 至 22:30",
-     "order": "藤椒鱸魚",
-     "buy": "晚上和週末建議訂位。"
-    },
-    "orange": {
-     "name": "橙都",
-     "why": "留學生很愛的川菜小館，砂鍋份量大，適合分著吃。",
-     "hours": "12:00 至 14:30、18:30 至 22:30，週三公休",
-     "order": "藤椒魚砂鍋",
-     "buy": "份量很大，多人去比較划算。"
-    },
-    "zhao": {
-     "name": "La Taverne de Zhao（陝西麵）",
-     "why": "聖日耳曼區的陝西手拉麵，約 €13。",
-     "hours": "每天 12:00 至 22:30，週五至週日至 23:00",
-     "order": "Biang biang 麵"
-    },
-    "bigbang": {
-     "why": "自己在桌上烤的韓式烤肉，附白飯和六種小菜。",
-     "hours": "每天 12:00 至 15:00、19:00 至 23:00",
-     "order": "烤肉套餐和泡菜煎餅"
-    },
     "jjin": {
      "why": "蒙帕納斯旁的高級韓烤，有清真牛雞肉和日本和牛。",
      "hours": "每天 19:00 至 22:30，週五、週六至 23:30。週四至週日中午 12:00 至 14:30。",
      "order": "烤肉拼盤和韓式炸雞",
      "buy": "人多，請先訂位。"
     },
-    "kbg": {
-     "why": "聖日耳曼區的清真韓烤和火鍋，不供酒，有無酒精調飲。",
-     "hours": "週二至週六 12:00 至 14:30、19:00 至 23:00",
-     "order": "醃牛肉烤盤"
+    "kodawari": {
+     "why": "羅浮宮旁，把東京魚市場整個搬進店裡的拉麵店。",
+     "order": "沙丁魚拉麵或鯛魚白湯",
+     "hours": "每天 11:45 至 23:00",
+     "buy": "常要排隊，不接受訂位。小紅書也有人嫌太鹹。"
     },
-    "jubey": {
-     "why": "日本區的烏龍麵店，廚房前的吧台最有氣氛。",
-     "hours": "每天 11:30 至 22:00",
-     "order": "熱烏龍麵配天婦羅"
+    "escargot": {
+     "name": "金蝸牛 L’Escargot",
+     "why": "百年蝸牛餐廳，很多小紅書旅客心中的第一名。",
+     "order": "三拼蝸牛、牛排鵝肝",
+     "hours": "每天 12:00 至 22:00",
+     "buy": "請先訂位。評價兩極，也有人說難吃。"
     },
-    "menkicchi": {
-     "why": "TikTok 說是巴黎最好吃的拉麵，一碗約 €14。",
-     "hours": "每天 11:30 至 15:00、18:30 至 22:15，週五至週日不休息",
-     "order": "拉麵",
-     "buy": "不接受訂位。"
+    "renommee": {
+     "why": "1920 年代風格的餐廳，TikTok 上很多人說是巴黎最棒的一頓晚餐。",
+     "order": "黑胡椒菲力牛排、焗蝸牛",
+     "hours": "每天 17:30 至 22:30，週五、週六另有 12:00 至 14:00",
+     "buy": "很難訂，請提早訂位。菲力約 €75。"
     },
-    "hohei": {
-     "why": "京都煎餃店的巴黎分店，也有飯糰和家常小菜。",
-     "hours": "每天 11:30 至 14:30 或更晚，晚上 18:00 或 18:30 至 22:30",
-     "order": "招牌煎餃套餐"
+    "jantchi": {
+     "why": "羅浮宮附近，小紅書上很多人說是巴黎最愛的韓餐。",
+     "order": "石鍋拌飯、泡菜餅",
+     "hours": "每天 12:00 至 14:45、18:30 至 22:15，週六 11:45 至 22:30，週日 12:00 至 16:00"
     },
-    "swissbutter": {
-     "why": "牛排薯條配招牌奶油醬，在 TikTok 和 Instagram 一直很紅。巴黎第一家分店 2026 年開幕。",
-     "hours": "每天 12:00 至 0:00",
-     "order": "牛排薯條配招牌奶油醬",
-     "buy": "不接受訂位。主餐約 €20。"
+    "otto": {
+     "why": "圍著廚房吧台坐的創意小盤，米其林推薦。",
+     "order": "半熟牛肉 tataki、黃油蟶子",
+     "hours": "每天 12:00 至 14:15、19:00 至 0:00，週末不休息",
+     "buy": "最好先訂位，或開門時直接去。"
     },
-    "buttershop": {
-     "why": "只賣奶油的小店，約 30 種口味。影片爆紅後常排隊，可以先試吃。",
-     "hours": "週一至週六 11:00 至 19:00",
-     "order": "帶走一塊調味奶油",
-     "buy": "可以真空包裝，方便放行李。"
+    "sanhe": {
+     "name": "雲南三和食府",
+     "why": "聖拉扎爾站旁的雲南米線，便宜大碗。",
+     "order": "雲南米線",
+     "hours": "週一至週六 12:00 至 15:00、18:00 至 22:00，週日休息",
+     "buy": "店小人多。小紅書也有兩篇避雷。"
+    },
+    "benedict": {
+     "why": "瑪黑區的網紅鵝肝漢堡和班尼迪克蛋早午餐。",
+     "order": "鵝肝牛肉漢堡",
+     "hours": "平日 12:00 至 15:00、19:30 至 23:00，週末 11:00 至 17:30、18:45 至 23:00",
+     "buy": "評價兩極，有人覺得鵝肝偏冷。"
+    },
+    "carrepain": {
+     "why": "日式生吐司專賣店，小紅書推薦人數最多的巴黎點心。",
+     "order": "炸蝦吐司或法式吐司",
+     "hours": "每天 10:00 至 20:00"
+    },
+    "amamdacotan": {
+     "why": "福岡來的麵包店，店面像童話小屋。",
+     "order": "明太子法棍",
+     "hours": "每天 9:00 至 18:00。12/31 和 1/1 休息"
+    },
+    "isabelle": {
+     "why": "2018 年巴黎最佳可頌，一個不到 €2。",
+     "order": "奶油可頌",
+     "hours": "週二至週五 6:00 至 20:00",
+     "buy": "週末是否營業請先查，Google 目前顯示休息。"
+    },
+    "mamiche": {
+     "why": "TikTok 旅客最常點名的麵包店，巴布卡和巧克力可頌有名。",
+     "order": "巧克力巴布卡",
+     "hours": "週二至週五 8:00 至 20:00，週六至 19:00",
+     "buy": "沒有座位，外帶。"
     }
    }
   }

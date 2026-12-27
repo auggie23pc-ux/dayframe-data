@@ -1,6 +1,6 @@
 {
  "checked": "2026-12-27",
- "updated": "2026-12-27T21:08:41Z",
+ "updated": "2026-12-27T21:24:52Z",
  "news": [
   {
    "id": "ldn-nye-stations",
@@ -2193,7 +2193,8 @@
    "buy": "The dinner line can take one to two hours. Come before 17:00.",
    "meal": "meal",
    "level": 2,
-   "recs": 6
+   "recs": 6,
+   "tiktok": 1
   },
   {
    "id": "hankang",
@@ -4334,7 +4335,8 @@
    "buy": "Go early, the best ones sell out. Cards only.",
    "meal": "snack",
    "level": 1,
-   "recs": 3
+   "recs": 3,
+   "tiktok": 1
   },
   {
    "id": "breadahead",
@@ -4599,6 +4601,562 @@
    "meal": "snack",
    "level": 2,
    "recs": 3
+  },
+  {
+   "id": "padella",
+   "name": "Padella",
+   "kind": "food",
+   "lat": 51.50517,
+   "lon": -0.08992,
+   "minutes": 50,
+   "why": "Fresh pasta by Borough Market, named by more TikTok users than anywhere else on this list.",
+   "hoursText": "Daily 11:30 to 15:45 and 17:00 to 22:00, Sunday until 21:00",
+   "priceText": "££",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        690,
+        945
+       ],
+       [
+        1020,
+        1260
+       ]
+      ],
+      [
+       [
+        690,
+        945
+       ],
+       [
+        1020,
+        1260
+       ]
+      ],
+      [
+       [
+        690,
+        945
+       ],
+       [
+        1020,
+        1260
+       ]
+      ],
+      [
+       [
+        690,
+        945
+       ],
+       [
+        1020,
+        1260
+       ]
+      ],
+      [
+       [
+        690,
+        945
+       ],
+       [
+        1020,
+        1260
+       ]
+      ],
+      [
+       [
+        690,
+        945
+       ],
+       [
+        1020,
+        1260
+       ]
+      ],
+      [
+       [
+        690,
+        945
+       ],
+       [
+        1020,
+        1260
+       ]
+      ]
+     ],
+     "on": "2026-12-31"
+    },
+    {
+     "week": [
+      [
+       [
+        690,
+        945
+       ],
+       [
+        1020,
+        1260
+       ]
+      ],
+      [
+       [
+        690,
+        945
+       ],
+       [
+        1020,
+        1320
+       ]
+      ],
+      [
+       [
+        690,
+        945
+       ],
+       [
+        1020,
+        1320
+       ]
+      ],
+      [
+       [
+        690,
+        945
+       ],
+       [
+        1020,
+        1320
+       ]
+      ],
+      [
+       [
+        690,
+        945
+       ],
+       [
+        1020,
+        1350
+       ]
+      ],
+      [
+       [
+        690,
+        945
+       ],
+       [
+        1020,
+        1350
+       ]
+      ],
+      [
+       [
+        690,
+        945
+       ],
+       [
+        1020,
+        1350
+       ]
+      ]
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.tiktok.com/@london_secrets/video/7408612797673655584",
+     "label": "TikTok, 826 likes"
+    },
+    {
+     "url": "https://www.tiktok.com/@thedarcytwins/video/7560810321263299862",
+     "label": "TikTok, is the queue worth it"
+    },
+    {
+     "url": "https://www.tiktok.com/@mostlyfoodandtravel/video/7391039323430341921",
+     "label": "TikTok, queue tips"
+    }
+   ],
+   "closed": [
+    "12-25"
+   ],
+   "night": false,
+   "address": "6 Southwark Street",
+   "cuisine": "Italian",
+   "tag": "TikTok viral",
+   "order": "Pici cacio e pepe",
+   "buy": "Scan the QR code at the door around 16:30 to join the dinner queue.",
+   "photo": "Cacio e pepe.jpg",
+   "meal": "meal",
+   "level": 2,
+   "tiktok": 11
+  },
+  {
+   "id": "noodleinn",
+   "name": "Noodle Inn Soho",
+   "kind": "food",
+   "lat": 51.51385,
+   "lon": -0.12975,
+   "minutes": 45,
+   "why": "Hand-pulled noodles made in the window, with a line down the street.",
+   "hoursText": "Daily 12:00 to 22:00",
+   "priceText": "££",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ]
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.tiktok.com/@gioacchino.london.uk/video/7421174112116133152",
+     "label": "TikTok, 13.6K likes"
+    },
+    {
+     "url": "https://www.tiktok.com/@knivestomeetyoulondon/video/7493216656777366806",
+     "label": "TikTok, 2,852 likes"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6a9ff62f00000000140129a5",
+     "label": "RedNote, Chinatown routine, 215 likes"
+    }
+   ],
+   "closed": [
+    "12-25"
+   ],
+   "night": false,
+   "address": "4 to 6 Old Compton Street",
+   "cuisine": "Chinese",
+   "tag": "TikTok viral",
+   "order": "Biang biang noodles with a whole beef rib",
+   "buy": "The line can take 20 minutes to over an hour. Come right at opening.",
+   "photo": "Biang Biang Mian.jpg",
+   "meal": "meal",
+   "level": 2,
+   "recs": 1,
+   "tiktok": 8
+  },
+  {
+   "id": "swissbutterldn",
+   "name": "Swiss Butter Holborn",
+   "kind": "food",
+   "lat": 51.52059,
+   "lon": -0.12276,
+   "minutes": 55,
+   "why": "One fixed plate: steak, fries, salad and bread in a butter sauce.",
+   "hoursText": "Daily 12:00 to 0:00, Sunday until 23:00",
+   "priceText": "££",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1440
+       ]
+      ],
+      [
+       [
+        720,
+        1440
+       ]
+      ],
+      [
+       [
+        720,
+        1440
+       ]
+      ],
+      [
+       [
+        720,
+        1440
+       ]
+      ],
+      [
+       [
+        720,
+        1440
+       ]
+      ],
+      [
+       [
+        720,
+        1440
+       ]
+      ]
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.tiktok.com/@halalfoodtherapy/video/7300887116488150305",
+     "label": "TikTok, an honest try"
+    },
+    {
+     "url": "https://www.tiktok.com/discover/what-is-the-quietest-time-to-go-to-swiss-butter",
+     "label": "TikTok, queue times"
+    }
+   ],
+   "closed": [
+    "12-25"
+   ],
+   "night": false,
+   "address": "114 Southampton Row",
+   "cuisine": "Steak",
+   "tag": "TikTok viral",
+   "order": "Fillet steak with the house butter sauce",
+   "buy": "No reservations. Many videos were invited by the restaurant and are not counted.",
+   "photo": "Cafe de paris Steak and fries.jpg",
+   "meal": "meal",
+   "level": 2,
+   "tiktok": 4
+  },
+  {
+   "id": "berenjak",
+   "name": "Berenjak Soho",
+   "kind": "food",
+   "lat": 51.51303,
+   "lon": -0.13076,
+   "minutes": 75,
+   "why": "Charcoal kebabs and warm bread at a counter facing the grill.",
+   "hoursText": "Tuesday to Thursday 12:00 to 15:00 and 17:30 to 23:00, Friday and Saturday all day, Monday dinner only, closed Sunday",
+   "priceText": "£££",
+   "rules": [
+    {
+     "week": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+     ],
+     "on": "2027-01-01"
+    },
+    {
+     "week": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+     ],
+     "on": "2027-01-02"
+    },
+    {
+     "week": [
+      [],
+      [
+       [
+        1050,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1050,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1050,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1050,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ]
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.tiktok.com/@alonimatzon/video/7607956885697776926",
+     "label": "TikTok, 6,502 likes"
+    },
+    {
+     "url": "https://www.tiktok.com/@notorious_foodie/video/7623859121846062358",
+     "label": "TikTok, a regular’s order"
+    }
+   ],
+   "closed": [
+    "12-25"
+   ],
+   "night": false,
+   "address": "27 Romilly Street",
+   "cuisine": "Persian",
+   "tag": "TikTok viral",
+   "order": "Black chickpea hummus and lamb koobideh",
+   "buy": "Book ahead.",
+   "meal": "meal",
+   "level": 3,
+   "tiktok": 3
+  },
+  {
+   "id": "onsu",
+   "name": "Onsu Bakery",
+   "kind": "cafe",
+   "lat": 51.51252,
+   "lon": -0.13191,
+   "minutes": 30,
+   "why": "French pastry with Asian flavours, and a viral coffee served at -86°C.",
+   "hoursText": "Daily 8:30 to 21:00, Friday and Saturday until 22:00",
+   "priceText": "££",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        510,
+        1260
+       ]
+      ],
+      [
+       [
+        510,
+        1260
+       ]
+      ],
+      [
+       [
+        510,
+        1260
+       ]
+      ],
+      [
+       [
+        510,
+        1260
+       ]
+      ],
+      [
+       [
+        510,
+        1260
+       ]
+      ],
+      [
+       [
+        510,
+        1320
+       ]
+      ],
+      [
+       [
+        510,
+        1320
+       ]
+      ]
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.tiktok.com/@bingbingxd/video/7594189225956838678",
+     "label": "TikTok, everything was good"
+    },
+    {
+     "url": "https://www.tiktok.com/discover/onsu-bakery-london",
+     "label": "TikTok, Onsu videos"
+    },
+    {
+     "url": "https://www.xiaohongshu.com/explore/6a6e6e1400000000270212ec",
+     "label": "RedNote, must-buy bread list, 112 likes"
+    }
+   ],
+   "closed": [
+    "12-25"
+   ],
+   "night": false,
+   "address": "55A Dean Street",
+   "cuisine": "Coffee",
+   "tag": "TikTok viral",
+   "order": "-86°C ube or matcha latte",
+   "buy": "The line to sit down is long. Takeaway is faster.",
+   "meal": "snack",
+   "level": 2,
+   "recs": 1,
+   "tiktok": 5
   }
  ],
  "text": {
@@ -4946,7 +5504,20 @@
     "RedNote, the two best matcha shops, 92 likes": "小紅書，抹茶無敵手兩家，92 讚",
     "RedNote, 45 matcha shops, 518 likes": "小紅書，45 家抹茶地圖，518 讚",
     "RedNote, matcha map, 66 likes": "小紅書，倫敦抹茶地圖，66 讚",
-    "Recommended by %@ people on RedNote": "小紅書 %@ 人推薦"
+    "Recommended by %@ people on RedNote": "小紅書 %@ 人推薦",
+    "TikTok, 826 likes": "TikTok，826 讚",
+    "TikTok, is the queue worth it": "TikTok，值不值得排隊",
+    "TikTok, queue tips": "TikTok，排隊方法",
+    "TikTok, 13.6K likes": "TikTok，1.36 萬讚",
+    "TikTok, 2,852 likes": "TikTok，2,852 讚",
+    "RedNote, Chinatown routine, 215 likes": "小紅書，中國城固定吃的店，215 讚",
+    "TikTok, an honest try": "TikTok，實吃心得",
+    "TikTok, 6,502 likes": "TikTok，6,502 讚",
+    "TikTok, a regular’s order": "TikTok，常客點什麼",
+    "TikTok, everything was good": "TikTok，每樣都好吃",
+    "Recommended by %@ people on TikTok": "TikTok %@ 人推薦",
+    "Recommended by %@ people on RedNote and %@ on TikTok": "小紅書 %@ 人、TikTok %@ 人推薦",
+    "Persian": "波斯菜"
    },
    "places": {
     "k2box": {
@@ -5200,6 +5771,36 @@
      "why": "日法甜點和大份抹茶雪冰。",
      "order": "抹茶草莓雪花冰",
      "hours": "每天 12:00 至 21:00，週四至 22:00，週五、週六至 22:30"
+    },
+    "padella": {
+     "why": "波羅市場旁的手工義大利麵，這份名單裡 TikTok 推薦人數最多的一家。",
+     "order": "黑胡椒起司粗麵（Pici cacio e pepe）",
+     "hours": "每天 11:30 至 15:45、17:00 至 22:00，週日至 21:00",
+     "buy": "16:30 到門口掃 QR code 排晚餐，會傳簡訊叫號。"
+    },
+    "noodleinn": {
+     "why": "櫥窗裡現拉的手工麵，門口常排長隊。",
+     "order": "整根牛肋排 biangbiang 麵",
+     "hours": "每天 12:00 至 22:00",
+     "buy": "可能排 20 分鐘到 1 小時以上，剛開門最快。"
+    },
+    "swissbutterldn": {
+     "why": "一份固定套餐：牛排、薯條、沙拉和麵包，淋奶油醬。",
+     "order": "菲力牛排配招牌奶油醬",
+     "hours": "每天 12:00 至 0:00，週日至 23:00",
+     "buy": "不接受訂位。很多影片是店家邀請拍的，沒算進推薦人數。"
+    },
+    "berenjak": {
+     "why": "坐在炭火前吃的波斯烤肉和熱餅。",
+     "order": "黑鷹嘴豆泥、羊肉 koobideh 烤肉",
+     "hours": "週二至週四 12:00 至 15:00、17:30 至 23:00，週五、週六全天，週一只有晚餐，週日休息",
+     "buy": "請先訂位。"
+    },
+    "onsu": {
+     "why": "亞洲口味的法式甜點，招牌是爆紅的 -86°C 咖啡。",
+     "order": "-86°C 紫薯或抹茶拿鐵",
+     "hours": "每天 8:30 至 21:00，週五、週六至 22:00",
+     "buy": "內用常要排隊，外帶比較快。"
     }
    }
   }
