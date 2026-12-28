@@ -1,6 +1,6 @@
 {
  "checked": "2026-12-28",
- "updated": "2026-12-28T10:40:31Z",
+ "updated": "2026-12-28T11:08:00Z",
  "news": [
   {
    "id": "prg-markets",
@@ -2756,7 +2756,8 @@
    "tip": "The stained glass glows best after 14:00.",
    "officialURL": "https://prague.eu/en/objevujte/prague-castle-prazsky-hrad/",
    "fee": 450,
-   "classic": true
+   "classic": true,
+   "photo": "Prague Castle from Alsovo nabrezi.jpg"
   },
   {
    "id": "oldtownhall",
@@ -2924,7 +2925,8 @@
    "buy": "350 Kč, plus 100 Kč for the lift. Half price in the first hour.",
    "fee": 350,
    "classic": true,
-   "subject": "oldtownsquare"
+   "subject": "oldtownsquare",
+   "photo": "20190204 OldTownHall 3739 (46548142905).jpg"
   },
   {
    "id": "petrintower",
@@ -3094,7 +3096,8 @@
    "closed": [],
    "night": false,
    "buy": "250 Kč by the stairs, plus 150 Kč for the lift. A 24 hour ticket covers the funicular.",
-   "fee": 250
+   "fee": 250,
+   "photo": "Petřín Lookout Tower in Prague, 2012.JPG"
   },
   {
    "id": "jewishmuseum",
@@ -3159,7 +3162,8 @@
    "closed": [],
    "night": false,
    "buy": "600 Kč, valid for 3 days. Closed on Jewish holidays.",
-   "fee": 600
+   "fee": 600,
+   "photo": "Praha Pinkas Synagogue Interior 02.jpg"
   },
   {
    "id": "klementinum",
@@ -3230,7 +3234,8 @@
    "night": false,
    "buy": "By guided tour only, 380 Kč. Book a time. The first two tours are half price.",
    "fee": 380,
-   "tag": "Second visit"
+   "tag": "Second visit",
+   "photo": "Klementinum – Révové nádvoří s kašnou.jpg"
   },
   {
    "id": "strahov",
@@ -3301,7 +3306,8 @@
    "night": false,
    "buy": "220 Kč. You look in from the door and do not walk through the halls.",
    "fee": 220,
-   "tag": "Second visit"
+   "tag": "Second visit",
+   "photo": "Strahov knihovna Teolog 2.jpg"
   },
   {
    "id": "charlesbridge",
@@ -3329,7 +3335,9 @@
    "stand": "Halfway across, by the Lamentation statue. Look for the short line.",
    "tip": "Before 8:00 you nearly have it to yourself.",
    "fee": 0,
-   "classic": true
+   "classic": true,
+   "photo": "Prague 07-2016 View from Petrinska Tower img2.jpg",
+   "search": "Charles Bridge, Prague"
   },
   {
    "id": "oldtownsq",
@@ -3357,7 +3365,9 @@
    "tip": "Avoid the full hour, when the crowd gathers under the clock.",
    "fee": 0,
    "classic": true,
-   "subject": "oldtownsquare"
+   "subject": "oldtownsquare",
+   "photo": "Prague 07-2016 View from Old Town Hall Tower img3.jpg",
+   "search": "Old Town Square, Prague"
   },
   {
    "id": "uprince",
@@ -3434,7 +3444,9 @@
    "tip": "You need to order. Come at 9:00 or 11:00 for the corner table.",
    "fee": 130,
    "subject": "oldtownsquare",
-   "address": "Staroměstské náměstí 29, 5th floor"
+   "address": "Staroměstské náměstí 29, 5th floor",
+   "photo": "Prague Old Town Square, October 2022.jpg",
+   "search": "Terasa U Prince, Prague"
   },
   {
    "id": "tramstop",
@@ -3457,7 +3469,9 @@
    "stand": "On the pavement by the Ministry of Education. Use the longest lens you have.",
    "tip": "Wait for line 22 or 42, which still run the old trams.",
    "fee": 0,
-   "address": "Karmelitská 5"
+   "address": "Karmelitská 5",
+   "photo": "Praha, Malostranské náměstí, 2021 (01).jpg",
+   "search": "Malostranské náměstí, Prague"
   },
   {
    "id": "letna",
@@ -3480,7 +3494,9 @@
    "night": true,
    "stand": "At the railing next to Hanavský Pavilion.",
    "tip": "Blue hour is the best time, when the bridges light up.",
-   "fee": 0
+   "fee": 0,
+   "photo": "Prague skyline view.jpg",
+   "search": "Letná Park viewpoint, Prague"
   },
   {
    "id": "lennonwall",
@@ -3503,7 +3519,9 @@
    "stand": "Close to the wall, so the colours fill the frame.",
    "tip": "Early morning is calm.",
    "fee": 0,
-   "classic": true
+   "classic": true,
+   "photo": "Lennon Wall Prague 2020.jpg",
+   "search": "Lennon Wall, Prague"
   },
   {
    "id": "dancinghouse",
@@ -3526,7 +3544,9 @@
    "stand": "Across the street, with the river behind you.",
    "tip": "(A)VOID Café is a few steps away on the riverbank.",
    "fee": 0,
-   "classic": true
+   "classic": true,
+   "photo": "Prag ginger u fred gehry.jpg",
+   "search": "Dancing House, Prague"
   },
   {
    "id": "kafkahead",
@@ -3597,7 +3617,9 @@
    "night": true,
    "stand": "In front, low, so the layers reflect the sky.",
    "tip": "It moves on the hour for about 15 minutes. Café Louvre is around the corner.",
-   "fee": 0
+   "fee": 0,
+   "photo": "David-Černý,-Franz-Kafka,detail-(2014).jpg",
+   "search": "Head of Franz Kafka, Prague"
   },
   {
    "id": "blackmadonna",
@@ -3665,7 +3687,9 @@
    "tip": "The museum is separate. There is a café on the first floor.",
    "fee": 0,
    "tag": "Second visit",
-   "address": "Ovocný trh 19"
+   "address": "Ovocný trh 19",
+   "photo": "Praha dům U Černé Matky Boží 1.jpg",
+   "search": "House of the Black Madonna, Prague"
   },
   {
    "id": "vysehrad",
@@ -3689,7 +3713,9 @@
    "stand": "On the south-west wall, with the river bending behind you.",
    "tip": "Far fewer people than at the castle.",
    "fee": 0,
-   "tag": "Second visit"
+   "tag": "Second visit",
+   "photo": "Basilica of St Peter and St Paul - panoramio (1).jpg",
+   "search": "Vyšehrad, Prague"
   },
   {
    "id": "gamberorosso",
@@ -4964,7 +4990,9 @@
    "recs": 3,
    "subject": "oldtownsquare",
    "stand": "On the steps in the square, so you look over the crowd.",
-   "tip": "Come ten minutes before a show. The music is from the film Three Wishes for Cinderella."
+   "tip": "Come ten minutes before a show. The music is from the film Three Wishes for Cinderella.",
+   "photo": "Christmas Tree in Old Town Squae - panoramio.jpg",
+   "search": "Old Town Square, Prague"
   },
   {
    "id": "wenceslasmarket",
@@ -5044,7 +5072,8 @@
    "ends": "2027-01-06",
    "season": "winter",
    "recs": 1,
-   "tip": "Easier to get a table here than on Old Town Square."
+   "tip": "Easier to get a table here than on Old Town Square.",
+   "photo": "Praha Vánoce 2018 7.jpg"
   }
  ],
  "text": {

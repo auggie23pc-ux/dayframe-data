@@ -1,6 +1,6 @@
 {
  "checked": "2026-12-28",
- "updated": "2026-12-28T10:40:31Z",
+ "updated": "2026-12-28T11:08:00Z",
  "news": [
   {
    "id": "ldn-nye-stations",
@@ -126,7 +126,9 @@
    "stand": "Put the box on one side of the frame and the tower on the other.",
    "tip": "There is a line for most of the day. Come early in the morning.",
    "classic": true,
-   "subject": "bigben"
+   "subject": "bigben",
+   "photo": "Red telephone box on Great George Street and Big Ben.jpg",
+   "search": "Big Ben phone box, Parliament Street, London"
   },
   {
    "id": "archway",
@@ -249,7 +251,9 @@
    "address": "South end of Westminster Bridge, down the steps",
    "stand": "Stand inside the arch with the tower in the middle of the opening.",
    "tip": "Take the steps down at the south end of the bridge. Fewer people than at the phone box.",
-   "subject": "bigben"
+   "subject": "bigben",
+   "photo": "Big Ben, London, United Kingdom (Unsplash zjTTu8EtqZ4).jpg",
+   "search": "Westminster Bridge, London"
   },
   {
    "id": "seacole",
@@ -368,7 +372,9 @@
    "address": "St Thomas’ Hospital, by Westminster Bridge",
    "stand": "Sit on a bench, or stand at the edge of the lawn below.",
    "tip": "Search for the Mary Seacole statue. It is hospital ground, so keep quiet.",
-   "subject": "bigben"
+   "subject": "bigben",
+   "photo": "Mary Seacole statue, St Thomas' Hospital, front view.jpg",
+   "search": "Mary Seacole statue, London"
   },
   {
    "id": "towerbridge",
@@ -396,7 +402,9 @@
    "address": "Queen’s Walk, south bank",
    "stand": "Take the stairs at the south end, then walk west until the whole bridge fits.",
    "tip": "Avoid midday, when the sun is behind it. At blue hour the lights come on.",
-   "classic": true
+   "classic": true,
+   "photo": "Tower Bridge from Shad Thames.jpg",
+   "search": "Tower Bridge, London"
   },
   {
    "id": "millennium",
@@ -420,7 +428,9 @@
    "address": "Between Tate Modern and St Paul’s",
    "stand": "Stand on the centre line with the dome above your head.",
    "tip": "Early morning gives you clean lines without people.",
-   "subject": "stpauls"
+   "subject": "stpauls",
+   "photo": "Millennium Bridge London.jpg",
+   "search": "Millennium Bridge, London"
   },
   {
    "id": "newchange",
@@ -495,7 +505,9 @@
    "stand": "Take the glass lift to level 6 and go to the cathedral side.",
    "tip": "The glass walls by the lift reflect the dome. Shoot that too.",
    "officialURL": "https://onenewchange.com/",
-   "subject": "stpauls"
+   "subject": "stpauls",
+   "photo": "St Paul's Cathedral Dome from One New Change.jpg",
+   "search": "One New Change, London"
   },
   {
    "id": "trafalgar",
@@ -519,7 +531,9 @@
    "address": "Trafalgar Square",
    "stand": "Stand by the pool facing the gallery, or on the far corner and wait for a bus.",
    "tip": "The water is bluest on a sunny day. A coffee cup makes a good prop.",
-   "classic": true
+   "classic": true,
+   "photo": "Trafalgar Square, London 2 - Jun 2009.jpg",
+   "search": "Trafalgar Square, London"
   },
   {
    "id": "nottinghill",
@@ -543,7 +557,9 @@
    "address": "Lancaster Road",
    "stand": "Stand on the opposite pavement and fit in three or four houses.",
    "tip": "People live here. Stay off the doorsteps.",
-   "classic": true
+   "classic": true,
+   "photo": "36, 34 and 32 Lancaster Road, Notting Hill - 2020-07-05.jpg",
+   "search": "Lancaster Road colourful houses, Notting Hill, London"
   },
   {
    "id": "tower",
@@ -675,7 +691,8 @@
    "buy": "Book on the official site first.",
    "tip": "Go to the Crown Jewels as soon as it opens. The line grows fast.",
    "officialURL": "https://www.hrp.org.uk/tower-of-london/",
-   "classic": true
+   "classic": true,
+   "photo": "Tower of London viewed from the River Thames.jpg"
   },
   {
    "id": "abbey",
@@ -748,7 +765,8 @@
    "buy": "Book a time slot online. It can close at short notice for services, so check before you go.",
    "tip": "The audio guide is included.",
    "officialURL": "https://www.westminster-abbey.org/visit-us/",
-   "classic": true
+   "classic": true,
+   "photo": "Westminster Abbey (West Face - 04).jpg"
   },
   {
    "id": "stpauls",
@@ -869,7 +887,8 @@
    "tip": "Go early and climb the dome first.",
    "officialURL": "https://www.stpauls.co.uk/",
    "classic": true,
-   "subject": "stpauls"
+   "subject": "stpauls",
+   "photo": "St Paul's Cathedral, London, England - Jan 2010.jpg"
   },
   {
    "id": "britishmuseum",
@@ -999,7 +1018,8 @@
    "buy": "Book a free time slot online to get in faster.",
    "tip": "The glass roof of the Great Court is best right at opening.",
    "officialURL": "https://www.britishmuseum.org/visit",
-   "classic": true
+   "classic": true,
+   "photo": "British Museum Great Court, London, UK - Diliff.jpg"
   },
   {
    "id": "nationalgallery",
@@ -1081,7 +1101,8 @@
    "buy": "The main collection is free. You can book a slot online.",
    "tip": "Friday evening is calmer.",
    "officialURL": "https://www.nationalgallery.org.uk/visiting",
-   "classic": true
+   "classic": true,
+   "photo": "London - Trafalgar Square - View West on the National Gallery 1838 by William Wilkins.jpg"
   },
   {
    "id": "tate",
@@ -1158,7 +1179,8 @@
    "buy": "The main collection is free. Special shows need a ticket.",
    "tip": "Leave over the Millennium Bridge to St Paul’s.",
    "officialURL": "https://www.tate.org.uk/visit/tate-modern",
-   "classic": true
+   "classic": true,
+   "photo": "Tate Modern London June 2016.jpg"
   },
   {
    "id": "blacklock",
@@ -5261,7 +5283,8 @@
    "buy": "Free entry.",
    "officialURL": "https://www.soane.org/visit",
    "fee": 0,
-   "tag": "Second visit"
+   "tag": "Second visit",
+   "photo": "Sir John Soane's Museum - geograph.org.uk - 3360274.jpg"
   },
   {
    "id": "vanda",
@@ -5338,7 +5361,8 @@
    "buy": "Free entry. Some exhibitions need a ticket.",
    "officialURL": "https://vam.ac.uk/info/plan-your-visit",
    "fee": 0,
-   "tag": "Second visit"
+   "tag": "Second visit",
+   "photo": "Interior of Victoria and Albert Museum, London 01.jpg"
   },
   {
    "id": "wallace",
@@ -5415,7 +5439,8 @@
    "buy": "The permanent collection is free.",
    "officialURL": "https://www.wallacecollection.org/visit/",
    "fee": 0,
-   "tag": "Second visit"
+   "tag": "Second visit",
+   "photo": "The Wallace collection London 10.jpg"
   },
   {
    "id": "leadenhall",
@@ -5439,7 +5464,9 @@
    "stand": "Stand at the central crossing and shoot up towards the roof.",
    "tip": "Many shops close at weekends, but it is emptier for photos.",
    "fee": 0,
-   "tag": "Second visit"
+   "tag": "Second visit",
+   "photo": "Leadenhall Market In London - Feb 2006.jpg",
+   "search": "Leadenhall Market, London"
   },
   {
    "id": "littlevenice",
@@ -5463,7 +5490,9 @@
    "stand": "Stand by the bridge with the boats lined up behind you.",
    "tip": "Walk a little way along the canal.",
    "fee": 0,
-   "tag": "Second visit"
+   "tag": "Second visit",
+   "photo": "Little Venice , London , UK , May 2015 - panoramio.jpg",
+   "search": "Little Venice, London"
   },
   {
    "id": "stdunstan",
@@ -5539,7 +5568,9 @@
    "stand": "Stand under a window arch, so the ivy frames you.",
    "tip": "Mornings are quietest.",
    "fee": 0,
-   "tag": "Second visit"
+   "tag": "Second visit",
+   "photo": "St Dunstan in the East Church Garden, St Dunstan's Hill - geograph.org.uk - 7404233.jpg",
+   "search": "St Dunstan in the East, London"
   },
   {
    "id": "nealsyard",
@@ -5563,7 +5594,9 @@
    "stand": "Stand in a corner with the coloured window frames behind you.",
    "tip": "Emptier in the morning.",
    "fee": 0,
-   "tag": "Second visit"
+   "tag": "Second visit",
+   "photo": "Neal's Yard (39823634585).jpg",
+   "search": "Neal's Yard, London"
   },
   {
    "id": "avemario",
@@ -6954,7 +6987,9 @@
    "recs": 5,
    "tiktok": 6,
    "subject": "angels",
-   "season": "winter"
+   "season": "winter",
+   "photo": "Christmas Angel Regent Street.jpg",
+   "search": "Regent Street, London"
   },
   {
    "id": "angelshamleys",
@@ -7041,7 +7076,9 @@
    "hotUntil": "2027-01-05",
    "recs": 2,
    "subject": "angels",
-   "season": "winter"
+   "season": "winter",
+   "photo": "Regent Street Christmas Lights 2017 - geograph.org.uk - 5642212.jpg",
+   "search": "Hamleys, Regent Street, London"
   },
   {
    "id": "hpotter",
@@ -7121,7 +7158,8 @@
    "tip": "RedNote users report machine-made snow here. It is two minutes from the angels.",
    "fee": 0,
    "ends": "2027-01-05",
-   "season": "winter"
+   "season": "winter",
+   "search": "Hanover Square, London"
   },
   {
    "id": "carnaby",
@@ -7205,7 +7243,9 @@
    "tip": "Right behind Regent Street, so do both in one go.",
    "fee": 0,
    "ends": "2027-01-05",
-   "season": "winter"
+   "season": "winter",
+   "photo": "Carnaby Street Christmas Lights 2019 - geograph.org.uk - 6329568.jpg",
+   "search": "Carnaby Street, London"
   },
   {
    "id": "coventgarden",
@@ -7289,7 +7329,9 @@
    "tip": "The market hall is covered, so keep it for rain.",
    "fee": 0,
    "ends": "2027-01-05",
-   "season": "winter"
+   "season": "winter",
+   "photo": "Christmas tree at Covent Garden London.jpg",
+   "search": "Covent Garden Piazza, London"
   }
  ],
  "text": {

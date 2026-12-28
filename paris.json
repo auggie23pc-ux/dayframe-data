@@ -1,6 +1,6 @@
 {
  "checked": "2026-12-28",
- "updated": "2026-12-28T10:40:31Z",
+ "updated": "2026-12-28T11:08:00Z",
  "news": [
   {
    "id": "nye-transport-2026",
@@ -115,7 +115,9 @@
    "tip": "Few people at sunrise, but the sun is behind the tower. For bright faces, come before sunset.",
    "closed": [],
    "classic": true,
-   "subject": "eiffel"
+   "subject": "eiffel",
+   "photo": "Eiffel tower from trocadero.jpg",
+   "search": "Place du Trocadéro, Paris"
   },
   {
    "id": "camoens",
@@ -147,7 +149,9 @@
    "tip": "People queue for the balcony. Half way down the steps works too.",
    "night": false,
    "closed": [],
-   "subject": "eiffel"
+   "subject": "eiffel",
+   "photo": "Paris - tour Eiffel - 2026-09-15 18-21-47 014.jpg",
+   "search": "Avenue de Camoëns, Paris"
   },
   {
    "id": "birhakeim",
@@ -179,7 +183,9 @@
    "tip": "The iron columns give you depth. Sunset light is the softest.",
    "night": false,
    "closed": [],
-   "subject": "eiffel"
+   "subject": "eiffel",
+   "photo": "Viaduc de Passy - Paris - novembre 2005.jpg",
+   "search": "Pont de Bir-Hakeim, Paris"
   },
   {
    "id": "debilly",
@@ -207,7 +213,9 @@
    "stand": "Stand mid-bridge and shoot along the railing.",
    "tip": "Best from sunset into the blue hour.",
    "closed": [],
-   "subject": "eiffel"
+   "subject": "eiffel",
+   "photo": "Passerelle Debilly from the Eiffel Tower (35249890170).jpg",
+   "search": "Passerelle Debilly, Paris"
   },
   {
    "id": "champdemars",
@@ -236,7 +244,9 @@
    "night": false,
    "closed": [],
    "classic": true,
-   "subject": "eiffel"
+   "subject": "eiffel",
+   "photo": "Paris 75007 Champ-de-Mars lawn 20170526 Eiffel Tower (2).jpg",
+   "search": "Champ de Mars, Paris"
   },
   {
    "id": "universite",
@@ -264,7 +274,9 @@
    "tip": "Early morning is calmest. Watch for cars.",
    "night": false,
    "closed": [],
-   "subject": "eiffel"
+   "subject": "eiffel",
+   "photo": "Eiffel Tower from Rue de l'Université-5830121627.jpg",
+   "search": "Rue de l'Université Eiffel Tower view, Paris"
   },
   {
    "id": "buenosayres",
@@ -288,7 +300,9 @@
    "tip": "Creators suggest it when Rue de l’Université is packed.",
    "night": false,
    "closed": [],
-   "subject": "eiffel"
+   "subject": "eiffel",
+   "photo": "Eiffel Tower peeking between residential buildings on Rue de Buenos-Aires - July 2026.jpg",
+   "search": "Rue de Buenos Ayres, Paris"
   },
   {
    "id": "stmichel",
@@ -311,7 +325,9 @@
    "night": true,
    "stand": "Go under the arch and step back 50 m.",
    "tip": "Use 5x zoom at blue hour. It can smell, and it floods in winter.",
-   "closed": []
+   "closed": [],
+   "photo": "Notre-Dame Petit-Pont Paris.jpg",
+   "search": "Pont Saint-Michel, Paris"
   },
   {
    "id": "sacrecoeur",
@@ -389,7 +405,8 @@
    "stand": "Stand on the lower steps and shoot up.",
    "tip": "Stay for the lights after sunset.",
    "closed": [],
-   "classic": true
+   "classic": true,
+   "photo": "Basilique du Sacré-Cœur 2026-01-03-2.jpg"
   },
   {
    "id": "saintechapelle",
@@ -526,7 +543,8 @@
    "officialURL": "https://www.sainte-chapelle.fr/en",
    "tip": "Be there at 9:00 and go straight to the upper floor.",
    "night": false,
-   "classic": true
+   "classic": true,
+   "photo": "Sainte-Chapelle 3.jpg"
   },
   {
    "id": "orsay",
@@ -650,7 +668,8 @@
    "officialURL": "https://www.musee-orsay.fr/en/visit",
    "tip": "Start on level 5 and work your way down.",
    "night": false,
-   "classic": true
+   "classic": true,
+   "photo": "MuseeOrsay 20070324.jpg"
   },
   {
    "id": "orangerie",
@@ -812,7 +831,8 @@
    "buy": "Book a time slot online and arrive within 30 minutes of it.",
    "officialURL": "https://billetterie.musee-orangerie.fr/",
    "night": false,
-   "classic": true
+   "classic": true,
+   "photo": "Claude monet, Ninfee e Nuvole, 1920-1926 (orangerie) 03.JPG"
   },
   {
    "id": "vosges",
@@ -1039,7 +1059,8 @@
    "buy": "No ticket needed.",
    "night": false,
    "closed": [],
-   "classic": true
+   "classic": true,
+   "photo": "Plaza de los Vosgos, París, Francia, 2022-10-30, DD 58.jpg"
   },
   {
    "id": "carette",
@@ -3611,7 +3632,8 @@
    "buy": "The permanent collection is free. Exhibitions need a ticket.",
    "officialURL": "https://www.petitpalais.paris.fr/en/plan-your-visit/basic-information",
    "fee": 0,
-   "tag": "Second visit"
+   "tag": "Second visit",
+   "photo": "Le jardin du Petit Palais (Paris) (48728641233).jpg"
   },
   {
    "id": "carnavalet",
@@ -3730,7 +3752,8 @@
    "buy": "The permanent collection is free, no booking needed.",
    "officialURL": "https://www.carnavalet.paris.fr/en/visit/pratical-information",
    "fee": 0,
-   "tag": "Second visit"
+   "tag": "Second visit",
+   "photo": "Paris 3e Musée Carnavalet Cour Louis XIV 660.jpg"
   },
   {
    "id": "bnfrichelieu",
@@ -3801,7 +3824,8 @@
    "address": "5 Rue Vivienne",
    "buy": "The oval room is free, the museum needs a ticket. There can be a line.",
    "fee": 0,
-   "tag": "Second visit"
+   "tag": "Second visit",
+   "photo": "Paris 2e Bibliothèque nationale Site Richelieu-Louvois Salle Ovale 899.jpg"
   },
   {
    "id": "vivienne",
@@ -3874,7 +3898,9 @@
    "stand": "Stand in the middle of the arcade, so the mosaic floor runs away behind you.",
    "tip": "Works on a rainy day too.",
    "fee": 0,
-   "tag": "Second visit"
+   "tag": "Second visit",
+   "photo": "P1040471 Paris II galerie Vivienne rwk.JPG",
+   "search": "Galerie Vivienne, Paris"
   },
   {
    "id": "canalstmartin",
@@ -3898,7 +3924,9 @@
    "stand": "Stand on the footbridge with the canal behind you.",
    "tip": "Walk on along the water afterwards.",
    "fee": 0,
-   "tag": "Second visit"
+   "tag": "Second visit",
+   "photo": "Passerelle Alibert, Canal Saint-Martin, Paris 6 July 2016.jpg",
+   "search": "Canal Saint-Martin, Paris"
   },
   {
    "id": "pinkmamma",
@@ -5570,7 +5598,9 @@
    "season": "winter",
    "recs": 5,
    "stand": "On a crossing island in the middle of the avenue, facing the Arc de Triomphe.",
-   "tip": "Wait for the green light and never step into the traffic. On 31 December the stations nearby close in the afternoon."
+   "tip": "Wait for the green light and never step into the traffic. On 31 December the stations nearby close in the afternoon.",
+   "photo": "The Avenue des Champs-Élysées and the Arc de Triomphe, Paris 27 December 2021.jpg",
+   "search": "Avenue des Champs-Élysées, Paris"
   },
   {
    "id": "champsmarket",
@@ -5667,7 +5697,8 @@
    "ends": "2027-01-04",
    "season": "winter",
    "recs": 3,
-   "tip": "Get off at Concorde and walk up, so the lights and the arch are in front of you. One guide says it is closed on 31 December, so the app leaves that day out."
+   "tip": "Get off at Concorde and walk up, so the lights and the arch are in front of you. One guide says it is closed on 31 December, so the app leaves that day out.",
+   "photo": "Avenue des Champs-Élysées (22426193226).jpg"
   },
   {
    "id": "lafayettetree",
@@ -5769,7 +5800,9 @@
    "season": "winter",
    "recs": 3,
    "stand": "From a balcony on one of the upper floors, level with the tree.",
-   "tip": "The windows outside are part of the same story. Early in the day is quietest."
+   "tip": "The windows outside are part of the same story. Early in the day is quietest.",
+   "photo": "Galerie Lafayette Haussmann Dome.jpg",
+   "search": "Galeries Lafayette Haussmann, Paris"
   },
   {
    "id": "montaigne",
@@ -5862,7 +5895,9 @@
    "season": "winter",
    "recs": 4,
    "stand": "Across the street from the Dior house, to get the whole front.",
-   "tip": "RedNote users report a show every 15 minutes from 17:00 to 22:00. The show may end before the street lights do."
+   "tip": "RedNote users report a show every 15 minutes from 17:00 to 22:00. The show may end before the street lights do.",
+   "photo": "Christian Dior, 30 Avenue Montaigne, Paris 2016.jpg",
+   "search": "Dior, 30 Avenue Montaigne, Paris"
   },
   {
    "id": "vendome",
@@ -5951,7 +5986,9 @@
    "season": "winter",
    "recs": 3,
    "stand": "At the edge of the square, with the column in the middle.",
-   "tip": "Emptier than the Champs-Élysées, also at the weekend."
+   "tip": "Emptier than the Champs-Élysées, also at the weekend.",
+   "photo": "The Place Vendôme Column-Paris.jpg",
+   "search": "Place Vendôme, Paris"
   },
   {
    "id": "tuileriesmarket",
@@ -6035,7 +6072,8 @@
    "ends": "2027-01-03",
    "season": "winter",
    "recs": 2,
-   "tip": "The rides and the ice rink cost extra."
+   "tip": "The rides and the ice rink cost extra.",
+   "photo": "Louvre - Laffayette Haussmann 13.jpg"
   }
  ],
  "text": {
