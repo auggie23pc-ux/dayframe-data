@@ -1,6 +1,6 @@
 {
  "checked": "2026-12-28",
- "updated": "2026-12-28T08:07:50Z",
+ "updated": "2026-12-28T09:30:25Z",
  "news": [
   {
    "id": "ldn-nye-stations",
@@ -74,6 +74,21 @@
     "zh-Hant": {
      "title": "元旦休館",
      "body": "倫敦塔和國家美術館休館，大英博物館和聖保羅大教堂開放。"
+    }
+   }
+  },
+  {
+   "id": "ldn-angels",
+   "title": "The angel lights are still up",
+   "body": "Regent Street is lit every day from 15:00 to midnight, until 5 January.",
+   "from": "2026-12-28",
+   "until": "2027-01-05",
+   "url": "https://londonist.com/london/christmas-in-london/london-west-end-christmas-lights-map-where-when-to-see",
+   "source": "Londonist",
+   "translations": {
+    "zh-Hant": {
+     "title": "天使燈還亮著",
+     "body": "攝政街每天 15:00 至午夜亮燈，到 1 月 5 日為止。"
     }
    }
   }
@@ -6835,6 +6850,439 @@
    "meal": "meal",
    "level": 2,
    "google": 3000
+  },
+  {
+   "id": "angelscurve",
+   "name": "Regent Street angels, the curve",
+   "kind": "photo",
+   "lat": 51.51015,
+   "lon": -0.13465,
+   "minutes": 30,
+   "why": "The golden angel lights over Regent Street, stacked one behind another along the bend. The London winter photo everyone posts.",
+   "hoursText": "Lit daily 15:00 to 0:00, until 5 January",
+   "priceText": "Free",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        900,
+        1440
+       ]
+      ],
+      [
+       [
+        900,
+        1440
+       ]
+      ],
+      [
+       [
+        900,
+        1440
+       ]
+      ],
+      [
+       [
+        900,
+        1440
+       ]
+      ],
+      [
+       [
+        900,
+        1440
+       ]
+      ],
+      [
+       [
+        900,
+        1440
+       ]
+      ],
+      [
+       [
+        900,
+        1440
+       ]
+      ]
+     ],
+     "until": "2027-01-05",
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6b2d30fe000000000d0072a8",
+     "label": "RedNote, four spots and one bus"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6ae9fabe000000001a029047",
+     "label": "RedNote, angel lights route, 564 likes"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6b1820060000000015025a05",
+     "label": "RedNote, seven favourites this year, 3,163 likes"
+    },
+    {
+     "url": "https://www.tiktok.com/@heleneinbetween/video/7438242140234304814",
+     "label": "TikTok, Christmas in London in one day"
+    },
+    {
+     "url": "https://www.tiktok.com/discover/batty-langley-london-xmas",
+     "label": "TikTok, view of the angel wings"
+    },
+    {
+     "url": "https://londonist.com/london/christmas-in-london/london-west-end-christmas-lights-map-where-when-to-see",
+     "label": "Londonist, dates and hours"
+    }
+   ],
+   "closed": [],
+   "light": "night",
+   "night": true,
+   "address": "Regent Street, Piccadilly Circus end",
+   "stand": "At the Piccadilly Circus corner, where the bend starts. Wait until a red bus is right under an angel.",
+   "tip": "Best around 16:00 in blue light, or after 21:30 when it is quiet. Light clothes stand out. Hold on to your phone, thieves work here.",
+   "fee": 0,
+   "ends": "2027-01-05",
+   "hotUntil": "2027-01-05",
+   "recs": 5,
+   "tiktok": 6,
+   "subject": "angels"
+  },
+  {
+   "id": "angelshamleys",
+   "name": "Regent Street angels, by Hamleys",
+   "kind": "photo",
+   "lat": 51.51285,
+   "lon": -0.1401,
+   "minutes": 25,
+   "why": "The same angels in a straight line overhead, with about half the crowd.",
+   "hoursText": "Lit daily 15:00 to 0:00, until 5 January",
+   "priceText": "Free",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        900,
+        1440
+       ]
+      ],
+      [
+       [
+        900,
+        1440
+       ]
+      ],
+      [
+       [
+        900,
+        1440
+       ]
+      ],
+      [
+       [
+        900,
+        1440
+       ]
+      ],
+      [
+       [
+        900,
+        1440
+       ]
+      ],
+      [
+       [
+        900,
+        1440
+       ]
+      ],
+      [
+       [
+        900,
+        1440
+       ]
+      ]
+     ],
+     "until": "2027-01-05",
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6b2d30fe000000000d0072a8",
+     "label": "RedNote, four spots and one bus"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6ae9fabe000000001a029047",
+     "label": "RedNote, angel lights route, 564 likes"
+    },
+    {
+     "url": "https://londonist.com/london/christmas-in-london/london-west-end-christmas-lights-map-where-when-to-see",
+     "label": "Londonist, dates and hours"
+    }
+   ],
+   "closed": [],
+   "light": "night",
+   "night": true,
+   "address": "188 Regent Street, by Hamleys",
+   "stand": "Between Hamleys and Liberty, on the crossing island in the middle of the street, looking along the lights.",
+   "tip": "Take bus 12, 88, 94, 139, 159 or 453 from Oxford Circus and sit upstairs at the front. It is the only place level with the angels.",
+   "fee": 0,
+   "ends": "2027-01-05",
+   "hotUntil": "2027-01-05",
+   "recs": 2,
+   "subject": "angels"
+  },
+  {
+   "id": "hpotter",
+   "name": "Harry Potter Christmas tree",
+   "kind": "photo",
+   "lat": 51.51405,
+   "lon": -0.14345,
+   "minutes": 20,
+   "why": "This year Oxford Street is lit in a Harry Potter theme, and the tree stands in Hanover Square.",
+   "hoursText": "After dark, until 5 January",
+   "priceText": "Free",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        960,
+        1320
+       ]
+      ],
+      [
+       [
+        960,
+        1320
+       ]
+      ],
+      [
+       [
+        960,
+        1320
+       ]
+      ],
+      [
+       [
+        960,
+        1320
+       ]
+      ],
+      [
+       [
+        960,
+        1320
+       ]
+      ],
+      [
+       [
+        960,
+        1320
+       ]
+      ],
+      [
+       [
+        960,
+        1320
+       ]
+      ]
+     ],
+     "until": "2027-01-05",
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6b1820060000000015025a05",
+     "label": "RedNote, seven favourites this year, 3,163 likes"
+    },
+    {
+     "url": "https://www.nye.london/en/london-christmas-lights.html",
+     "label": "NYE London, lights guide"
+    }
+   ],
+   "closed": [],
+   "light": "night",
+   "night": true,
+   "address": "Hanover Square",
+   "stand": "In front of the tree, with the square behind you.",
+   "tip": "RedNote users report machine-made snow here. It is two minutes from the angels.",
+   "fee": 0,
+   "ends": "2027-01-05",
+   "hotUntil": "2027-01-05"
+  },
+  {
+   "id": "carnaby",
+   "name": "Carnaby Street lights",
+   "kind": "photo",
+   "lat": 51.513,
+   "lon": -0.1389,
+   "minutes": 20,
+   "why": "A new theme every year. This time it is a neon tribute to the 1990s.",
+   "hoursText": "After dark, until early January",
+   "priceText": "Free",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        960,
+        1380
+       ]
+      ],
+      [
+       [
+        960,
+        1380
+       ]
+      ],
+      [
+       [
+        960,
+        1380
+       ]
+      ],
+      [
+       [
+        960,
+        1380
+       ]
+      ],
+      [
+       [
+        960,
+        1380
+       ]
+      ],
+      [
+       [
+        960,
+        1380
+       ]
+      ],
+      [
+       [
+        960,
+        1380
+       ]
+      ]
+     ],
+     "until": "2027-01-05",
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6aef0c01000000000e025926",
+     "label": "RedNote, Christmas lights walk, 933 likes"
+    },
+    {
+     "url": "https://www.tiktok.com/@heleneinbetween/video/7438242140234304814",
+     "label": "TikTok, Christmas in London in one day"
+    },
+    {
+     "url": "https://www.culturalwednesday.co.uk/london-christmas-lights/",
+     "label": "Cultural Wednesday, end dates"
+    }
+   ],
+   "closed": [],
+   "light": "night",
+   "night": true,
+   "address": "Carnaby Street",
+   "stand": "Under the Carnaby arch, looking down the street.",
+   "tip": "Right behind Regent Street, so do both in one go.",
+   "fee": 0,
+   "ends": "2027-01-05",
+   "hotUntil": "2027-01-05"
+  },
+  {
+   "id": "coventgarden",
+   "name": "Covent Garden tree and bells",
+   "kind": "photo",
+   "lat": 51.5119,
+   "lon": -0.1236,
+   "minutes": 25,
+   "why": "A giant tree on the piazza and golden bells inside the market hall.",
+   "hoursText": "After dark, until early January",
+   "priceText": "Free",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        960,
+        1380
+       ]
+      ],
+      [
+       [
+        960,
+        1380
+       ]
+      ],
+      [
+       [
+        960,
+        1380
+       ]
+      ],
+      [
+       [
+        960,
+        1380
+       ]
+      ],
+      [
+       [
+        960,
+        1380
+       ]
+      ],
+      [
+       [
+        960,
+        1380
+       ]
+      ],
+      [
+       [
+        960,
+        1380
+       ]
+      ]
+     ],
+     "until": "2027-01-05",
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6aef0c01000000000e025926",
+     "label": "RedNote, Christmas lights walk, 933 likes"
+    },
+    {
+     "url": "https://www.tiktok.com/@heleneinbetween/video/7438242140234304814",
+     "label": "TikTok, Christmas in London in one day"
+    },
+    {
+     "url": "https://www.culturalwednesday.co.uk/london-christmas-lights/",
+     "label": "Cultural Wednesday, end dates"
+    }
+   ],
+   "closed": [],
+   "light": "night",
+   "night": true,
+   "address": "The Piazza, Covent Garden",
+   "stand": "On the west side of the piazza for the tree, then inside the market under the bells.",
+   "tip": "The market hall is covered, so keep it for rain.",
+   "fee": 0,
+   "ends": "2027-01-05",
+   "hotUntil": "2027-01-05"
   }
  ],
  "text": {
@@ -7247,7 +7695,17 @@
     "Popular on Google": "Google 高人氣",
     "Google Maps, reviews and photos": "Google 地圖，評論與照片",
     "%@+ reviews on Google": "Google 評論 %@+ 則",
-    "Food picks from RedNote, TikTok and Google reviews. Hours and prices checked %@.": "美食推薦來自小紅書、TikTok 和 Google 評論。營業時間和價格查證於 %@。"
+    "Food picks from RedNote, TikTok and Google reviews. Hours and prices checked %@.": "美食推薦來自小紅書、TikTok 和 Google 評論。營業時間和價格查證於 %@。",
+    "Until %@ only": "只到 %@",
+    "RedNote, four spots and one bus": "小紅書，4 個機位加 1 輛公車",
+    "RedNote, angel lights route, 564 likes": "小紅書，天使燈出片路線，564 讚",
+    "RedNote, seven favourites this year, 3,163 likes": "小紅書，今年喜歡的 7 處，3,163 讚",
+    "TikTok, Christmas in London in one day": "TikTok，一天看完倫敦聖誕",
+    "TikTok, view of the angel wings": "TikTok，天使翅膀的視角",
+    "Londonist, dates and hours": "Londonist，日期和時間",
+    "NYE London, lights guide": "NYE London，燈飾指南",
+    "RedNote, Christmas lights walk, 933 likes": "小紅書，聖誕街燈盤點，933 讚",
+    "Cultural Wednesday, end dates": "Cultural Wednesday，結束日期"
    },
    "places": {
     "k2box": {
@@ -7646,6 +8104,41 @@
      "why": "攝政街旁的葡萄牙阿爾加維風烤雞。",
      "order": "Piri-piri 烤雞、蒜蝦配麵包、鱈魚球",
      "hours": "週一至週三 12:00 至 23:00，週四至週六 12:00 至 0:00，週日 12:00 至 23:00"
+    },
+    "angelscurve": {
+     "name": "攝政街天使燈（弧形路口）",
+     "why": "攝政街上空的金色天使燈，順著弧線一隻疊一隻，是倫敦冬天最紅的照片。",
+     "hours": "每天 15:00 至 0:00 亮燈，到 1 月 5 日",
+     "stand": "站在皮卡迪利圓環路口、弧線的起點，等紅色巴士開到天使正下方再拍。",
+     "tip": "16:00 前後的藍調時刻最美，21:30 後人車最少。穿淺色衣服更上鏡。這裡手機扒手多，拿好手機。"
+    },
+    "angelshamleys": {
+     "name": "攝政街天使燈（Hamleys 前）",
+     "why": "同一排天使燈，在頭頂排成直線，人少一半。",
+     "hours": "每天 15:00 至 0:00 亮燈，到 1 月 5 日",
+     "stand": "Hamleys 到 Liberty 之間，站在斑馬線中央的安全島，順著燈的方向拍。",
+     "tip": "從 Oxford Circus 搭 12、88、94、139、159 或 453 號公車，坐上層第一排，是唯一能平視天使的位置。"
+    },
+    "hpotter": {
+     "name": "哈利波特聖誕樹",
+     "why": "今年牛津街是哈利波特主題燈飾，聖誕樹在漢諾威廣場。",
+     "hours": "天黑後，到 1 月 5 日",
+     "stand": "站在樹前，背景留給廣場。",
+     "tip": "小紅書有人說這裡會有人工飄雪。離天使燈走路兩分鐘。"
+    },
+    "carnaby": {
+     "name": "卡納比街燈飾",
+     "why": "每年換主題，今年是向 90 年代致敬的霓虹燈。",
+     "hours": "天黑後，到 1 月初",
+     "stand": "站在卡納比街的拱門下，往街內拍。",
+     "tip": "就在攝政街後面，可以一起拍。"
+    },
+    "coventgarden": {
+     "name": "柯芬園聖誕樹與金鐘",
+     "why": "廣場上的巨大聖誕樹，室內市集掛滿金色大鐘。",
+     "hours": "天黑後，到 1 月初",
+     "stand": "先在廣場西側拍聖誕樹，再進市集拍頭頂的金鐘。",
+     "tip": "市集有屋頂，下雨天也能拍。"
     }
    }
   }
