@@ -1,6 +1,6 @@
 {
  "checked": "2026-12-28",
- "updated": "2026-12-28T09:33:13Z",
+ "updated": "2026-12-28T10:40:31Z",
  "news": [
   {
    "id": "nye-transport-2026",
@@ -60,7 +60,13 @@
      "title": "冬季燈飾還亮著",
      "body": "香榭麗舍大道每天 17:00 亮燈，到 1 月 3 日。蒙田大道和旺多姆廣場會再多亮一週左右。"
     }
-   }
+   },
+   "season": "winter",
+   "places": [
+    "champslights",
+    "montaigne",
+    "vendome"
+   ]
   }
  ],
  "fares": {
@@ -6457,7 +6463,13 @@
     "RedNote, tree from the steps": "小紅書，站在樓梯上拍聖誕樹",
     "RedNote, eating through the market": "小紅書，沉浸式逛吃聖誕市集",
     "Prague Christmas Markets, official": "布拉格聖誕市集官網",
-    "Czech the World, light show times": "Czech the World，燈光秀時間"
+    "Czech the World, light show times": "Czech the World，燈光秀時間",
+    "Last day": "最後一天",
+    "%@ days left": "最後 %@ 天",
+    "Until %@": "到 %@",
+    "and %@ more": "還有 %@ 則",
+    "Put it in this day": "放進這一天",
+    "In this day": "已在這天"
    },
    "places": {
     "trocadero": {

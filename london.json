@@ -1,6 +1,6 @@
 {
  "checked": "2026-12-28",
- "updated": "2026-12-28T09:33:13Z",
+ "updated": "2026-12-28T10:40:31Z",
  "news": [
   {
    "id": "ldn-nye-stations",
@@ -90,7 +90,12 @@
      "title": "天使燈還亮著",
      "body": "攝政街每天 15:00 至午夜亮燈，到 1 月 5 日為止。"
     }
-   }
+   },
+   "season": "winter",
+   "places": [
+    "angelscurve",
+    "angelshamleys"
+   ]
   }
  ],
  "places": [
@@ -7722,7 +7727,13 @@
     "RedNote, tree from the steps": "小紅書，站在樓梯上拍聖誕樹",
     "RedNote, eating through the market": "小紅書，沉浸式逛吃聖誕市集",
     "Prague Christmas Markets, official": "布拉格聖誕市集官網",
-    "Czech the World, light show times": "Czech the World，燈光秀時間"
+    "Czech the World, light show times": "Czech the World，燈光秀時間",
+    "Last day": "最後一天",
+    "%@ days left": "最後 %@ 天",
+    "Until %@": "到 %@",
+    "and %@ more": "還有 %@ 則",
+    "Put it in this day": "放進這一天",
+    "In this day": "已在這天"
    },
    "places": {
     "k2box": {
