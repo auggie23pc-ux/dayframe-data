@@ -1,6 +1,6 @@
 {
  "checked": "2026-12-28",
- "updated": "2026-12-28T08:07:50Z",
+ "updated": "2026-12-28T09:33:13Z",
  "news": [
   {
    "id": "nye-transport-2026",
@@ -44,6 +44,21 @@
     "zh-Hant": {
      "title": "元旦休館",
      "body": "羅浮宮、凡爾賽宮、聖禮拜堂和先賢祠休館。奧賽美術館和凱旋門開放。"
+    }
+   }
+  },
+  {
+   "id": "par-lights",
+   "title": "The winter lights are still up",
+   "body": "The Champs-Élysées is lit from 17:00 until 3 January. Avenue Montaigne and Place Vendôme stay lit about a week longer.",
+   "from": "2026-12-28",
+   "until": "2027-01-03",
+   "url": "https://parisjetaime.com/eng/article/christmas-windows-displays-big-department-stores-paris-a939",
+   "source": "Paris je t’aime",
+   "translations": {
+    "zh-Hant": {
+     "title": "冬季燈飾還亮著",
+     "body": "香榭麗舍大道每天 17:00 亮燈，到 1 月 3 日。蒙田大道和旺多姆廣場會再多亮一週左右。"
     }
    }
   }
@@ -5461,6 +5476,560 @@
    "meal": "meal",
    "level": 2,
    "google": 4000
+  },
+  {
+   "id": "champslights",
+   "name": "Champs-Élysées lights",
+   "kind": "photo",
+   "lat": 48.86975,
+   "lon": 2.30785,
+   "minutes": 30,
+   "why": "Four hundred trees wrapped in light, all the way up to the Arc de Triomphe.",
+   "hoursText": "Lit daily from 17:00 to midnight, until 3 January",
+   "priceText": "Free",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        1020,
+        1440
+       ]
+      ],
+      [
+       [
+        1020,
+        1440
+       ]
+      ],
+      [
+       [
+        1020,
+        1440
+       ]
+      ],
+      [
+       [
+        1020,
+        1440
+       ]
+      ],
+      [
+       [
+        1020,
+        1440
+       ]
+      ],
+      [
+       [
+        1020,
+        1440
+       ]
+      ],
+      [
+       [
+        1020,
+        1440
+       ]
+      ]
+     ],
+     "until": "2027-01-03",
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6aff2548000000002b02570b",
+     "label": "RedNote, Paris lights walk"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6b048449000000001803bbc9",
+     "label": "RedNote, eight free light spots"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6b2fecac0000000029012352",
+     "label": "RedNote, six places for the holidays"
+    },
+    {
+     "url": "https://parisjetaime.com/eng/article/christmas-windows-displays-big-department-stores-paris-a939",
+     "label": "Paris je t’aime, dates and hours"
+    }
+   ],
+   "closed": [],
+   "light": "night",
+   "night": true,
+   "address": "Avenue des Champs-Élysées",
+   "fee": 0,
+   "ends": "2027-01-03",
+   "season": "winter",
+   "recs": 5,
+   "stand": "On a crossing island in the middle of the avenue, facing the Arc de Triomphe.",
+   "tip": "Wait for the green light and never step into the traffic. On 31 December the stations nearby close in the afternoon."
+  },
+  {
+   "id": "champsmarket",
+   "name": "Champs-Élysées Christmas market",
+   "kind": "sight",
+   "lat": 48.8674,
+   "lon": 2.3148,
+   "minutes": 45,
+   "why": "Back for the first time in ten years, with almost 200 wooden stalls.",
+   "hoursText": "Monday to Thursday 10:00 to 22:00, Friday to Sunday until 23:00, until 4 January",
+   "priceText": "Free",
+   "rules": [
+    {
+     "week": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+     ],
+     "on": "2026-12-31",
+     "last": 0
+    },
+    {
+     "week": [
+      [
+       [
+        600,
+        1380
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1380
+       ]
+      ],
+      [
+       [
+        600,
+        1380
+       ]
+      ]
+     ],
+     "until": "2027-01-04",
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6b26e393000000001401c19f",
+     "label": "RedNote, the market is back after 10 years"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6b2fecac0000000029012352",
+     "label": "RedNote, six places for the holidays"
+    },
+    {
+     "url": "https://fr.stillinparis.com/shopping-fr/marches-noel-paris/",
+     "label": "Still in Paris, markets"
+    }
+   ],
+   "closed": [],
+   "light": "night",
+   "night": true,
+   "address": "Between Concorde and the Rond-Point",
+   "fee": 0,
+   "ends": "2027-01-04",
+   "season": "winter",
+   "recs": 3,
+   "tip": "Get off at Concorde and walk up, so the lights and the arch are in front of you. One guide says it is closed on 31 December, so the app leaves that day out."
+  },
+  {
+   "id": "lafayettetree",
+   "name": "Galeries Lafayette tree",
+   "kind": "photo",
+   "lat": 48.87345,
+   "lon": 2.33215,
+   "minutes": 30,
+   "why": "The giant tree hanging under the glass dome, new every year.",
+   "hoursText": "Shop hours, usually 10:00 to 20:30, Sunday 11:00 to 20:00. Until 5 January",
+   "priceText": "Free",
+   "rules": [
+    {
+     "week": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+     ],
+     "on": "2027-01-01",
+     "last": 0
+    },
+    {
+     "week": [
+      [
+       [
+        660,
+        1200
+       ]
+      ],
+      [
+       [
+        600,
+        1230
+       ]
+      ],
+      [
+       [
+        600,
+        1230
+       ]
+      ],
+      [
+       [
+        600,
+        1230
+       ]
+      ],
+      [
+       [
+        600,
+        1230
+       ]
+      ],
+      [
+       [
+        600,
+        1230
+       ]
+      ],
+      [
+       [
+        600,
+        1230
+       ]
+      ]
+     ],
+     "until": "2027-01-05",
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6aff2548000000002b02570b",
+     "label": "RedNote, Paris lights walk"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6b048449000000001803bbc9",
+     "label": "RedNote, eight free light spots"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6b2fecac0000000029012352",
+     "label": "RedNote, six places for the holidays"
+    },
+    {
+     "url": "https://parisjetaime.com/eng/article/christmas-windows-displays-big-department-stores-paris-a939",
+     "label": "Paris je t’aime, dates and hours"
+    }
+   ],
+   "closed": [],
+   "light": "any",
+   "night": false,
+   "address": "40 Boulevard Haussmann",
+   "fee": 0,
+   "ends": "2027-01-05",
+   "season": "winter",
+   "recs": 3,
+   "stand": "From a balcony on one of the upper floors, level with the tree.",
+   "tip": "The windows outside are part of the same story. Early in the day is quietest."
+  },
+  {
+   "id": "montaigne",
+   "name": "Avenue Montaigne and the Dior house",
+   "kind": "photo",
+   "lat": 48.8664,
+   "lon": 2.3036,
+   "minutes": 25,
+   "why": "The most elegant street of the season. The Dior house plays a light show on its front.",
+   "hoursText": "After dark, until 10 January",
+   "priceText": "Free",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        1020,
+        1320
+       ]
+      ],
+      [
+       [
+        1020,
+        1320
+       ]
+      ],
+      [
+       [
+        1020,
+        1320
+       ]
+      ],
+      [
+       [
+        1020,
+        1320
+       ]
+      ],
+      [
+       [
+        1020,
+        1320
+       ]
+      ],
+      [
+       [
+        1020,
+        1320
+       ]
+      ],
+      [
+       [
+        1020,
+        1320
+       ]
+      ]
+     ],
+     "until": "2027-01-10",
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6aff2548000000002b02570b",
+     "label": "RedNote, Paris lights walk"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6b048449000000001803bbc9",
+     "label": "RedNote, eight free light spots"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6b26e393000000001401c19f",
+     "label": "RedNote, the market is back after 10 years"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6b2fecac0000000029012352",
+     "label": "RedNote, six places for the holidays"
+    },
+    {
+     "url": "https://quefaireaparis.fr/vitrines-noel-paris/",
+     "label": "Que faire à Paris, end dates"
+    }
+   ],
+   "closed": [],
+   "light": "night",
+   "night": true,
+   "address": "30 Avenue Montaigne",
+   "fee": 0,
+   "ends": "2027-01-10",
+   "season": "winter",
+   "recs": 4,
+   "stand": "Across the street from the Dior house, to get the whole front.",
+   "tip": "RedNote users report a show every 15 minutes from 17:00 to 22:00. The show may end before the street lights do."
+  },
+  {
+   "id": "vendome",
+   "name": "Place Vendôme lights",
+   "kind": "photo",
+   "lat": 48.8675,
+   "lon": 2.3295,
+   "minutes": 20,
+   "why": "Golden trees around the column, on the grandest square in Paris.",
+   "hoursText": "After dark, until 11 January",
+   "priceText": "Free",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        1020,
+        1440
+       ]
+      ],
+      [
+       [
+        1020,
+        1440
+       ]
+      ],
+      [
+       [
+        1020,
+        1440
+       ]
+      ],
+      [
+       [
+        1020,
+        1440
+       ]
+      ],
+      [
+       [
+        1020,
+        1440
+       ]
+      ],
+      [
+       [
+        1020,
+        1440
+       ]
+      ],
+      [
+       [
+        1020,
+        1440
+       ]
+      ]
+     ],
+     "until": "2027-01-11",
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6aff2548000000002b02570b",
+     "label": "RedNote, Paris lights walk"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6b048449000000001803bbc9",
+     "label": "RedNote, eight free light spots"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6b2fecac0000000029012352",
+     "label": "RedNote, six places for the holidays"
+    },
+    {
+     "url": "https://quefaireaparis.fr/vitrines-noel-paris/",
+     "label": "Que faire à Paris, end dates"
+    }
+   ],
+   "closed": [],
+   "light": "night",
+   "night": true,
+   "address": "Place Vendôme",
+   "fee": 0,
+   "ends": "2027-01-11",
+   "season": "winter",
+   "recs": 3,
+   "stand": "At the edge of the square, with the column in the middle.",
+   "tip": "Emptier than the Champs-Élysées, also at the weekend."
+  },
+  {
+   "id": "tuileriesmarket",
+   "name": "Tuileries Christmas market",
+   "kind": "sight",
+   "lat": 48.864,
+   "lon": 2.3285,
+   "minutes": 45,
+   "why": "Stalls, a big wheel and an ice rink beside the Louvre.",
+   "hoursText": "Daily 11:00 to 23:00, until 3 January",
+   "priceText": "Free",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ]
+     ],
+     "until": "2027-01-03",
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6aff2548000000002b02570b",
+     "label": "RedNote, Paris lights walk"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6b2fecac0000000029012352",
+     "label": "RedNote, six places for the holidays"
+    },
+    {
+     "url": "https://fr.stillinparis.com/shopping-fr/marches-noel-paris/",
+     "label": "Still in Paris, markets"
+    }
+   ],
+   "closed": [],
+   "light": "night",
+   "night": true,
+   "address": "Jardin des Tuileries, Rue de Rivoli side",
+   "fee": 0,
+   "ends": "2027-01-03",
+   "season": "winter",
+   "recs": 2,
+   "tip": "The rides and the ice rink cost extra."
   }
  ],
  "text": {
@@ -5873,7 +6442,22 @@
     "Popular on Google": "Google 高人氣",
     "Google Maps, reviews and photos": "Google 地圖，評論與照片",
     "%@+ reviews on Google": "Google 評論 %@+ 則",
-    "Food picks from RedNote, TikTok and Google reviews. Hours and prices checked %@.": "美食推薦來自小紅書、TikTok 和 Google 評論。營業時間和價格查證於 %@。"
+    "Food picks from RedNote, TikTok and Google reviews. Hours and prices checked %@.": "美食推薦來自小紅書、TikTok 和 Google 評論。營業時間和價格查證於 %@。",
+    "Seasonal": "季節限定",
+    "Seasonal, until %@": "季節限定，到 %@",
+    "Seasonal only": "只看季節限定",
+    "RedNote, Paris lights walk": "小紅書，2026 巴黎聖誕賞燈路線",
+    "RedNote, eight free light spots": "小紅書，8 個免費燈飾打卡地",
+    "RedNote, six places for the holidays": "小紅書，跨年季 6 個地方",
+    "Paris je t’aime, dates and hours": "巴黎旅遊局，日期和時間",
+    "RedNote, the market is back after 10 years": "小紅書，停辦 10 年的市集回來了",
+    "Still in Paris, markets": "Still in Paris，市集資訊",
+    "Que faire à Paris, end dates": "Que faire à Paris，結束日期",
+    "RedNote, all the Prague trees": "小紅書，布拉格聖誕樹們",
+    "RedNote, tree from the steps": "小紅書，站在樓梯上拍聖誕樹",
+    "RedNote, eating through the market": "小紅書，沉浸式逛吃聖誕市集",
+    "Prague Christmas Markets, official": "布拉格聖誕市集官網",
+    "Czech the World, light show times": "Czech the World，燈光秀時間"
    },
    "places": {
     "trocadero": {
@@ -6226,6 +6810,46 @@
      "why": "色彩繽紛的店裡吃市場風摩洛哥菜。",
      "order": "檸檬雞、皇家庫斯庫斯",
      "hours": "週一至週五 12:00 至 15:00、19:30 至 22:30，週六 12:00 至 15:30、19:30 至 22:30，週日 12:00 至 15:30、19:30 至 21:30"
+    },
+    "champslights": {
+     "name": "香榭麗舍大道燈飾",
+     "why": "四百棵樹纏滿燈串，一路亮到凱旋門。",
+     "hours": "每天 17:00 至午夜，到 1 月 3 日",
+     "stand": "站在大道斑馬線中央的安全島，面向凱旋門。",
+     "tip": "等綠燈再走，不要站到車道上。12 月 31 日下午起附近車站會關閉。"
+    },
+    "champsmarket": {
+     "name": "香榭麗舍聖誕市集",
+     "why": "停辦十年後第一次回歸，將近 200 個木屋攤位。",
+     "hours": "週一至週四 10:00 至 22:00，週五至週日至 23:00，到 1 月 4 日",
+     "tip": "從 Concorde 站往上走，燈海和凱旋門就在前方。有資料說 12 月 31 日休息，所以 app 不排那天。"
+    },
+    "lafayettetree": {
+     "name": "老佛爺百貨聖誕樹",
+     "why": "掛在玻璃穹頂下的巨型聖誕樹，每年都不同。",
+     "hours": "百貨營業時間，通常 10:00 至 20:30，週日 11:00 至 20:00。到 1 月 5 日",
+     "stand": "到樓上的環形走廊，和聖誕樹平視。",
+     "tip": "外面的櫥窗是同一個故事。早上人最少。"
+    },
+    "montaigne": {
+     "name": "蒙田大道與 Dior 燈光秀",
+     "why": "這個季節最優雅的一條街，Dior 總店外牆有燈光秀。",
+     "hours": "天黑後，到 1 月 10 日",
+     "stand": "站在 Dior 對街，才能拍到整面外牆。",
+     "tip": "小紅書上說 17:00 至 22:00 每 15 分鐘一場。燈光秀可能比街燈早結束。"
+    },
+    "vendome": {
+     "name": "旺多姆廣場燈飾",
+     "why": "巴黎最氣派的廣場，金色聖誕樹圍著圓柱。",
+     "hours": "天黑後，到 1 月 11 日",
+     "stand": "站在廣場邊緣，把圓柱放在正中間。",
+     "tip": "比香榭麗舍空，週末也是。"
+    },
+    "tuileriesmarket": {
+     "name": "杜樂麗花園聖誕市集",
+     "why": "羅浮宮旁的木屋攤位、摩天輪和溜冰場。",
+     "hours": "每天 11:00 至 23:00，到 1 月 3 日",
+     "tip": "遊樂設施和溜冰場要另外付費。"
     }
    }
   }

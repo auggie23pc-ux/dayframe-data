@@ -1,6 +1,6 @@
 {
  "checked": "2026-12-28",
- "updated": "2026-12-28T08:07:50Z",
+ "updated": "2026-12-28T09:33:13Z",
  "news": [
   {
    "id": "prg-markets",
@@ -4866,6 +4866,180 @@
    "level": 3,
    "google": 5000,
    "buy": "Some guests felt rushed on busy nights."
+  },
+  {
+   "id": "xmastree",
+   "name": "Christmas tree light show",
+   "kind": "photo",
+   "lat": 50.08762,
+   "lon": 14.42135,
+   "minutes": 30,
+   "why": "A 23 metre tree in front of the Týn towers. Every evening it lights up to music.",
+   "hoursText": "Show at 16:30, 17:30, 18:30, 19:30, 20:30 and 21:30, until 6 January",
+   "priceText": "Free",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        960,
+        1320
+       ]
+      ],
+      [
+       [
+        960,
+        1320
+       ]
+      ],
+      [
+       [
+        960,
+        1320
+       ]
+      ],
+      [
+       [
+        960,
+        1320
+       ]
+      ],
+      [
+       [
+        960,
+        1320
+       ]
+      ],
+      [
+       [
+        960,
+        1320
+       ]
+      ],
+      [
+       [
+        960,
+        1320
+       ]
+      ]
+     ],
+     "until": "2027-01-06",
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6b287054000000000b0051a4",
+     "label": "RedNote, all the Prague trees"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6b2bfc10000000001300445f",
+     "label": "RedNote, tree from the steps"
+    },
+    {
+     "url": "https://www.rednote.com/explore/6b2e9c450000000033029a89",
+     "label": "RedNote, eating through the market"
+    },
+    {
+     "url": "https://trhypraha.cz/en",
+     "label": "Prague Christmas Markets, official"
+    },
+    {
+     "url": "https://czechtheworld.com/prague-christmas-markets/",
+     "label": "Czech the World, light show times"
+    }
+   ],
+   "closed": [],
+   "light": "night",
+   "night": true,
+   "address": "Old Town Square",
+   "fee": 0,
+   "ends": "2027-01-06",
+   "season": "winter",
+   "recs": 3,
+   "subject": "oldtownsquare",
+   "stand": "On the steps in the square, so you look over the crowd.",
+   "tip": "Come ten minutes before a show. The music is from the film Three Wishes for Cinderella."
+  },
+  {
+   "id": "wenceslasmarket",
+   "name": "Wenceslas Square Christmas market",
+   "kind": "sight",
+   "lat": 50.08375,
+   "lon": 14.4245,
+   "minutes": 35,
+   "why": "The second big market, with its own tree and fewer people.",
+   "hoursText": "Daily 10:00 to 22:00, until 6 January",
+   "priceText": "Free",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ]
+     ],
+     "until": "2027-01-06",
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.rednote.com/explore/6b287054000000000b0051a4",
+     "label": "RedNote, all the Prague trees"
+    },
+    {
+     "url": "https://trhypraha.cz/en",
+     "label": "Prague Christmas Markets, official"
+    }
+   ],
+   "closed": [],
+   "light": "night",
+   "night": true,
+   "address": "Wenceslas Square, lower end",
+   "fee": 0,
+   "ends": "2027-01-06",
+   "season": "winter",
+   "recs": 1,
+   "tip": "Easier to get a table here than on Old Town Square."
   }
  ],
  "text": {
@@ -5340,7 +5514,22 @@
     "Popular on Google": "Google 高人氣",
     "Google Maps, reviews and photos": "Google 地圖，評論與照片",
     "%@+ reviews on Google": "Google 評論 %@+ 則",
-    "Food picks from RedNote, TikTok and Google reviews. Hours and prices checked %@.": "美食推薦來自小紅書、TikTok 和 Google 評論。營業時間和價格查證於 %@。"
+    "Food picks from RedNote, TikTok and Google reviews. Hours and prices checked %@.": "美食推薦來自小紅書、TikTok 和 Google 評論。營業時間和價格查證於 %@。",
+    "Seasonal": "季節限定",
+    "Seasonal, until %@": "季節限定，到 %@",
+    "Seasonal only": "只看季節限定",
+    "RedNote, Paris lights walk": "小紅書，2026 巴黎聖誕賞燈路線",
+    "RedNote, eight free light spots": "小紅書，8 個免費燈飾打卡地",
+    "RedNote, six places for the holidays": "小紅書，跨年季 6 個地方",
+    "Paris je t’aime, dates and hours": "巴黎旅遊局，日期和時間",
+    "RedNote, the market is back after 10 years": "小紅書，停辦 10 年的市集回來了",
+    "Still in Paris, markets": "Still in Paris，市集資訊",
+    "Que faire à Paris, end dates": "Que faire à Paris，結束日期",
+    "RedNote, all the Prague trees": "小紅書，布拉格聖誕樹們",
+    "RedNote, tree from the steps": "小紅書，站在樓梯上拍聖誕樹",
+    "RedNote, eating through the market": "小紅書，沉浸式逛吃聖誕市集",
+    "Prague Christmas Markets, official": "布拉格聖誕市集官網",
+    "Czech the World, light show times": "Czech the World，燈光秀時間"
    },
    "places": {
     "porks": {
@@ -5647,6 +5836,19 @@
      "order": "起司 Khinkali 餃子、雞肉 Ojakhuri",
      "hours": "每天 12:00 至 23:00",
      "buy": "有人反映客滿時會催客。"
+    },
+    "xmastree": {
+     "name": "老城廣場聖誕樹燈光秀",
+     "why": "泰恩教堂雙塔前 23 公尺高的聖誕樹，每晚配樂亮燈。",
+     "hours": "16:30、17:30、18:30、19:30、20:30、21:30 各一場，到 1 月 6 日",
+     "stand": "站在廣場的樓梯上，可以越過人群拍。",
+     "tip": "提早 10 分鐘到。配樂來自電影《灰姑娘的三個願望》。"
+    },
+    "wenceslasmarket": {
+     "name": "瓦茨拉夫廣場聖誕市集",
+     "why": "第二大的市集，也有自己的聖誕樹，人比較少。",
+     "hours": "每天 10:00 至 22:00，到 1 月 6 日",
+     "tip": "這裡比老城廣場容易找到位子。"
     }
    }
   }

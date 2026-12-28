@@ -1,6 +1,6 @@
 {
  "checked": "2026-12-28",
- "updated": "2026-12-28T09:30:25Z",
+ "updated": "2026-12-28T09:33:13Z",
  "news": [
   {
    "id": "ldn-nye-stations",
@@ -6948,7 +6948,8 @@
    "hotUntil": "2027-01-05",
    "recs": 5,
    "tiktok": 6,
-   "subject": "angels"
+   "subject": "angels",
+   "season": "winter"
   },
   {
    "id": "angelshamleys",
@@ -7034,7 +7035,8 @@
    "ends": "2027-01-05",
    "hotUntil": "2027-01-05",
    "recs": 2,
-   "subject": "angels"
+   "subject": "angels",
+   "season": "winter"
   },
   {
    "id": "hpotter",
@@ -7114,7 +7116,7 @@
    "tip": "RedNote users report machine-made snow here. It is two minutes from the angels.",
    "fee": 0,
    "ends": "2027-01-05",
-   "hotUntil": "2027-01-05"
+   "season": "winter"
   },
   {
    "id": "carnaby",
@@ -7198,7 +7200,7 @@
    "tip": "Right behind Regent Street, so do both in one go.",
    "fee": 0,
    "ends": "2027-01-05",
-   "hotUntil": "2027-01-05"
+   "season": "winter"
   },
   {
    "id": "coventgarden",
@@ -7282,7 +7284,7 @@
    "tip": "The market hall is covered, so keep it for rain.",
    "fee": 0,
    "ends": "2027-01-05",
-   "hotUntil": "2027-01-05"
+   "season": "winter"
   }
  ],
  "text": {
@@ -7705,7 +7707,22 @@
     "Londonist, dates and hours": "Londonist，日期和時間",
     "NYE London, lights guide": "NYE London，燈飾指南",
     "RedNote, Christmas lights walk, 933 likes": "小紅書，聖誕街燈盤點，933 讚",
-    "Cultural Wednesday, end dates": "Cultural Wednesday，結束日期"
+    "Cultural Wednesday, end dates": "Cultural Wednesday，結束日期",
+    "Seasonal": "季節限定",
+    "Seasonal, until %@": "季節限定，到 %@",
+    "Seasonal only": "只看季節限定",
+    "RedNote, Paris lights walk": "小紅書，2026 巴黎聖誕賞燈路線",
+    "RedNote, eight free light spots": "小紅書，8 個免費燈飾打卡地",
+    "RedNote, six places for the holidays": "小紅書，跨年季 6 個地方",
+    "Paris je t’aime, dates and hours": "巴黎旅遊局，日期和時間",
+    "RedNote, the market is back after 10 years": "小紅書，停辦 10 年的市集回來了",
+    "Still in Paris, markets": "Still in Paris，市集資訊",
+    "Que faire à Paris, end dates": "Que faire à Paris，結束日期",
+    "RedNote, all the Prague trees": "小紅書，布拉格聖誕樹們",
+    "RedNote, tree from the steps": "小紅書，站在樓梯上拍聖誕樹",
+    "RedNote, eating through the market": "小紅書，沉浸式逛吃聖誕市集",
+    "Prague Christmas Markets, official": "布拉格聖誕市集官網",
+    "Czech the World, light show times": "Czech the World，燈光秀時間"
    },
    "places": {
     "k2box": {
