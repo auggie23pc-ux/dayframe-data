@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-27",
- "updated": "2026-12-27T21:35:16Z",
+ "checked": "2026-12-28",
+ "updated": "2026-12-28T08:07:50Z",
  "news": [
   {
    "id": "nye-transport-2026",
@@ -3878,6 +3878,1589 @@
    "tip": "Walk on along the water afterwards.",
    "fee": 0,
    "tag": "Second visit"
+  },
+  {
+   "id": "pinkmamma",
+   "name": "Pink Mamma",
+   "kind": "food",
+   "lat": 48.88195,
+   "lon": 2.33453,
+   "minutes": 80,
+   "why": "A loud, plant-filled trattoria on several floors near Pigalle. The best view is from the top one.",
+   "hoursText": "Monday to Wednesday 12:00 to 14:15 and 18:00 to 22:45, Thursday and Friday 12:00 to 14:15 and 18:00 to 23:00, Saturday 12:00 to 16:00 and 18:00 to 23:00, Sunday 12:00 to 16:00 and 18:00 to 22:45",
+   "priceText": "€€",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        960
+       ],
+       [
+        1080,
+        1365
+       ]
+      ],
+      [
+       [
+        720,
+        855
+       ],
+       [
+        1080,
+        1365
+       ]
+      ],
+      [
+       [
+        720,
+        855
+       ],
+       [
+        1080,
+        1365
+       ]
+      ],
+      [
+       [
+        720,
+        855
+       ],
+       [
+        1080,
+        1365
+       ]
+      ],
+      [
+       [
+        720,
+        855
+       ],
+       [
+        1080,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        855
+       ],
+       [
+        1080,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        960
+       ],
+       [
+        1080,
+        1380
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Pink%20Mamma&query_place_id=ChIJaYIUUk9u5kcRfAhRNL_ZJgw",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "20bis Rue de Douai",
+   "cuisine": "Italian",
+   "tag": "Popular on Google",
+   "order": "Truffle pasta, Margherita pizza, tiramisu",
+   "photo": "Tagliatelles aux truffes 1.jpg",
+   "meal": "meal",
+   "level": 2,
+   "google": 55000,
+   "buy": "Book ahead. The line for walk-ins is long."
+  },
+  {
+   "id": "libertino",
+   "name": "Libertino",
+   "kind": "food",
+   "lat": 48.87558,
+   "lon": 2.35023,
+   "minutes": 75,
+   "why": "Big portions and a grand room in the 10th, from the same group as Pink Mamma.",
+   "hoursText": "Monday to Thursday 12:00 to 14:00 and 18:15 to 22:00, Friday 12:00 to 14:00 and 18:15 to 22:30, Saturday 12:00 to 14:45 and 18:15 to 22:30, Sunday 12:00 to 14:45 and 18:15 to 22:00",
+   "priceText": "€€",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        885
+       ],
+       [
+        1095,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        840
+       ],
+       [
+        1095,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        840
+       ],
+       [
+        1095,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        840
+       ],
+       [
+        1095,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        840
+       ],
+       [
+        1095,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        840
+       ],
+       [
+        1095,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        885
+       ],
+       [
+        1095,
+        1350
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Libertino&query_place_id=ChIJ7dUFgHZv5kcRAq45bWjYkTY",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "44 Rue de Paradis",
+   "cuisine": "Italian",
+   "tag": "Popular on Google",
+   "order": "Burrata pizza, mafaldine with truffle",
+   "photo": "Pizza burrata.jpg",
+   "meal": "meal",
+   "level": 2,
+   "google": 25000,
+   "buy": "Some wait even with a booking."
+  },
+  {
+   "id": "pietons",
+   "name": "Les Piétons",
+   "kind": "food",
+   "lat": 48.85918,
+   "lon": 2.34995,
+   "minutes": 65,
+   "why": "A tapas bar between Châtelet and the Marais that stays open late.",
+   "hoursText": "Monday closed, Tuesday to Sunday 13:00 to 2:00",
+   "priceText": "€€",
+   "rules": [
+    {
+     "week": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+     ],
+     "on": "2027-01-01",
+     "last": 0
+    },
+    {
+     "week": [
+      [
+       [
+        780,
+        1560
+       ]
+      ],
+      [],
+      [
+       [
+        780,
+        1560
+       ]
+      ],
+      [
+       [
+        780,
+        1560
+       ]
+      ],
+      [
+       [
+        780,
+        1560
+       ]
+      ],
+      [
+       [
+        780,
+        1560
+       ]
+      ],
+      [
+       [
+        780,
+        1560
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Les%20Pi%C3%A9tons&query_place_id=ChIJGeEAWRxu5kcRSLaSzbkpG-s",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "8 Rue des Lombards",
+   "cuisine": "Spanish",
+   "tag": "Popular on Google",
+   "order": "Paella, green peppers, croquetas",
+   "photo": "Croquetas Caseras (7068664101).jpg",
+   "meal": "meal",
+   "level": 2,
+   "google": 5000,
+   "buy": "A set lunch from about 16 €. Opinions on the ham croquetas are split."
+  },
+  {
+   "id": "rosario",
+   "name": "Rosario",
+   "kind": "food",
+   "lat": 48.87065,
+   "lon": 2.33953,
+   "minutes": 75,
+   "why": "Home-style Spanish cooking near the old stock exchange.",
+   "hoursText": "Monday 12:00 to 14:00 and 19:00 to 21:45, Tuesday and Wednesday 12:00 to 14:00 and 19:00 to 22:00, Thursday and Friday 12:00 to 14:00 and 19:00 to 22:30, Saturday 12:15 to 14:45 and 19:00 to 22:30, Sunday 12:15 to 14:45 and 19:00 to 21:45",
+   "priceText": "€€",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        840
+       ],
+       [
+        1140,
+        1530
+       ]
+      ],
+      [
+       [
+        720,
+        840
+       ],
+       [
+        1140,
+        1530
+       ]
+      ],
+      [
+       [
+        720,
+        840
+       ],
+       [
+        1140,
+        1530
+       ]
+      ],
+      [
+       [
+        720,
+        840
+       ],
+       [
+        1140,
+        1530
+       ]
+      ],
+      [
+       [
+        720,
+        840
+       ],
+       [
+        1140,
+        1530
+       ]
+      ],
+      [
+       [
+        720,
+        840
+       ],
+       [
+        1140,
+        1530
+       ]
+      ],
+      [
+       [
+        720,
+        840
+       ],
+       [
+        1140,
+        1530
+       ]
+      ]
+     ],
+     "on": "2026-12-31",
+     "last": 0
+    },
+    {
+     "week": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+     ],
+     "on": "2027-01-01",
+     "last": 0
+    },
+    {
+     "week": [
+      [
+       [
+        735,
+        885
+       ],
+       [
+        1140,
+        1305
+       ]
+      ],
+      [
+       [
+        720,
+        840
+       ],
+       [
+        1140,
+        1305
+       ]
+      ],
+      [
+       [
+        720,
+        840
+       ],
+       [
+        1140,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        840
+       ],
+       [
+        1140,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        840
+       ],
+       [
+        1140,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        840
+       ],
+       [
+        1140,
+        1350
+       ]
+      ],
+      [
+       [
+        735,
+        885
+       ],
+       [
+        1140,
+        1350
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Rosario&query_place_id=ChIJaxXNBQhv5kcRjxX5bH8uh3c",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "96 Rue de Richelieu",
+   "cuisine": "Spanish",
+   "tag": "Popular on Google",
+   "order": "Tortilla, salpicón, then the cheesecake",
+   "photo": "Tortilla de patatas con cebolla.jpg",
+   "meal": "meal",
+   "level": 2,
+   "google": 1000,
+   "buy": "Guests like the starters and the cheesecake more than the mains."
+  },
+  {
+   "id": "mezeterie",
+   "name": "La Mézéterie",
+   "kind": "food",
+   "lat": 48.86642,
+   "lon": 2.3473,
+   "minutes": 70,
+   "why": "Modern Lebanese small plates on the Montorgueil market street.",
+   "hoursText": "Daily 12:00 to 0:00",
+   "priceText": "€€",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        1440
+       ]
+      ],
+      [
+       [
+        720,
+        1440
+       ]
+      ],
+      [
+       [
+        720,
+        1440
+       ]
+      ],
+      [
+       [
+        720,
+        1440
+       ]
+      ],
+      [
+       [
+        720,
+        1440
+       ]
+      ],
+      [
+       [
+        720,
+        1440
+       ]
+      ],
+      [
+       [
+        720,
+        1440
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=La%20M%C3%A9z%C3%A9terie&query_place_id=ChIJX_CnIB5v5kcRbnMr6LFkNiA",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "2 Rue des Petits Carreaux",
+   "cuisine": "Lebanese",
+   "tag": "Popular on Google",
+   "order": "Fattoush, hummus, shrimp fatteh",
+   "photo": "Fattoush.JPG",
+   "meal": "meal",
+   "level": 2,
+   "google": 2000,
+   "buy": "The mezze get more praise than the mixed grill."
+  },
+  {
+   "id": "lacrete",
+   "name": "La Crète",
+   "kind": "food",
+   "lat": 48.84184,
+   "lon": 2.34979,
+   "minutes": 70,
+   "why": "A family-run Greek room at the foot of Rue Mouffetard.",
+   "hoursText": "Monday to Thursday 11:45 to 14:30 and 18:30 to 22:30, Friday and Saturday 11:45 to 14:30 and 18:30 to 23:00, Sunday 11:45 to 14:30 and 18:30 to 22:30",
+   "priceText": "€€",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        705,
+        870
+       ],
+       [
+        1110,
+        1350
+       ]
+      ],
+      [
+       [
+        705,
+        870
+       ],
+       [
+        1110,
+        1350
+       ]
+      ],
+      [
+       [
+        705,
+        870
+       ],
+       [
+        1110,
+        1350
+       ]
+      ],
+      [
+       [
+        705,
+        870
+       ],
+       [
+        1110,
+        1350
+       ]
+      ],
+      [
+       [
+        705,
+        870
+       ],
+       [
+        1110,
+        1350
+       ]
+      ],
+      [
+       [
+        705,
+        870
+       ],
+       [
+        1110,
+        1380
+       ]
+      ],
+      [
+       [
+        705,
+        870
+       ],
+       [
+        1110,
+        1380
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=La%20Cr%C3%A8te&query_place_id=ChIJY57vuu5x5kcRvqnzn6Px2AA",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "85 Rue Mouffetard",
+   "cuisine": "Greek",
+   "tag": "Popular on Google",
+   "order": "Sea bass or lamb, then orange cake",
+   "photo": "Sea bass as food.jpg",
+   "meal": "meal",
+   "level": 2,
+   "google": 3000,
+   "buy": "Portions are small for the price, so book for the food and the welcome."
+  },
+  {
+   "id": "eleni",
+   "name": "Eleni",
+   "kind": "food",
+   "lat": 48.8469,
+   "lon": 2.35123,
+   "minutes": 65,
+   "why": "A small family kitchen in the Latin Quarter with homemade desserts.",
+   "hoursText": "Monday 12:00 to 15:00 and 18:30 to 22:30, Tuesday to Thursday 12:00 to 15:00 and 18:00 to 22:30, Friday and Saturday 12:00 to 16:00 and 18:00 to 22:30, Sunday 12:00 to 15:00 and 18:00 to 22:00",
+   "priceText": "€€",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1080,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1110,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1080,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1080,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1080,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        960
+       ],
+       [
+        1080,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        960
+       ],
+       [
+        1080,
+        1350
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Eleni&query_place_id=ChIJjZtBkeVx5kcRLj5hismLr-k",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "24 Rue Monge",
+   "cuisine": "Greek",
+   "tag": "Popular on Google",
+   "order": "The day’s Greek mains, then baklava",
+   "photo": "Baklava kymi greece.jpg",
+   "meal": "meal",
+   "level": 2,
+   "google": 1000
+  },
+  {
+   "id": "delhibazaar",
+   "name": "Delhi Bazaar",
+   "kind": "food",
+   "lat": 48.8637,
+   "lon": 2.38115,
+   "minutes": 70,
+   "why": "North Indian cooking near Père Lachaise, known for its breads.",
+   "hoursText": "Monday to Thursday 12:00 to 14:15 and 19:00 to 22:15, Friday 12:00 to 14:15 and 18:45 to 22:15, Saturday and Sunday 12:00 to 15:15 and 19:00 to 22:15",
+   "priceText": "€€",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        855
+       ],
+       [
+        1140,
+        1335
+       ]
+      ],
+      [
+       [
+        720,
+        855
+       ],
+       [
+        1140,
+        1335
+       ]
+      ],
+      [
+       [
+        720,
+        855
+       ],
+       [
+        1140,
+        1335
+       ]
+      ],
+      [
+       [
+        720,
+        855
+       ],
+       [
+        1140,
+        1335
+       ]
+      ],
+      [
+       [
+        720,
+        855
+       ],
+       [
+        1140,
+        1335
+       ]
+      ],
+      [
+       [
+        720,
+        855
+       ],
+       [
+        1140,
+        1335
+       ]
+      ],
+      [
+       [
+        720,
+        855
+       ],
+       [
+        1140,
+        1335
+       ]
+      ]
+     ],
+     "on": "2027-01-01",
+     "last": 0
+    },
+    {
+     "week": [
+      [
+       [
+        720,
+        915
+       ],
+       [
+        1140,
+        1335
+       ]
+      ],
+      [
+       [
+        720,
+        855
+       ],
+       [
+        1140,
+        1335
+       ]
+      ],
+      [
+       [
+        720,
+        855
+       ],
+       [
+        1140,
+        1335
+       ]
+      ],
+      [
+       [
+        720,
+        855
+       ],
+       [
+        1140,
+        1335
+       ]
+      ],
+      [
+       [
+        720,
+        855
+       ],
+       [
+        1140,
+        1335
+       ]
+      ],
+      [
+       [
+        720,
+        855
+       ],
+       [
+        1125,
+        1335
+       ]
+      ],
+      [
+       [
+        720,
+        915
+       ],
+       [
+        1140,
+        1335
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Delhi%20Bazaar&query_place_id=ChIJG6qb9Udt5kcR_i-B42z72So",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "71 Rue Servan",
+   "cuisine": "Indian",
+   "tag": "Popular on Google",
+   "order": "Butter chicken, broccoli malai tikka, garlic naan",
+   "photo": "CreamyButterChicken.jpg",
+   "meal": "meal",
+   "level": 2,
+   "google": 7000
+  },
+  {
+   "id": "patang",
+   "name": "Patang",
+   "kind": "food",
+   "lat": 48.85358,
+   "lon": 2.34264,
+   "minutes": 65,
+   "why": "A friendly little Indian place in a lane by Place Saint-Michel.",
+   "hoursText": "Daily 11:30 to 14:30 and 18:30 to 22:30",
+   "priceText": "€€",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        690,
+        870
+       ],
+       [
+        1110,
+        1350
+       ]
+      ],
+      [
+       [
+        690,
+        870
+       ],
+       [
+        1110,
+        1350
+       ]
+      ],
+      [
+       [
+        690,
+        870
+       ],
+       [
+        1110,
+        1350
+       ]
+      ],
+      [
+       [
+        690,
+        870
+       ],
+       [
+        1110,
+        1350
+       ]
+      ],
+      [
+       [
+        690,
+        870
+       ],
+       [
+        1110,
+        1350
+       ]
+      ],
+      [
+       [
+        690,
+        870
+       ],
+       [
+        1110,
+        1350
+       ]
+      ],
+      [
+       [
+        690,
+        870
+       ],
+       [
+        1110,
+        1350
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Patang&query_place_id=ChIJuUZp_8hx5kcRyCp8FxiplBE",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "15 Rue Gît-le-Cœur",
+   "cuisine": "Indian",
+   "tag": "Popular on Google",
+   "order": "Bhoona gosht, paneer butter masala, cheese naan",
+   "photo": "Paneer Butter Masala 5.jpg",
+   "meal": "meal",
+   "level": 2,
+   "google": 2000
+  },
+  {
+   "id": "elguacamole",
+   "name": "El Guacamole",
+   "kind": "food",
+   "lat": 48.84548,
+   "lon": 2.35437,
+   "minutes": 45,
+   "why": "Cheap, quick tacos by the Jardin des Plantes.",
+   "hoursText": "Monday to Thursday 11:30 to 23:00, Friday and Saturday 11:30 to 23:30, Sunday 11:30 to 23:00",
+   "priceText": "€",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        690,
+        1380
+       ]
+      ],
+      [
+       [
+        690,
+        1380
+       ]
+      ],
+      [
+       [
+        690,
+        1380
+       ]
+      ],
+      [
+       [
+        690,
+        1380
+       ]
+      ],
+      [
+       [
+        690,
+        1380
+       ]
+      ],
+      [
+       [
+        690,
+        1410
+       ]
+      ],
+      [
+       [
+        690,
+        1410
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=El%20Guacamole&query_place_id=ChIJBXwHBQBx5kcR5ndn4WS19Vk",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "31 Rue Linné",
+   "cuisine": "Mexican",
+   "tag": "Popular on Google",
+   "order": "Cochinita and barbacoa tacos, mango guacamole",
+   "photo": "Tacos y panucho de cochinita pibil.jpg",
+   "meal": "meal",
+   "level": 1,
+   "google": 2000
+  },
+  {
+   "id": "nomas",
+   "name": "Nomás",
+   "kind": "food",
+   "lat": 48.86449,
+   "lon": 2.3501,
+   "minutes": 45,
+   "why": "Street-style Mexican food right by Étienne Marcel station.",
+   "hoursText": "Monday to Wednesday 12:00 to 22:30, Thursday 12:00 to 23:00, Friday and Saturday 12:00 to 0:00, Sunday 12:00 to 22:30",
+   "priceText": "€",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1440
+       ]
+      ],
+      [
+       [
+        720,
+        1440
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Nom%C3%A1s&query_place_id=ChIJRyjsrFFv5kcR-gyRmOsoPWU",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "141 Rue St Denis",
+   "cuisine": "Mexican",
+   "tag": "Popular on Google",
+   "order": "Tacos or a burrito, frozen margarita",
+   "photo": "(20251114) Chicken burrito 01.jpg",
+   "meal": "meal",
+   "level": 1,
+   "google": 2000,
+   "buy": "Few seats, and busy at meal times."
+  },
+  {
+   "id": "mamhanoi",
+   "name": "Mắm From Hanoï",
+   "kind": "food",
+   "lat": 48.86868,
+   "lon": 2.34836,
+   "minutes": 55,
+   "why": "Hanoi-style pho in the Sentier that fills up days ahead.",
+   "hoursText": "Monday to Saturday 11:30 to 14:30 and 18:30 to 21:30, Sunday closed",
+   "priceText": "€€",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        690,
+        870
+       ]
+      ],
+      [
+       [
+        690,
+        870
+       ]
+      ],
+      [
+       [
+        690,
+        870
+       ]
+      ],
+      [
+       [
+        690,
+        870
+       ]
+      ],
+      [
+       [
+        690,
+        870
+       ]
+      ],
+      [
+       [
+        690,
+        870
+       ]
+      ],
+      [
+       [
+        690,
+        870
+       ]
+      ]
+     ],
+     "on": "2026-12-31",
+     "last": 0
+    },
+    {
+     "week": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+     ],
+     "on": "2027-01-01",
+     "last": 0
+    },
+    {
+     "week": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+     ],
+     "on": "2027-01-02",
+     "last": 0
+    },
+    {
+     "week": [
+      [],
+      [
+       [
+        690,
+        870
+       ],
+       [
+        1110,
+        1290
+       ]
+      ],
+      [
+       [
+        690,
+        870
+       ],
+       [
+        1110,
+        1290
+       ]
+      ],
+      [
+       [
+        690,
+        870
+       ],
+       [
+        1110,
+        1290
+       ]
+      ],
+      [
+       [
+        690,
+        870
+       ],
+       [
+        1110,
+        1290
+       ]
+      ],
+      [
+       [
+        690,
+        870
+       ],
+       [
+        1110,
+        1290
+       ]
+      ],
+      [
+       [
+        690,
+        870
+       ],
+       [
+        1110,
+        1290
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=M%E1%BA%AFm%20From%20Hano%C3%AF&query_place_id=ChIJfecnzi9v5kcRGrNiqAWlNNQ",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "39 Rue de Cléry",
+   "cuisine": "Vietnamese",
+   "tag": "Popular on Google",
+   "order": "Grilled beef pho, fried spring rolls",
+   "photo": "Phở bò, Cầu Giấy, Hà Nội.jpg",
+   "meal": "meal",
+   "level": 2,
+   "google": 2000,
+   "buy": "Book, even on a weekday. The room is tight."
+  },
+  {
+   "id": "saveursorient",
+   "name": "Les Saveurs de l’Orient",
+   "kind": "food",
+   "lat": 48.87074,
+   "lon": 2.3417,
+   "minutes": 65,
+   "why": "Good-value couscous inside the Passage des Panoramas.",
+   "hoursText": "Monday to Thursday 12:00 to 15:00 and 18:30 to 23:00, Friday 12:00 to 15:00 and 18:30 to 0:00, Saturday 12:00 to 0:00, Sunday 12:00 to 22:30",
+   "priceText": "€€",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1110,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1110,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1110,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1110,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1110,
+        1440
+       ]
+      ],
+      [
+       [
+        720,
+        1440
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Les%20Saveurs%20de%20l%E2%80%99Orient&query_place_id=ChIJU4TSIjxu5kcRLs6VxunP0Ok",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "43 Pass. des Panoramas",
+   "cuisine": "Moroccan",
+   "tag": "Popular on Google",
+   "order": "Lamb couscous, mixed starter platter",
+   "photo": "Couscous Royal Marocain.JPG",
+   "meal": "meal",
+   "level": 2,
+   "google": 4000,
+   "buy": "You can ask for more semolina and vegetables."
+  },
+  {
+   "id": "choukran",
+   "name": "Choukran Sentier",
+   "kind": "food",
+   "lat": 48.86773,
+   "lon": 2.34667,
+   "minutes": 65,
+   "why": "Market-style Moroccan cooking in a colourful room.",
+   "hoursText": "Monday to Friday 12:00 to 15:00 and 19:30 to 22:30, Saturday 12:00 to 15:30 and 19:30 to 22:30, Sunday 12:00 to 15:30 and 19:30 to 21:30",
+   "priceText": "€€",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        930
+       ],
+       [
+        1170,
+        1290
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1170,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1170,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1170,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1170,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1170,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        930
+       ],
+       [
+        1170,
+        1350
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Choukran%20Sentier&query_place_id=ChIJWRbR-dRv5kcRc-_ICjCh_AI",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "69 Rue d'Aboukir",
+   "cuisine": "Moroccan",
+   "tag": "Popular on Google",
+   "order": "Lemon chicken, couscous royal",
+   "photo": "Moroccan food-Chicken tagine with preserved lemons and olives-01.jpg",
+   "meal": "meal",
+   "level": 2,
+   "google": 4000
   }
  ],
  "text": {
@@ -3978,7 +5561,6 @@
     "Note": "備註",
     "Buy": "購票",
     "Where": "地址",
-    "Open the pose guide": "打開姿勢示範",
     "Remove from my picks": "移出我的選擇",
     "Add to my day": "加入行程",
     "Official hours and tickets": "官方時間與購票",
@@ -4266,7 +5848,6 @@
     "Official site": "官方網站",
     "Google Maps": "Google 地圖",
     "Second visit": "適合第二次來",
-    "Food picks from RedNote and TikTok. Hours and prices checked %@.": "美食推薦來自小紅書和 TikTok。營業時間和價格查證於 %@。",
     "I have been to %@ before": "我來過%@",
     "Skips the classics and everything you have been to": "跳過經典景點和你去過的地方",
     "The classics are included": "會排進經典景點",
@@ -4280,7 +5861,19 @@
     "Marked %@ places as done": "已標記 %@ 個地方",
     "Undo": "復原",
     "Clear all": "全部清除",
-    "%@ places": "%@ 個地方"
+    "%@ places": "%@ 個地方",
+    "Greek": "希臘菜",
+    "Mexican": "墨西哥菜",
+    "Turkish": "土耳其菜",
+    "Lebanese": "黎巴嫩菜",
+    "Moroccan": "摩洛哥菜",
+    "Portuguese": "葡萄牙菜",
+    "Argentinian": "阿根廷菜",
+    "Georgian": "喬治亞菜",
+    "Popular on Google": "Google 高人氣",
+    "Google Maps, reviews and photos": "Google 地圖，評論與照片",
+    "%@+ reviews on Google": "Google 評論 %@+ 則",
+    "Food picks from RedNote, TikTok and Google reviews. Hours and prices checked %@.": "美食推薦來自小紅書、TikTok 和 Google 評論。營業時間和價格查證於 %@。"
    },
    "places": {
     "trocadero": {
@@ -4554,6 +6147,85 @@
      "hours": "全天開放",
      "stand": "站在鐵橋上，讓運河在身後延伸。",
      "tip": "拍完可以沿著運河散步。"
+    },
+    "pinkmamma": {
+     "why": "皮加勒附近，好幾層樓的熱鬧義大利餐館，最上層最好拍。",
+     "order": "松露義大利麵、瑪格麗特披薩、提拉米蘇",
+     "hours": "週一至週三 12:00 至 14:15、18:00 至 22:45，週四、週五 12:00 至 14:15、18:00 至 23:00，週六 12:00 至 16:00、18:00 至 23:00，週日 12:00 至 16:00、18:00 至 22:45",
+     "buy": "請先訂位，現場排隊很長。"
+    },
+    "libertino": {
+     "why": "十區的華麗大廳、份量大，和 Pink Mamma 同集團。",
+     "order": "布拉塔起司披薩、松露波浪寬麵",
+     "hours": "週一至週四 12:00 至 14:00、18:15 至 22:00，週五 12:00 至 14:00、18:15 至 22:30，週六 12:00 至 14:45、18:15 至 22:30，週日 12:00 至 14:45、18:15 至 22:00",
+     "buy": "有訂位也可能要等一下。"
+    },
+    "pietons": {
+     "why": "夏特雷和瑪黑區之間、開到很晚的 Tapas 酒吧。",
+     "order": "西班牙海鮮飯、烤青椒、炸可樂餅",
+     "hours": "週一 休息，週二至週日 13:00 至 2:00",
+     "buy": "午間套餐約 16 € 起。火腿可樂餅評價兩極。"
+    },
+    "rosario": {
+     "why": "舊證交所附近的西班牙家常菜。",
+     "order": "馬鈴薯烘蛋、涼拌海鮮 Salpicón，最後點起司蛋糕",
+     "hours": "週一 12:00 至 14:00、19:00 至 21:45，週二、週三 12:00 至 14:00、19:00 至 22:00，週四、週五 12:00 至 14:00、19:00 至 22:30，週六 12:15 至 14:45、19:00 至 22:30，週日 12:15 至 14:45、19:00 至 21:45",
+     "buy": "前菜和起司蛋糕比主菜更受好評。"
+    },
+    "mezeterie": {
+     "why": "蒙特吉爾街上的新派黎巴嫩小盤菜。",
+     "order": "Fattoush 沙拉、鷹嘴豆泥、鮮蝦 Fatteh",
+     "hours": "每天 12:00 至 0:00",
+     "buy": "小盤菜比綜合烤肉更受好評。"
+    },
+    "lacrete": {
+     "why": "穆浮塔街尾、家庭經營的希臘餐館。",
+     "order": "鱸魚或羊肉，最後點柳橙蛋糕",
+     "hours": "週一至週四 11:45 至 14:30、18:30 至 22:30，週五、週六 11:45 至 14:30、18:30 至 23:00，週日 11:45 至 14:30、18:30 至 22:30",
+     "buy": "以價格來說份量偏小。建議先訂位。"
+    },
+    "eleni": {
+     "why": "拉丁區的家庭小館，甜點都是自製。",
+     "order": "當日希臘主菜，再來一份蜜糖果仁千層酥 Baklava",
+     "hours": "週一 12:00 至 15:00、18:30 至 22:30，週二至週四 12:00 至 15:00、18:00 至 22:30，週五、週六 12:00 至 16:00、18:00 至 22:30，週日 12:00 至 15:00、18:00 至 22:00"
+    },
+    "delhibazaar": {
+     "why": "拉雪茲神父公墓附近的北印度菜，烤餅特別有名。",
+     "order": "奶油雞、奶香烤花椰菜、蒜香烤餅",
+     "hours": "週一至週四 12:00 至 14:15、19:00 至 22:15，週五 12:00 至 14:15、18:45 至 22:15，週六、週日 12:00 至 15:15、19:00 至 22:15"
+    },
+    "patang": {
+     "why": "聖米歇爾廣場旁小巷裡的親切印度小館。",
+     "order": "香料燉羊肉 Bhoona gosht、奶油瑪薩拉起司、起司烤餅",
+     "hours": "每天 11:30 至 14:30、18:30 至 22:30"
+    },
+    "elguacamole": {
+     "why": "植物園旁便宜又快的塔可小店。",
+     "order": "慢燉豬肉與烤牛肉塔可、芒果酪梨醬",
+     "hours": "週一至週四 11:30 至 23:00，週五、週六 11:30 至 23:30，週日 11:30 至 23:00"
+    },
+    "nomas": {
+     "why": "Étienne Marcel 地鐵站旁的墨西哥街頭小吃。",
+     "order": "塔可或墨西哥捲餅、冰沙瑪格麗特",
+     "hours": "週一至週三 12:00 至 22:30，週四 12:00 至 23:00，週五、週六 12:00 至 0:00，週日 12:00 至 22:30",
+     "buy": "座位很少，用餐時間很擠。"
+    },
+    "mamhanoi": {
+     "why": "桑蒂耶區的河內風河粉，常常好幾天前就訂滿。",
+     "order": "炙燒牛肉河粉、炸春捲",
+     "hours": "週一至週六 11:30 至 14:30、18:30 至 21:30，週日 休息",
+     "buy": "平日也要訂位，座位很擠。"
+    },
+    "saveursorient": {
+     "why": "全景廊街裡，物超所值的庫斯庫斯。",
+     "order": "羊肉庫斯庫斯、綜合前菜拼盤",
+     "hours": "週一至週四 12:00 至 15:00、18:30 至 23:00，週五 12:00 至 15:00、18:30 至 0:00，週六 12:00 至 0:00，週日 12:00 至 22:30",
+     "buy": "庫斯庫斯和蔬菜可以續。"
+    },
+    "choukran": {
+     "why": "色彩繽紛的店裡吃市場風摩洛哥菜。",
+     "order": "檸檬雞、皇家庫斯庫斯",
+     "hours": "週一至週五 12:00 至 15:00、19:30 至 22:30，週六 12:00 至 15:30、19:30 至 22:30，週日 12:00 至 15:30、19:30 至 21:30"
     }
    }
   }

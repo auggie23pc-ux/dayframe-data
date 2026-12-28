@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-27",
- "updated": "2026-12-27T22:09:40Z",
+ "checked": "2026-12-28",
+ "updated": "2026-12-28T08:07:50Z",
  "news": [
   {
    "id": "prg-markets",
@@ -919,7 +919,8 @@
    "meal": "meal",
    "level": 2,
    "recs": 1,
-   "tiktok": 2
+   "tiktok": 2,
+   "google": 9000
   },
   {
    "id": "matzip",
@@ -3684,6 +3685,1187 @@
    "tip": "Far fewer people than at the castle.",
    "fee": 0,
    "tag": "Second visit"
+  },
+  {
+   "id": "gamberorosso",
+   "name": "GamberoRosso",
+   "kind": "food",
+   "lat": 50.0881,
+   "lon": 14.42508,
+   "minutes": 70,
+   "why": "Seafood pasta and Neapolitan pizza near the Municipal House.",
+   "hoursText": "Daily 11:00 to 23:00",
+   "priceText": "$$$",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=GamberoRosso&query_place_id=ChIJExISyuuUC0cR-NxIRymexbs",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Jakubská 4",
+   "cuisine": "Italian",
+   "tag": "Popular on Google",
+   "order": "Seafood pasta, scallops, diavola pizza",
+   "photo": "Seafood pasta 01.jpg",
+   "meal": "meal",
+   "level": 3,
+   "google": 5000,
+   "buy": "Book ahead, it fills up."
+  },
+  {
+   "id": "piccolaperla",
+   "name": "La Piccola Perla",
+   "kind": "food",
+   "lat": 50.08355,
+   "lon": 14.42132,
+   "minutes": 70,
+   "why": "A cheerful family Italian between the Old Town and Wenceslas Square.",
+   "hoursText": "Daily 11:00 to 23:00",
+   "priceText": "$$",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=La%20Piccola%20Perla&query_place_id=ChIJ7TDyKuyUC0cRxMdE9F03CQM",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Perlová 1",
+   "cuisine": "Italian",
+   "tag": "Popular on Google",
+   "order": "Carbonara, then the tiramisu",
+   "photo": "Spaghetti alla Carbonara 2.jpg",
+   "meal": "meal",
+   "level": 2,
+   "google": 6000
+  },
+  {
+   "id": "elcamino",
+   "name": "El Camino Tapas",
+   "kind": "food",
+   "lat": 50.07933,
+   "lon": 14.45267,
+   "minutes": 90,
+   "why": "Fine Spanish tasting menus in Vinohrady.",
+   "hoursText": "Monday to Friday 17:00 to 0:00, Saturday 12:00 to 15:00 and 17:00 to 0:00, Sunday closed",
+   "priceText": "$$$",
+   "rules": [
+    {
+     "week": [
+      [],
+      [
+       [
+        1020,
+        1440
+       ]
+      ],
+      [
+       [
+        1020,
+        1440
+       ]
+      ],
+      [
+       [
+        1020,
+        1440
+       ]
+      ],
+      [
+       [
+        1020,
+        1440
+       ]
+      ],
+      [
+       [
+        1020,
+        1440
+       ]
+      ],
+      [
+       [
+        720,
+        900
+       ],
+       [
+        1020,
+        1440
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=El%20Camino%20Tapas&query_place_id=ChIJo8uTYo-VC0cRXJFgzt-rASQ",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Jagellonská 10",
+   "cuisine": "Spanish",
+   "tag": "Popular on Google",
+   "order": "A tasting menu with octopus and tuna",
+   "photo": "Pulpo a la gallega con cachelos.jpg",
+   "meal": "meal",
+   "level": 3,
+   "google": 1000,
+   "buy": "Dinner only, except Saturday. Book ahead."
+  },
+  {
+   "id": "laboca",
+   "name": "La Boca",
+   "kind": "food",
+   "lat": 50.09023,
+   "lon": 14.42959,
+   "minutes": 75,
+   "why": "Argentine steaks and tapas in a colourful room.",
+   "hoursText": "Monday to Friday 11:00 to 23:00, Saturday and Sunday 12:00 to 23:00",
+   "priceText": "$$",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=La%20Boca&query_place_id=ChIJA3rwnuqUC0cRoYE5JYjOe88",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Truhlářská 10",
+   "cuisine": "Argentinian",
+   "tag": "Popular on Google",
+   "order": "The steak plate for two, sides included",
+   "photo": "Cafe de paris Steak and fries.jpg",
+   "meal": "meal",
+   "level": 2,
+   "google": 2000
+  },
+  {
+   "id": "souvlakibar",
+   "name": "Souvlaki Bar",
+   "kind": "food",
+   "lat": 50.08678,
+   "lon": 14.43227,
+   "minutes": 55,
+   "why": "A small Greek grill between the main station and Náměstí Republiky.",
+   "hoursText": "Monday to Friday 11:00 to 23:00, Saturday 12:00 to 23:00, Sunday closed",
+   "priceText": "$$",
+   "rules": [
+    {
+     "week": [
+      [],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Souvlaki%20Bar&query_place_id=ChIJc8iRWRuVC0cRERyHqj-ZJ8Y",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Dlážděná 4",
+   "cuisine": "Greek",
+   "tag": "Popular on Google",
+   "order": "Fried graviera cheese, Dakos salad, mixed grill",
+   "photo": "Saganaki.jpg",
+   "meal": "meal",
+   "level": 2,
+   "google": 1000
+  },
+  {
+   "id": "indianjewel",
+   "name": "Indian Jewel",
+   "kind": "food",
+   "lat": 50.08884,
+   "lon": 14.42576,
+   "minutes": 65,
+   "why": "Roomy Indian restaurant two minutes from Old Town Square.",
+   "hoursText": "Daily 11:00 to 22:30",
+   "priceText": "$$",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        660,
+        1350
+       ]
+      ],
+      [
+       [
+        660,
+        1350
+       ]
+      ],
+      [
+       [
+        660,
+        1350
+       ]
+      ],
+      [
+       [
+        660,
+        1350
+       ]
+      ],
+      [
+       [
+        660,
+        1350
+       ]
+      ],
+      [
+       [
+        660,
+        1350
+       ]
+      ],
+      [
+       [
+        660,
+        1350
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Indian%20Jewel&query_place_id=ChIJY_Hr0OuUC0cRSEFONHPdLuY",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Rybná 9",
+   "cuisine": "Indian",
+   "tag": "Popular on Google",
+   "order": "Chicken vindaloo, butter naan, mango lassi",
+   "photo": "Flickr - cyclonebill - Chicken vindaloo med basmatiris og naan-brød.jpg",
+   "meal": "meal",
+   "level": 2,
+   "google": 6000
+  },
+  {
+   "id": "ekant",
+   "name": "Ekant",
+   "kind": "food",
+   "lat": 50.07727,
+   "lon": 14.4193,
+   "minutes": 65,
+   "why": "A tiny Indian dining room on Charles Square.",
+   "hoursText": "Monday 11:00 to 22:00, Tuesday to Sunday 11:00 to 23:00",
+   "priceText": "$$",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1320
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Ekant&query_place_id=ChIJ6b-DTAGVC0cRkApwj7-InV8",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Karlovo nám. 17",
+   "cuisine": "Indian",
+   "tag": "Popular on Google",
+   "order": "Paneer tikka masala, chilli paneer, daal makhani",
+   "photo": "Paneer Tikka Masala (2026) 01.jpg",
+   "meal": "meal",
+   "level": 2,
+   "google": 3000,
+   "buy": "Only a few tables."
+  },
+  {
+   "id": "jaffa",
+   "name": "Jaffa",
+   "kind": "food",
+   "lat": 50.08465,
+   "lon": 14.42641,
+   "minutes": 65,
+   "why": "A hidden courtyard garden with a pond, inside a shopping passage.",
+   "hoursText": "Daily 10:00 to 22:00",
+   "priceText": "$$",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        600,
+        1350
+       ]
+      ],
+      [
+       [
+        600,
+        1350
+       ]
+      ],
+      [
+       [
+        600,
+        1350
+       ]
+      ],
+      [
+       [
+        600,
+        1350
+       ]
+      ],
+      [
+       [
+        600,
+        1350
+       ]
+      ],
+      [
+       [
+        600,
+        1350
+       ]
+      ],
+      [
+       [
+        600,
+        1350
+       ]
+      ]
+     ],
+     "on": "2026-12-31",
+     "last": 0
+    },
+    {
+     "week": [
+      [
+       [
+        600,
+        1350
+       ]
+      ],
+      [
+       [
+        600,
+        1350
+       ]
+      ],
+      [
+       [
+        600,
+        1350
+       ]
+      ],
+      [
+       [
+        600,
+        1350
+       ]
+      ],
+      [
+       [
+        600,
+        1350
+       ]
+      ],
+      [
+       [
+        600,
+        1350
+       ]
+      ],
+      [
+       [
+        600,
+        1350
+       ]
+      ]
+     ],
+     "on": "2027-01-01",
+     "last": 0
+    },
+    {
+     "week": [
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Jaffa&query_place_id=ChIJ0xa6j02VC0cRa7hlPXhPtlI",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Panská 4",
+   "cuisine": "Lebanese",
+   "tag": "Popular on Google",
+   "order": "Mezze platter with stuffed vine leaves, falafel, kibbeh",
+   "photo": "Falafel (49728839526).jpg",
+   "meal": "meal",
+   "level": 2,
+   "google": 13000,
+   "buy": "Enter through the passage at Panská 4."
+  },
+  {
+   "id": "agave",
+   "name": "Agave",
+   "kind": "food",
+   "lat": 50.08927,
+   "lon": 14.42319,
+   "minutes": 65,
+   "why": "A dim, modern Mexican with strong cocktails near the Clock.",
+   "hoursText": "Daily 12:00 to 23:00",
+   "priceText": "$$$",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Agave&query_place_id=ChIJx7ijj-mUC0cRpWCa-k8pIn0",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Masná 2",
+   "cuisine": "Mexican",
+   "tag": "Popular on Google",
+   "order": "Beef nachos, tacos, frozen margarita",
+   "photo": "Beef Nachos 01.jpg",
+   "meal": "meal",
+   "level": 3,
+   "google": 2000,
+   "buy": "Drinks are expensive."
+  },
+  {
+   "id": "lasadelitas",
+   "name": "Las Adelitas",
+   "kind": "food",
+   "lat": 50.07992,
+   "lon": 14.42565,
+   "minutes": 60,
+   "why": "Mexican-run cantina off Wenceslas Square.",
+   "hoursText": "Monday 11:00 to 23:00, Tuesday to Saturday 11:00 to 0:00, Sunday 11:00 to 23:00",
+   "priceText": "$$",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1440
+       ]
+      ],
+      [
+       [
+        660,
+        1440
+       ]
+      ],
+      [
+       [
+        660,
+        1440
+       ]
+      ],
+      [
+       [
+        660,
+        1440
+       ]
+      ],
+      [
+       [
+        660,
+        1440
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Las%20Adelitas&query_place_id=ChIJi-XR0u6UC0cRckj8zEh9KuI",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "V Jámě 9",
+   "cuisine": "Mexican",
+   "tag": "Popular on Google",
+   "order": "Tacos al pastor, sopa azteca, chilaquiles",
+   "photo": "Tacos al pastor.jpg",
+   "meal": "meal",
+   "level": 2,
+   "google": 6000
+  },
+  {
+   "id": "namviet",
+   "name": "Năm Viet Kitchen",
+   "kind": "food",
+   "lat": 50.07869,
+   "lon": 14.42187,
+   "minutes": 55,
+   "why": "Quick, pretty Vietnamese food in the New Town.",
+   "hoursText": "Daily 11:00 to 23:00",
+   "priceText": "$$",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=N%C4%83m%20Viet%20Kitchen&query_place_id=ChIJccIaTZKVC0cR-3lDuVqHtEA",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Vodičkova 8",
+   "cuisine": "Vietnamese",
+   "tag": "Popular on Google",
+   "order": "Pho, fresh summer rolls",
+   "photo": "Summer roll.jpg",
+   "meal": "meal",
+   "level": 2,
+   "google": 2000
+  },
+  {
+   "id": "fame",
+   "name": "FAME",
+   "kind": "food",
+   "lat": 50.08541,
+   "lon": 14.42935,
+   "minutes": 60,
+   "why": "Thai classics near the main station.",
+   "hoursText": "Monday to Friday 12:00 to 22:00, Saturday 17:00 to 22:00, Sunday 12:00 to 22:00",
+   "priceText": "$$",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ]
+     ],
+     "on": "2026-12-31",
+     "last": 0
+    },
+    {
+     "week": [
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        1020,
+        1320
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=FAME&query_place_id=ChIJ0_vZsXqVC0cRGt4-M2yMK8M",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Senovážné náměstí 27",
+   "cuisine": "Thai",
+   "tag": "Popular on Google",
+   "order": "Massaman curry with chicken, pad thai, starter platter",
+   "photo": "Masaman-curry.jpg",
+   "meal": "meal",
+   "level": 2,
+   "google": 2000,
+   "buy": "Saturday is dinner only."
+  },
+  {
+   "id": "baraqa",
+   "name": "Baraqa",
+   "kind": "food",
+   "lat": 50.09033,
+   "lon": 14.42249,
+   "minutes": 75,
+   "why": "Georgian dumplings, wine and live music in the Old Town.",
+   "hoursText": "Daily 12:00 to 23:00",
+   "priceText": "$$$",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        900,
+        1380
+       ]
+      ],
+      [
+       [
+        900,
+        1380
+       ]
+      ],
+      [
+       [
+        900,
+        1380
+       ]
+      ],
+      [
+       [
+        900,
+        1380
+       ]
+      ],
+      [
+       [
+        900,
+        1380
+       ]
+      ],
+      [
+       [
+        900,
+        1380
+       ]
+      ],
+      [
+       [
+        900,
+        1380
+       ]
+      ]
+     ],
+     "on": "2027-01-01",
+     "last": 0
+    },
+    {
+     "week": [
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Baraqa&query_place_id=ChIJMUQr-9uVC0cRjyoXyPUmDjs",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Kozí 7",
+   "cuisine": "Georgian",
+   "tag": "Popular on Google",
+   "order": "Khinkali dumplings with cheese, chicken ojakhuri",
+   "photo": "Khinkali, Restaurant Aragvi.jpg",
+   "meal": "meal",
+   "level": 3,
+   "google": 5000,
+   "buy": "Some guests felt rushed on busy nights."
   }
  ],
  "text": {
@@ -4063,7 +5245,6 @@
     "Official site": "官方網站",
     "Google Maps": "Google 地圖",
     "Second visit": "適合第二次來",
-    "Food picks from RedNote and TikTok. Hours and prices checked %@.": "美食推薦來自小紅書和 TikTok。營業時間和價格查證於 %@。",
     "I have been to %@ before": "我來過%@",
     "Skips the classics and everything you have been to": "跳過經典景點和你去過的地方",
     "The classics are included": "會排進經典景點",
@@ -4147,7 +5328,19 @@
     "From the airport, a %@ ticket for 90 minutes covers the bus and the metro.": "從機場出發，買 %@ 的 90 分鐘票，公車轉地鐵都包含。",
     "Adult fares for %@, paper tickets, Prague Integrated Transport. Checked %@.": "%@ 年成人票價（紙本票），布拉格公共運輸 PID。查核於 %@。",
     "Buy a 24 hour ticket": "買 24 小時票",
-    "Stamp a paper ticket once, before the first ride.": "紙本票第一次搭車前要打票，只打一次。"
+    "Stamp a paper ticket once, before the first ride.": "紙本票第一次搭車前要打票，只打一次。",
+    "Greek": "希臘菜",
+    "Mexican": "墨西哥菜",
+    "Turkish": "土耳其菜",
+    "Lebanese": "黎巴嫩菜",
+    "Moroccan": "摩洛哥菜",
+    "Portuguese": "葡萄牙菜",
+    "Argentinian": "阿根廷菜",
+    "Georgian": "喬治亞菜",
+    "Popular on Google": "Google 高人氣",
+    "Google Maps, reviews and photos": "Google 地圖，評論與照片",
+    "%@+ reviews on Google": "Google 評論 %@+ 則",
+    "Food picks from RedNote, TikTok and Google reviews. Hours and prices checked %@.": "美食推薦來自小紅書、TikTok 和 Google 評論。營業時間和價格查證於 %@。"
    },
    "places": {
     "porks": {
@@ -4382,6 +5575,78 @@
      "stand": "西南邊的城牆上，讓河彎在身後。",
      "tip": "人比布拉格城堡少很多。",
      "hours": "全天開放"
+    },
+    "gamberorosso": {
+     "why": "市民會館附近的海鮮麵和拿坡里披薩。",
+     "order": "海鮮義大利麵、干貝、辣味 Diavola 披薩",
+     "hours": "每天 11:00 至 23:00",
+     "buy": "常客滿，請先訂位。"
+    },
+    "piccolaperla": {
+     "why": "老城和瓦茨拉夫廣場之間的歡樂義大利小館。",
+     "order": "培根蛋麵，最後點提拉米蘇",
+     "hours": "每天 11:00 至 23:00"
+    },
+    "elcamino": {
+     "why": "維諾赫拉迪區的精緻西班牙套餐。",
+     "order": "有章魚和鮪魚的品嚐套餐",
+     "hours": "週一至週五 17:00 至 0:00，週六 12:00 至 15:00、17:00 至 0:00，週日 休息",
+     "buy": "除週六外只有晚餐，請先訂位。"
+    },
+    "laboca": {
+     "why": "色彩繽紛的阿根廷牛排和 Tapas。",
+     "order": "雙人牛排拼盤，含配菜",
+     "hours": "週一至週五 11:00 至 23:00，週六、週日 12:00 至 23:00"
+    },
+    "souvlakibar": {
+     "why": "中央車站和共和國廣場之間的希臘小館。",
+     "order": "煎 Graviera 起司、Dakos 沙拉、綜合烤肉",
+     "hours": "週一至週五 11:00 至 23:00，週六 12:00 至 23:00，週日 休息"
+    },
+    "indianjewel": {
+     "why": "離老城廣場很近的寬敞印度餐廳。",
+     "order": "Vindaloo 辣咖哩雞、奶油烤餅、芒果 Lassi",
+     "hours": "每天 11:00 至 22:30"
+    },
+    "ekant": {
+     "why": "查理廣場上只有幾張桌子的印度小館。",
+     "order": "烤起司瑪薩拉、辣炒起司、奶香黑豆 Daal makhani",
+     "hours": "週一 11:00 至 22:00，週二至週日 11:00 至 23:00",
+     "buy": "座位很少。"
+    },
+    "jaffa": {
+     "why": "藏在商場通道裡、有小水池的庭院餐廳。",
+     "order": "綜合 Mezze 拼盤（葡萄葉捲、炸鷹嘴豆球、Kibbeh）",
+     "hours": "每天 10:00 至 22:00",
+     "buy": "從 Panská 4 的通道進去。"
+    },
+    "agave": {
+     "why": "天文鐘附近、燈光昏暗的現代墨西哥餐廳，調酒很烈。",
+     "order": "牛肉玉米片、塔可、冰沙瑪格麗特",
+     "hours": "每天 12:00 至 23:00",
+     "buy": "飲料偏貴。"
+    },
+    "lasadelitas": {
+     "why": "瓦茨拉夫廣場旁的道地墨西哥小館。",
+     "order": "Al pastor 烤豬肉塔可、阿茲特克湯、Chilaquiles",
+     "hours": "週一 11:00 至 23:00，週二至週六 11:00 至 0:00，週日 11:00 至 23:00"
+    },
+    "namviet": {
+     "why": "新城區上菜快、擺盤漂亮的越南菜。",
+     "order": "河粉、生春捲",
+     "hours": "每天 11:00 至 23:00"
+    },
+    "fame": {
+     "why": "中央車站附近的泰國經典菜。",
+     "order": "瑪莎曼咖哩雞、泰式炒河粉、前菜拼盤",
+     "hours": "週一至週五 12:00 至 22:00，週六 17:00 至 22:00，週日 12:00 至 22:00",
+     "buy": "週六只有晚餐。"
+    },
+    "baraqa": {
+     "why": "老城裡的喬治亞餃子、葡萄酒和現場音樂。",
+     "order": "起司 Khinkali 餃子、雞肉 Ojakhuri",
+     "hours": "每天 12:00 至 23:00",
+     "buy": "有人反映客滿時會催客。"
     }
    }
   }

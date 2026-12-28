@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-27",
- "updated": "2026-12-27T21:35:16Z",
+ "checked": "2026-12-28",
+ "updated": "2026-12-28T08:07:50Z",
  "news": [
   {
    "id": "ldn-nye-stations",
@@ -3114,7 +3114,8 @@
    "buy": "Book ahead. Everyone likes the room, but two posts were let down by the food.",
    "meal": "meal",
    "level": 2,
-   "recs": 4
+   "recs": 4,
+   "google": 44000
   },
   {
    "id": "flatiron",
@@ -5543,6 +5544,1297 @@
    "tip": "Emptier in the morning.",
    "fee": 0,
    "tag": "Second visit"
+  },
+  {
+   "id": "avemario",
+   "name": "Ave Mario",
+   "kind": "food",
+   "lat": 51.51086,
+   "lon": -0.12397,
+   "minutes": 80,
+   "why": "A huge, playful Italian room in Covent Garden.",
+   "hoursText": "Monday to Wednesday 11:45 to 22:00, Thursday to Saturday 11:45 to 22:30, Sunday 11:45 to 21:30",
+   "priceText": "££",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        705,
+        1290
+       ]
+      ],
+      [
+       [
+        705,
+        1320
+       ]
+      ],
+      [
+       [
+        705,
+        1320
+       ]
+      ],
+      [
+       [
+        705,
+        1320
+       ]
+      ],
+      [
+       [
+        705,
+        1350
+       ]
+      ],
+      [
+       [
+        705,
+        1350
+       ]
+      ],
+      [
+       [
+        705,
+        1350
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Ave%20Mario&query_place_id=ChIJoaTWHMsFdkgREy3QGecEo6c",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "15 Henrietta Street",
+   "cuisine": "Italian",
+   "tag": "Popular on Google",
+   "order": "Carbonara tossed in a cheese wheel, burrata",
+   "photo": "Spaghetti alla Carbonara 2.jpg",
+   "meal": "meal",
+   "level": 2,
+   "google": 31000,
+   "buy": "Book ahead, walk-ins are often turned away."
+  },
+  {
+   "id": "tapasstories",
+   "name": "Tapas Stories",
+   "kind": "food",
+   "lat": 51.51181,
+   "lon": -0.12239,
+   "minutes": 65,
+   "why": "A cellar under the Covent Garden Piazza that is easy to miss.",
+   "hoursText": "Monday to Friday 12:00 to 22:30, Saturday 11:00 to 22:30, Sunday 12:00 to 21:00",
+   "priceText": "££",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        1260
+       ]
+      ],
+      [
+       [
+        720,
+        1260
+       ]
+      ],
+      [
+       [
+        720,
+        1260
+       ]
+      ],
+      [
+       [
+        720,
+        1260
+       ]
+      ],
+      [
+       [
+        720,
+        1260
+       ]
+      ],
+      [
+       [
+        720,
+        1260
+       ]
+      ],
+      [
+       [
+        720,
+        1260
+       ]
+      ]
+     ],
+     "on": "2026-12-31",
+     "last": 0
+    },
+    {
+     "week": [
+      [
+       [
+        780,
+        1350
+       ]
+      ],
+      [
+       [
+        780,
+        1350
+       ]
+      ],
+      [
+       [
+        780,
+        1350
+       ]
+      ],
+      [
+       [
+        780,
+        1350
+       ]
+      ],
+      [
+       [
+        780,
+        1350
+       ]
+      ],
+      [
+       [
+        780,
+        1350
+       ]
+      ],
+      [
+       [
+        780,
+        1350
+       ]
+      ]
+     ],
+     "on": "2027-01-01",
+     "last": 0
+    },
+    {
+     "week": [
+      [
+       [
+        720,
+        1260
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        660,
+        1350
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Tapas%20Stories&query_place_id=ChIJG9ALcYYFdkgRf703SI5CzD0",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "32 The Piazza, lower ground",
+   "cuisine": "Spanish",
+   "tag": "Popular on Google",
+   "order": "Cod croquettes, patatas bravas, seafood paella",
+   "photo": "Croquetas Caseras (7068664101).jpg",
+   "meal": "meal",
+   "level": 2,
+   "google": 3000,
+   "buy": "Look for the stairs down at number 32."
+  },
+  {
+   "id": "sabor",
+   "name": "Sabor",
+   "kind": "food",
+   "lat": 51.5114,
+   "lon": -0.1397,
+   "minutes": 80,
+   "why": "Michelin-starred Spanish cooking just off Regent Street.",
+   "hoursText": "Monday 17:30 to 22:30, Tuesday to Saturday 12:00 to 14:30 and 17:30 to 22:30, Sunday closed",
+   "priceText": "£££",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        870
+       ],
+       [
+        1050,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        870
+       ],
+       [
+        1050,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        870
+       ],
+       [
+        1050,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        870
+       ],
+       [
+        1050,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        870
+       ],
+       [
+        1050,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        870
+       ],
+       [
+        1050,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        870
+       ],
+       [
+        1050,
+        1350
+       ]
+      ]
+     ],
+     "on": "2026-12-28",
+     "last": 0
+    },
+    {
+     "week": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+     ],
+     "on": "2027-01-01",
+     "last": 0
+    },
+    {
+     "week": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+     ],
+     "on": "2027-01-02",
+     "last": 0
+    },
+    {
+     "week": [
+      [],
+      [
+       [
+        1050,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        870
+       ],
+       [
+        1050,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        870
+       ],
+       [
+        1050,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        870
+       ],
+       [
+        1050,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        870
+       ],
+       [
+        1050,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        870
+       ],
+       [
+        1050,
+        1350
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Sabor&query_place_id=ChIJoXHzltUEdkgRc7QLGWRren0",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "35-37 Heddon Street",
+   "cuisine": "Spanish",
+   "tag": "Popular on Google",
+   "order": "Arroz negro with monkfish, prawn croquetas",
+   "photo": "Arroz negro, Madrid.jpg",
+   "meal": "meal",
+   "level": 3,
+   "google": 2000,
+   "buy": "Book weeks ahead."
+  },
+  {
+   "id": "dehesa",
+   "name": "Dehesa",
+   "kind": "food",
+   "lat": 51.51278,
+   "lon": -0.13935,
+   "minutes": 70,
+   "why": "Tapas in a cosy corner of Carnaby.",
+   "hoursText": "Monday to Thursday 12:00 to 22:00, Friday and Saturday 12:00 to 22:30, Sunday 12:00 to 21:00",
+   "priceText": "££",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        1260
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Dehesa&query_place_id=ChIJy6_-DNUEdkgRY6DEXuVnbPE",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "25 Ganton Street",
+   "cuisine": "Spanish",
+   "tag": "Popular on Google",
+   "order": "The chef’s set menu of tapas",
+   "photo": "Patatas bravas. Tapa de bar (España).jpg",
+   "meal": "meal",
+   "level": 2,
+   "google": 4000,
+   "buy": "The set menu was about £52 a person."
+  },
+  {
+   "id": "nonos",
+   "name": "Nonos",
+   "kind": "food",
+   "lat": 51.52818,
+   "lon": -0.12511,
+   "minutes": 65,
+   "why": "Big Greek grills five minutes from King’s Cross.",
+   "hoursText": "Monday to Wednesday 8:30 to 22:00, Thursday to Saturday 8:30 to 23:00, Sunday 8:30 to 22:00",
+   "priceText": "££",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        510,
+        1320
+       ]
+      ],
+      [
+       [
+        510,
+        1320
+       ]
+      ],
+      [
+       [
+        510,
+        1320
+       ]
+      ],
+      [
+       [
+        510,
+        1320
+       ]
+      ],
+      [
+       [
+        510,
+        1380
+       ]
+      ],
+      [
+       [
+        510,
+        1380
+       ]
+      ],
+      [
+       [
+        510,
+        1380
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Nonos&query_place_id=ChIJJcPOl7obdkgRR628STCNC3Q",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "112 Judd Street",
+   "cuisine": "Greek",
+   "tag": "Popular on Google",
+   "order": "Mixed grill to share, or breakfast before a train",
+   "photo": "Souvlaki in Athens.JPG",
+   "meal": "meal",
+   "level": 2,
+   "google": 3000,
+   "buy": "Portions are very large. Order less than you think."
+  },
+  {
+   "id": "paro",
+   "name": "Paro",
+   "kind": "food",
+   "lat": 51.51166,
+   "lon": -0.11999,
+   "minutes": 70,
+   "why": "Indian food in a grand room next to the Lyceum Theatre.",
+   "hoursText": "Monday and Tuesday 12:00 to 22:30, Wednesday to Saturday 12:00 to 23:00, Sunday 12:00 to 22:30",
+   "priceText": "££",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Paro&query_place_id=ChIJH5HoVsAFdkgRd4SH6P8VAhk",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "21 Wellington Street",
+   "cuisine": "Indian",
+   "tag": "Popular on Google",
+   "order": "Meat thali, bang bang chicken, garlic naan",
+   "photo": "Non-veg Thali 6009.JPG",
+   "meal": "meal",
+   "level": 2,
+   "google": 11000,
+   "buy": "Handy before a show, so book for early evening."
+  },
+  {
+   "id": "ishtar",
+   "name": "Ishtar",
+   "kind": "food",
+   "lat": 51.52011,
+   "lon": -0.15826,
+   "minutes": 75,
+   "why": "Smart Turkish cooking in Marylebone, with live music at weekends.",
+   "hoursText": "Monday to Thursday 12:00 to 23:00, Friday and Saturday 12:00 to 0:00, Sunday 12:00 to 23:00",
+   "priceText": "£££",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1440
+       ]
+      ],
+      [
+       [
+        720,
+        1440
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Ishtar&query_place_id=ChIJFUkYAswadkgRD68ICMQUvEg",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "10-12 Crawford Street",
+   "cuisine": "Turkish",
+   "tag": "Popular on Google",
+   "order": "Lamb shank, beyti, mixed grill",
+   "photo": "Beyti plate.jpg",
+   "meal": "meal",
+   "level": 3,
+   "google": 2000
+  },
+  {
+   "id": "cu4tro",
+   "name": "Cu4tro",
+   "kind": "food",
+   "lat": 51.51158,
+   "lon": -0.13442,
+   "minutes": 60,
+   "why": "A small, calm Mexican place in the middle of Soho.",
+   "hoursText": "Monday to Wednesday 12:00 to 22:00, Thursday 12:00 to 22:30, Friday and Saturday 12:00 to 23:00, Sunday 12:00 to 21:00",
+   "priceText": "££",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ]
+     ],
+     "on": "2027-01-01",
+     "last": 0
+    },
+    {
+     "week": [
+      [
+       [
+        720,
+        1260
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Cu4tro&query_place_id=ChIJ1UT2e64FdkgRFtOuoYbq2FI",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "21 Great Windmill Street",
+   "cuisine": "Mexican",
+   "tag": "Popular on Google",
+   "order": "Burrito, coconut or spicy margarita",
+   "photo": "(20251114) Chicken burrito 01.jpg",
+   "meal": "meal",
+   "level": 2,
+   "google": 1000
+  },
+  {
+   "id": "wahaca",
+   "name": "Wahaca Covent Garden",
+   "kind": "food",
+   "lat": 51.51034,
+   "lon": -0.1246,
+   "minutes": 60,
+   "why": "Mexican market food to share, and good value for the area.",
+   "hoursText": "Monday to Wednesday 12:00 to 22:00, Thursday to Saturday 12:00 to 23:00, Sunday 12:00 to 21:00",
+   "priceText": "££",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        1260
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1320
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Wahaca%20Covent%20Garden&query_place_id=ChIJC0NJGMwEdkgRg6RWBJ_l_cY",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "66 Chandos Pl",
+   "cuisine": "Mexican",
+   "tag": "Popular on Google",
+   "order": "Nachos to share, or the set for one",
+   "photo": "Beef Nachos 01.jpg",
+   "meal": "meal",
+   "level": 2,
+   "google": 8000,
+   "buy": "Service slows down when it is full."
+  },
+  {
+   "id": "vietfood",
+   "name": "Viet Food",
+   "kind": "food",
+   "lat": 51.51162,
+   "lon": -0.13217,
+   "minutes": 55,
+   "why": "The Vietnamese kitchen in Chinatown that always has a line.",
+   "hoursText": "Monday to Thursday 12:00 to 22:30, Friday and Saturday 12:00 to 23:00, Sunday 12:00 to 22:30",
+   "priceText": "£",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1350
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Viet%20Food&query_place_id=ChIJe6OwstMEdkgRzVxXSkiLKq4",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "34-36 Wardour Street",
+   "cuisine": "Vietnamese",
+   "tag": "Popular on Google",
+   "order": "Beef pho, grilled scallops, lemongrass wings",
+   "photo": "Pho Bo Tai (24011248086).jpg",
+   "meal": "meal",
+   "level": 1,
+   "google": 5000,
+   "buy": "Weekdays are easier, but still busy."
+  },
+  {
+   "id": "speedboat",
+   "name": "Speedboat Bar",
+   "kind": "food",
+   "lat": 51.51118,
+   "lon": -0.13265,
+   "minutes": 65,
+   "why": "Loud, spicy Bangkok-style cooking in Chinatown.",
+   "hoursText": "Monday to Thursday 12:00 to 0:00, Friday and Saturday 12:00 to 1:00, Sunday 12:00 to 23:00",
+   "priceText": "££",
+   "rules": [
+    {
+     "week": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+     ],
+     "on": "2027-01-01",
+     "last": 0
+    },
+    {
+     "week": [
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1440
+       ]
+      ],
+      [
+       [
+        720,
+        1440
+       ]
+      ],
+      [
+       [
+        720,
+        1440
+       ]
+      ],
+      [
+       [
+        720,
+        1440
+       ]
+      ],
+      [
+       [
+        720,
+        1500
+       ]
+      ],
+      [
+       [
+        720,
+        1500
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Speedboat%20Bar&query_place_id=ChIJbX_Fhx8FdkgRbTfFDICmOhQ",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "30 Rupert Street",
+   "cuisine": "Thai",
+   "tag": "Popular on Google",
+   "order": "Beef tongue and tendon curry, wide noodles, chicken skins",
+   "photo": "Pad see ew chicken and beef @ thai amarin.jpg",
+   "meal": "meal",
+   "level": 2,
+   "google": 6000,
+   "buy": "The spice is real. Ask before you order."
+  },
+  {
+   "id": "casadofrango",
+   "name": "Casa do Frango Mayfair",
+   "kind": "food",
+   "lat": 51.51131,
+   "lon": -0.13996,
+   "minutes": 70,
+   "why": "Algarve-style grilled chicken off Regent Street.",
+   "hoursText": "Monday to Wednesday 12:00 to 23:00, Thursday to Saturday 12:00 to 0:00, Sunday 12:00 to 23:00",
+   "priceText": "££",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ]
+     ],
+     "on": "2026-12-31",
+     "last": 0
+    },
+    {
+     "week": [
+      [
+       [
+        1020,
+        1440
+       ]
+      ],
+      [
+       [
+        1020,
+        1440
+       ]
+      ],
+      [
+       [
+        1020,
+        1440
+       ]
+      ],
+      [
+       [
+        1020,
+        1440
+       ]
+      ],
+      [
+       [
+        1020,
+        1440
+       ]
+      ],
+      [
+       [
+        1020,
+        1440
+       ]
+      ],
+      [
+       [
+        1020,
+        1440
+       ]
+      ]
+     ],
+     "on": "2027-01-01",
+     "last": 0
+    },
+    {
+     "week": [
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1380
+       ]
+      ],
+      [
+       [
+        720,
+        1440
+       ]
+      ],
+      [
+       [
+        720,
+        1440
+       ]
+      ],
+      [
+       [
+        720,
+        1440
+       ]
+      ]
+     ],
+     "last": 0
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.google.com/maps/search/?api=1&query=Casa%20do%20Frango%20Mayfair&query_place_id=ChIJH57jzIcFdkgRCIV2m_LnUbg",
+     "label": "Google Maps, reviews and photos"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "31-33 Heddon Street",
+   "cuisine": "Portuguese",
+   "tag": "Popular on Google",
+   "order": "Piri-piri chicken, garlic prawns with bread, cod fritters",
+   "photo": "2018-02-03 Chicken Piri-Piri, Albufeira.JPG",
+   "meal": "meal",
+   "level": 2,
+   "google": 3000
   }
  ],
  "text": {
@@ -5643,7 +6935,6 @@
     "Note": "備註",
     "Buy": "購票",
     "Where": "地址",
-    "Open the pose guide": "打開姿勢示範",
     "Remove from my picks": "移出我的選擇",
     "Add to my day": "加入行程",
     "Official hours and tickets": "官方時間與購票",
@@ -5931,7 +7222,6 @@
     "Official site": "官方網站",
     "Google Maps": "Google 地圖",
     "Second visit": "適合第二次來",
-    "Food picks from RedNote and TikTok. Hours and prices checked %@.": "美食推薦來自小紅書和 TikTok。營業時間和價格查證於 %@。",
     "I have been to %@ before": "我來過%@",
     "Skips the classics and everything you have been to": "跳過經典景點和你去過的地方",
     "The classics are included": "會排進經典景點",
@@ -5945,7 +7235,19 @@
     "Marked %@ places as done": "已標記 %@ 個地方",
     "Undo": "復原",
     "Clear all": "全部清除",
-    "%@ places": "%@ 個地方"
+    "%@ places": "%@ 個地方",
+    "Greek": "希臘菜",
+    "Mexican": "墨西哥菜",
+    "Turkish": "土耳其菜",
+    "Lebanese": "黎巴嫩菜",
+    "Moroccan": "摩洛哥菜",
+    "Portuguese": "葡萄牙菜",
+    "Argentinian": "阿根廷菜",
+    "Georgian": "喬治亞菜",
+    "Popular on Google": "Google 高人氣",
+    "Google Maps, reviews and photos": "Google 地圖，評論與照片",
+    "%@+ reviews on Google": "Google 評論 %@+ 則",
+    "Food picks from RedNote, TikTok and Google reviews. Hours and prices checked %@.": "美食推薦來自小紅書、TikTok 和 Google 評論。營業時間和價格查證於 %@。"
    },
    "places": {
     "k2box": {
@@ -6275,6 +7577,75 @@
      "hours": "全天開放",
      "stand": "站在院子一角，背對彩色窗框。",
      "tip": "早上比較空。"
+    },
+    "avemario": {
+     "why": "柯芬園裡又大又熱鬧的義大利餐廳。",
+     "order": "起司輪裡現拌的培根蛋麵、布拉塔起司",
+     "hours": "週一至週三 11:45 至 22:00，週四至週六 11:45 至 22:30，週日 11:45 至 21:30",
+     "buy": "請先訂位，現場常常沒位子。"
+    },
+    "tapasstories": {
+     "why": "柯芬園廣場底下的地窖，很容易錯過。",
+     "order": "鱈魚可樂餅、辣醬馬鈴薯、海鮮飯",
+     "hours": "週一至週五 12:00 至 22:30，週六 11:00 至 22:30，週日 12:00 至 21:00",
+     "buy": "在 32 號找往下的樓梯。"
+    },
+    "sabor": {
+     "why": "攝政街旁的米其林一星西班牙菜。",
+     "order": "墨魚燉飯配鮟鱇魚、鮮蝦可樂餅",
+     "hours": "週一 17:30 至 22:30，週二至週六 12:00 至 14:30、17:30 至 22:30，週日 休息",
+     "buy": "要提早幾週訂位。"
+    },
+    "dehesa": {
+     "why": "卡納比區轉角的溫馨 Tapas 小館。",
+     "order": "主廚 Tapas 套餐",
+     "hours": "週一至週四 12:00 至 22:00，週五、週六 12:00 至 22:30，週日 12:00 至 21:00",
+     "buy": "主廚套餐一人約 £52。"
+    },
+    "nonos": {
+     "why": "國王十字車站走路五分鐘的大份希臘烤肉。",
+     "order": "綜合烤肉（分著吃），或搭車前來吃早餐",
+     "hours": "週一至週三 8:30 至 22:00，週四至週六 8:30 至 23:00，週日 8:30 至 22:00",
+     "buy": "份量非常大，先少點一些。"
+    },
+    "paro": {
+     "why": "萊塞姆劇院旁，裝潢氣派的印度餐廳。",
+     "order": "肉類拼盤 Thali、Bang bang 雞、蒜香烤餅",
+     "hours": "週一、週二 12:00 至 22:30，週三至週六 12:00 至 23:00，週日 12:00 至 22:30",
+     "buy": "看劇前來很方便，傍晚請先訂位。"
+    },
+    "ishtar": {
+     "why": "馬里波恩的精緻土耳其菜，週末有現場音樂。",
+     "order": "羊膝、Beyti 肉捲、綜合烤肉",
+     "hours": "週一至週四 12:00 至 23:00，週五、週六 12:00 至 0:00，週日 12:00 至 23:00"
+    },
+    "cu4tro": {
+     "why": "蘇活區鬧中取靜的墨西哥小館。",
+     "order": "墨西哥捲餅、椰子或辣味瑪格麗特",
+     "hours": "週一至週三 12:00 至 22:00，週四 12:00 至 22:30，週五、週六 12:00 至 23:00，週日 12:00 至 21:00"
+    },
+    "wahaca": {
+     "why": "適合分享的墨西哥市場小吃，以這一區來說很划算。",
+     "order": "分享玉米片，或一人套餐",
+     "hours": "週一至週三 12:00 至 22:00，週四至週六 12:00 至 23:00，週日 12:00 至 21:00",
+     "buy": "客滿時上菜較慢。"
+    },
+    "vietfood": {
+     "why": "唐人街裡永遠有人排隊的越南菜。",
+     "order": "牛肉河粉、烤扇貝、香茅雞翅",
+     "hours": "週一至週四 12:00 至 22:30，週五、週六 12:00 至 23:00，週日 12:00 至 22:30",
+     "buy": "平日人較少，但還是很滿。"
+    },
+    "speedboat": {
+     "why": "唐人街裡又辣又熱鬧的曼谷風味。",
+     "order": "牛舌牛筋咖哩、寬河粉、炸雞皮",
+     "hours": "週一至週四 12:00 至 0:00，週五、週六 12:00 至 1:00，週日 12:00 至 23:00",
+     "buy": "是真的辣，點餐前先問。"
+    },
+    "casadofrango": {
+     "why": "攝政街旁的葡萄牙阿爾加維風烤雞。",
+     "order": "Piri-piri 烤雞、蒜蝦配麵包、鱈魚球",
+     "hours": "週一至週三 12:00 至 23:00，週四至週六 12:00 至 0:00，週日 12:00 至 23:00"
     }
    }
   }
