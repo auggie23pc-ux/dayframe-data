@@ -12,7 +12,7 @@ def note(text): warnings.append(text)
 file = json.loads((HERE / "cities.json").read_text())
 names = file["text"]["zh-Hant"]
 seen, links, photos = {}, {}, {}
-KINDS, ROLES = {"photo", "sight", "food", "cafe"}, {"single", "day", "long", "airport", "bus"}
+KINDS, ROLES = {"photo", "sight", "food", "cafe", "shop"}, {"single", "day", "long", "airport", "bus"}
 CJK = lambda s: any("\u4e00" <= c <= "\u9fff" for c in s)
 
 def km(a, b, c, d):
@@ -64,6 +64,7 @@ for city in file["cities"]:
                     if not (0 <= a < b <= 1440 + 420): bad(f"{who}: opens {a}, closes {b}")
         if p.get("rules") and any(p["rules"][-1].get(k) for k in ("on", "until", "months")) and not p.get("ends") and not p.get("season"): note(f"{who}: the last rule does not cover the whole year")
         if p["kind"] in ("food", "cafe") and (p.get("meal") not in ("meal", "snack") or not p.get("cuisine") or not p.get("order")): bad(f"{who}: meal, cuisine or order is missing")
+        if p["kind"] == "shop" and not p.get("cuisine"): bad(f"{who}: what kind of shop is it")
         if p.get("michelin") not in (None, "bib", "1", "2", "3"): bad(f"{who}: unknown Michelin award")
         elif p.get("michelin") and not any("guide.michelin.com" in x["url"] for x in p["sources"]): bad(f"{who}: a Michelin award needs its page in the guide")
         if p.get("when") not in (None, "lunch", "dinner"): bad(f"{who}: unknown time for the meal")
