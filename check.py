@@ -56,7 +56,7 @@ for city in file["cities"]:
             if key not in p: bad(f"{who}: {key} is missing")
         if p["kind"] not in KINDS: bad(f"{who}: unknown kind")
         if not 10 <= p["minutes"] <= 480: bad(f"{who}: {p['minutes']} minutes")
-        if km(city["lat"], city["lon"], p["lat"], p["lon"]) > 45: bad(f"{who}: is not in this city")
+        if km(city["lat"], city["lon"], p["lat"], p["lon"]) > (130 if "trip" in p else 45): bad(f"{who}: is not in this city")
         for r in p.get("rules", []):
             if len(r["week"]) != 7: bad(f"{who}: a week needs seven days")
             for day in r["week"]:
@@ -64,6 +64,7 @@ for city in file["cities"]:
                     if not (0 <= a < b <= 1440 + 420): bad(f"{who}: opens {a}, closes {b}")
         if p.get("rules") and any(p["rules"][-1].get(k) for k in ("on", "until", "months")) and not p.get("ends") and not p.get("season"): note(f"{who}: the last rule does not cover the whole year")
         if p["kind"] in ("food", "cafe") and (p.get("meal") not in ("meal", "snack") or not p.get("cuisine") or not p.get("order")): bad(f"{who}: meal, cuisine or order is missing")
+        if "trip" in p and p.get("tag") != "Day trip": bad(f"{who}: a trip out of town needs the tag")
         if not CJK(zh["places"].get(p["id"], {}).get("why", "")): bad(f"{who}: no Chinese text")
         for s in p["sources"]: links.setdefault(s["url"], who)
         if p.get("officialURL"): links.setdefault(p["officialURL"], who)
@@ -72,6 +73,11 @@ for city in file["cities"]:
     for n in feed.get("news", []):
         if n["from"] > n["until"]: bad(f"{c}: news {n['id']} ends before it begins")
         links.setdefault(n["url"], f"{c}/news/{n['id']}")
+
+    # The usual stay, and trips out of town for longer ones.
+    stay = city.get("stay") or {}
+    if not 1 <= stay.get("days", 0) <= 14 or stay.get("trips") != sorted(stay.get("trips") or [1, 0]): bad(f"{c}: the usual stay is missing")
+    elif sum(1 for p in feed["places"] if p.get("trip")) < len(stay["trips"]): bad(f"{c}: fewer trips out of town than promised")
 
     # Is there enough to do and to eat on every day of the coming four months?
     today = datetime.date.today()
