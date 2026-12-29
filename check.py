@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Checks the data before the app downloads it. `python3 check.py` looks at the files, `--links` also at every link and photo.
 An error stops the update. A warning is only shown."""
-import datetime, json, math, pathlib, sys, urllib.parse, urllib.request
+import datetime, json, math, pathlib, sys, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 HERE = pathlib.Path(__file__).parent
@@ -110,9 +110,15 @@ if "--links" in sys.argv:
     todo = [(u, w) for u, w in links.items() if not any(h in u for h in ("rednote.com", "tiktok.com"))]
     with ThreadPoolExecutor(12) as pool: warnings += filter(None, pool.map(look, todo))
     titles = list(photos)
+    agent = {"User-Agent": "zipday-data-check/1.0 (https://github.com/auggie23pc-ux/zipday-data)"}
     for i in range(0, len(titles), 40):
         q = urllib.parse.urlencode({"action": "query", "format": "json", "titles": "|".join("File:" + t for t in titles[i:i + 40])}).encode()
-        pages = json.load(urllib.request.urlopen(urllib.request.Request("https://commons.wikimedia.org/w/api.php", q, {"User-Agent": "zipday-data check"}), timeout=30))["query"]["pages"]
+        pages = None
+        for wait in (3, 20, 45):   # Commons turns away whoever asks too fast.
+            time.sleep(wait)
+            try: pages = json.load(urllib.request.urlopen(urllib.request.Request("https://commons.wikimedia.org/w/api.php", q, agent), timeout=30))["query"]["pages"]; break
+            except Exception as e: reason = e
+        if pages is None: note(f"photos {i + 1} to {i + 40} were not looked at: {reason}"); continue
         for page in pages.values():
             if "missing" in page: bad(f"{photos.get(page['title'][5:], '?')}: no photo called {page['title']}")
 
