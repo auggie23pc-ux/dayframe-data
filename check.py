@@ -64,6 +64,7 @@ for city in file["cities"]:
                     if not (0 <= a < b <= 1440 + 420): bad(f"{who}: opens {a}, closes {b}")
         if p.get("rules") and any(p["rules"][-1].get(k) for k in ("on", "until", "months")) and not p.get("ends") and not p.get("season"): note(f"{who}: the last rule does not cover the whole year")
         if p["kind"] in ("food", "cafe") and (p.get("meal") not in ("meal", "snack") or not p.get("cuisine") or not p.get("order")): bad(f"{who}: meal, cuisine or order is missing")
+        if p.get("when") not in (None, "lunch", "dinner"): bad(f"{who}: unknown time for the meal")
         if "trip" in p and p.get("tag") != "Day trip": bad(f"{who}: a trip out of town needs the tag")
         if not CJK(zh["places"].get(p["id"], {}).get("why", "")): bad(f"{who}: no Chinese text")
         for s in p["sources"]: links.setdefault(s["url"], who)
