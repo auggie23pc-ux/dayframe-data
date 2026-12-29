@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-28",
- "updated": "2026-12-28T11:08:00Z",
+ "checked": "2026-12-29",
+ "updated": "2026-12-29T02:10:00Z",
  "news": [
   {
    "id": "ldn-nye-stations",
@@ -128,7 +128,8 @@
    "classic": true,
    "subject": "bigben",
    "photo": "Red telephone box on Great George Street and Big Ben.jpg",
-   "search": "Big Ben phone box, Parliament Street, London"
+   "search": "Big Ben phone box, Parliament Street, London",
+   "fame": 2
   },
   {
    "id": "archway",
@@ -404,7 +405,8 @@
    "tip": "Avoid midday, when the sun is behind it. At blue hour the lights come on.",
    "classic": true,
    "photo": "Tower Bridge from Shad Thames.jpg",
-   "search": "Tower Bridge, London"
+   "search": "Tower Bridge, London",
+   "fame": 3
   },
   {
    "id": "millennium",
@@ -533,7 +535,8 @@
    "tip": "The water is bluest on a sunny day. A coffee cup makes a good prop.",
    "classic": true,
    "photo": "Trafalgar Square, London 2 - Jun 2009.jpg",
-   "search": "Trafalgar Square, London"
+   "search": "Trafalgar Square, London",
+   "fame": 2
   },
   {
    "id": "nottinghill",
@@ -559,7 +562,8 @@
    "tip": "People live here. Stay off the doorsteps.",
    "classic": true,
    "photo": "36, 34 and 32 Lancaster Road, Notting Hill - 2020-07-05.jpg",
-   "search": "Lancaster Road colourful houses, Notting Hill, London"
+   "search": "Lancaster Road colourful houses, Notting Hill, London",
+   "fame": 2
   },
   {
    "id": "tower",
@@ -692,7 +696,8 @@
    "tip": "Go to the Crown Jewels as soon as it opens. The line grows fast.",
    "officialURL": "https://www.hrp.org.uk/tower-of-london/",
    "classic": true,
-   "photo": "Tower of London viewed from the River Thames.jpg"
+   "photo": "Tower of London viewed from the River Thames.jpg",
+   "fame": 3
   },
   {
    "id": "abbey",
@@ -766,7 +771,8 @@
    "tip": "The audio guide is included.",
    "officialURL": "https://www.westminster-abbey.org/visit-us/",
    "classic": true,
-   "photo": "Westminster Abbey (West Face - 04).jpg"
+   "photo": "Westminster Abbey (West Face - 04).jpg",
+   "fame": 2
   },
   {
    "id": "stpauls",
@@ -888,7 +894,8 @@
    "officialURL": "https://www.stpauls.co.uk/",
    "classic": true,
    "subject": "stpauls",
-   "photo": "St Paul's Cathedral, London, England - Jan 2010.jpg"
+   "photo": "St Paul's Cathedral, London, England - Jan 2010.jpg",
+   "fame": 2
   },
   {
    "id": "britishmuseum",
@@ -1019,7 +1026,8 @@
    "tip": "The glass roof of the Great Court is best right at opening.",
    "officialURL": "https://www.britishmuseum.org/visit",
    "classic": true,
-   "photo": "British Museum Great Court, London, UK - Diliff.jpg"
+   "photo": "British Museum Great Court, London, UK - Diliff.jpg",
+   "fame": 3
   },
   {
    "id": "nationalgallery",
@@ -1102,7 +1110,8 @@
    "tip": "Friday evening is calmer.",
    "officialURL": "https://www.nationalgallery.org.uk/visiting",
    "classic": true,
-   "photo": "London - Trafalgar Square - View West on the National Gallery 1838 by William Wilkins.jpg"
+   "photo": "London - Trafalgar Square - View West on the National Gallery 1838 by William Wilkins.jpg",
+   "fame": 2
   },
   {
    "id": "tate",
@@ -1180,7 +1189,8 @@
    "tip": "Leave over the Millennium Bridge to St Paul’s.",
    "officialURL": "https://www.tate.org.uk/visit/tate-modern",
    "classic": true,
-   "photo": "Tate Modern London June 2016.jpg"
+   "photo": "Tate Modern London June 2016.jpg",
+   "fame": 2
   },
   {
    "id": "blacklock",
@@ -1290,7 +1300,8 @@
    "buy": "Book ahead. Mondays go first.",
    "meal": "meal",
    "level": 2,
-   "recs": 6
+   "recs": 6,
+   "fame": 2
   },
   {
    "id": "nanhotpot",
@@ -1427,7 +1438,8 @@
    "photo": "Yuanyang Chongqing Hotpot Box Hill.jpg",
    "meal": "meal",
    "level": 2,
-   "recs": 8
+   "recs": 8,
+   "fame": 2
   },
   {
    "id": "theeight",
@@ -3075,7 +3087,8 @@
    "buy": "Dinner fills up, so book ahead. Opinions are mixed.",
    "meal": "meal",
    "level": 2,
-   "recs": 4
+   "recs": 4,
+   "fame": 3
   },
   {
    "id": "circolo",
@@ -3157,7 +3170,8 @@
    "meal": "meal",
    "level": 2,
    "recs": 4,
-   "google": 44000
+   "google": 44000,
+   "fame": 3
   },
   {
    "id": "flatiron",
@@ -3286,7 +3300,8 @@
    "photo": "Cafe de paris Steak and fries.jpg",
    "meal": "meal",
    "level": 2,
-   "recs": 3
+   "recs": 3,
+   "fame": 2
   },
   {
    "id": "burgerlobster",
@@ -3411,7 +3426,8 @@
    "photo": "Lobster roll (3692349983).jpg",
    "meal": "meal",
    "level": 3,
-   "recs": 3
+   "recs": 3,
+   "fame": 2
   },
   {
    "id": "arome",
@@ -3737,7 +3753,8 @@
    "order": "Honey butter toast",
    "meal": "snack",
    "level": 2,
-   "recs": 6
+   "recs": 6,
+   "fame": 2
   },
   {
    "id": "bunsfromhome",
@@ -3821,7 +3838,8 @@
    "order": "Pistachio cinnamon bun, warm",
    "meal": "snack",
    "level": 1,
-   "recs": 5
+   "recs": 5,
+   "fame": 2
   },
   {
    "id": "monmouth",
@@ -3976,7 +3994,8 @@
    "buy": "No paper cups. Takeaway needs a refundable cup deposit.",
    "meal": "snack",
    "level": 1,
-   "recs": 5
+   "recs": 5,
+   "fame": 2
   },
   {
    "id": "specialguests",
@@ -4494,7 +4513,8 @@
    "order": "Crème brûlée doughnut",
    "meal": "snack",
    "level": 1,
-   "recs": 3
+   "recs": 3,
+   "fame": 2
   },
   {
    "id": "katsute",
@@ -4848,7 +4868,8 @@
    "photo": "Cacio e pepe.jpg",
    "meal": "meal",
    "level": 2,
-   "tiktok": 11
+   "tiktok": 11,
+   "fame": 3
   },
   {
    "id": "noodleinn",
@@ -4935,7 +4956,8 @@
    "meal": "meal",
    "level": 2,
    "recs": 1,
-   "tiktok": 8
+   "tiktok": 8,
+   "fame": 2
   },
   {
    "id": "swissbutterldn",
@@ -5215,7 +5237,8 @@
    "meal": "snack",
    "level": 2,
    "recs": 1,
-   "tiktok": 5
+   "tiktok": 5,
+   "fame": 2
   },
   {
    "id": "soane",
@@ -5362,7 +5385,8 @@
    "officialURL": "https://vam.ac.uk/info/plan-your-visit",
    "fee": 0,
    "tag": "Second visit",
-   "photo": "Interior of Victoria and Albert Museum, London 01.jpg"
+   "photo": "Interior of Victoria and Albert Museum, London 01.jpg",
+   "fame": 2
   },
   {
    "id": "wallace",
@@ -5466,7 +5490,8 @@
    "fee": 0,
    "tag": "Second visit",
    "photo": "Leadenhall Market In London - Feb 2006.jpg",
-   "search": "Leadenhall Market, London"
+   "search": "Leadenhall Market, London",
+   "fame": 2
   },
   {
    "id": "littlevenice",
@@ -5596,7 +5621,8 @@
    "fee": 0,
    "tag": "Second visit",
    "photo": "Neal's Yard (39823634585).jpg",
-   "search": "Neal's Yard, London"
+   "search": "Neal's Yard, London",
+   "fame": 2
   },
   {
    "id": "avemario",
@@ -5673,7 +5699,8 @@
    "meal": "meal",
    "level": 2,
    "google": 31000,
-   "buy": "Book ahead, walk-ins are often turned away."
+   "buy": "Book ahead, walk-ins are often turned away.",
+   "fame": 2
   },
   {
    "id": "tapasstories",
@@ -6989,7 +7016,8 @@
    "subject": "angels",
    "season": "winter",
    "photo": "Christmas Angel Regent Street.jpg",
-   "search": "Regent Street, London"
+   "search": "Regent Street, London",
+   "fame": 3
   },
   {
    "id": "angelshamleys",
@@ -7159,7 +7187,8 @@
    "fee": 0,
    "ends": "2027-01-05",
    "season": "winter",
-   "search": "Hanover Square, London"
+   "search": "Hanover Square, London",
+   "fame": 2
   },
   {
    "id": "carnaby",
@@ -7331,7 +7360,302 @@
    "ends": "2027-01-05",
    "season": "winter",
    "photo": "Christmas tree at Covent Garden London.jpg",
-   "search": "Covent Garden Piazza, London"
+   "search": "Covent Garden Piazza, London",
+   "fame": 2
+  },
+  {
+   "id": "boroughmarket",
+   "name": "Borough Market",
+   "kind": "food",
+   "lat": 51.5055,
+   "lon": -0.0905,
+   "minutes": 60,
+   "why": "London’s best-known food market, under the railway arches.",
+   "hoursText": "Tuesday to Friday 10:00 to 17:00, Saturday from 9:00, Sunday 10:00 to 16:00, closed Monday",
+   "priceText": "££",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        600,
+        900
+       ]
+      ],
+      [
+       [
+        600,
+        900
+       ]
+      ],
+      [
+       [
+        600,
+        900
+       ]
+      ],
+      [
+       [
+        600,
+        900
+       ]
+      ],
+      [
+       [
+        600,
+        900
+       ]
+      ],
+      [
+       [
+        600,
+        900
+       ]
+      ],
+      [
+       [
+        600,
+        900
+       ]
+      ]
+     ],
+     "on": "2026-12-31",
+     "last": 30
+    },
+    {
+     "week": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+     ],
+     "on": "2027-01-01",
+     "last": 0
+    },
+    {
+     "week": [
+      [
+       [
+        600,
+        960
+       ]
+      ],
+      [],
+      [
+       [
+        600,
+        1020
+       ]
+      ],
+      [
+       [
+        600,
+        1020
+       ]
+      ],
+      [
+       [
+        600,
+        1020
+       ]
+      ],
+      [
+       [
+        600,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ]
+     ],
+     "last": 30
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://boroughmarket.org.uk/visit-us/",
+     "label": "Borough Market, opening hours"
+    },
+    {
+     "url": "https://boroughmarket.org.uk/events/bank-holiday-opening-times-2024",
+     "label": "Holiday opening times 2026"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "8 Southwark Street",
+   "photo": "Karaway Bakery in Borough Market.jpg",
+   "meal": "meal",
+   "level": 1,
+   "cuisine": "Street food",
+   "tag": "Classic",
+   "order": "A little from several stalls",
+   "buy": "No booking. Quieter before noon.",
+   "fame": 3
+  },
+  {
+   "id": "naturalhistory",
+   "name": "Natural History Museum",
+   "kind": "sight",
+   "lat": 51.496,
+   "lon": -0.1764,
+   "minutes": 100,
+   "why": "A blue whale hangs in the great hall, and the building is as good as the dinosaurs.",
+   "hoursText": "Daily 10:00 to 17:50, closed 24 to 26 December",
+   "priceText": "Free",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        600,
+        1070
+       ]
+      ],
+      [
+       [
+        600,
+        1070
+       ]
+      ],
+      [
+       [
+        600,
+        1070
+       ]
+      ],
+      [
+       [
+        600,
+        1070
+       ]
+      ],
+      [
+       [
+        600,
+        1070
+       ]
+      ],
+      [
+       [
+        600,
+        1070
+       ]
+      ],
+      [
+       [
+        600,
+        1070
+       ]
+      ]
+     ],
+     "last": 20
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.nhm.ac.uk/visit.html",
+     "label": "Natural History Museum, visit"
+    }
+   ],
+   "closed": [
+    "12-24",
+    "12-25",
+    "12-26"
+   ],
+   "night": false,
+   "address": "Cromwell Road",
+   "photo": "Hintze Hall, Natural History Museum, London - 6.jpg",
+   "classic": true,
+   "fame": 3,
+   "buy": "Free tickets online save the queue at weekends.",
+   "officialURL": "https://www.nhm.ac.uk/visit.html",
+   "light": "any"
+  },
+  {
+   "id": "skygarden",
+   "name": "Sky Garden",
+   "kind": "sight",
+   "lat": 51.5113,
+   "lon": -0.0836,
+   "minutes": 60,
+   "why": "Trees and a full view of the city from the 35th floor, for free.",
+   "hoursText": "Weekdays 10:00 to 18:00, weekends and bank holidays 11:00 to 21:00",
+   "priceText": "Free",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        660,
+        1260
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        600,
+        1080
+       ]
+      ],
+      [
+       [
+        660,
+        1260
+       ]
+      ]
+     ],
+     "last": 60
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://skygarden.london/visit/getting-here-hours",
+     "label": "Sky Garden, opening hours"
+    }
+   ],
+   "closed": [
+    "12-25",
+    "01-01"
+   ],
+   "night": false,
+   "address": "1 Sky Garden Walk",
+   "photo": "The Sky Garden.jpg",
+   "fame": 2,
+   "buy": "Free, but book ahead online. Slots open three weeks before.",
+   "officialURL": "https://skygarden.london/booking",
+   "tip": "It closes on some days for private events. Check the site first.",
+   "light": "late"
   }
  ],
  "text": {
@@ -7775,7 +8099,8 @@
     "Until %@": "到 %@",
     "and %@ more": "還有 %@ 則",
     "Put it in this day": "放進這一天",
-    "In this day": "已在這天"
+    "In this day": "已在這天",
+    "Street food": "街頭小吃"
    },
    "places": {
     "k2box": {
@@ -8209,6 +8534,28 @@
      "hours": "天黑後，到 1 月初",
      "stand": "先在廣場西側拍聖誕樹，再進市集拍頭頂的金鐘。",
      "tip": "市集有屋頂，下雨天也能拍。"
+    },
+    "boroughmarket": {
+     "name": "波羅市場",
+     "why": "倫敦最有名的美食市集，藏在鐵路拱橋下。",
+     "hours": "週二到週五 10:00 至 17:00，週六 9:00 起，週日 10:00 至 16:00，週一休息",
+     "order": "每攤吃一點，邊走邊吃",
+     "buy": "不用訂位，中午前人比較少。"
+    },
+    "naturalhistory": {
+     "name": "自然史博物館",
+     "why": "大廳掛著一隻藍鯨骨架，建築本身和恐龍一樣精彩。",
+     "hours": "每天 10:00 至 17:50，12 月 24 到 26 日休館",
+     "price": "免費",
+     "buy": "可免費預約時段，假日建議先訂。"
+    },
+    "skygarden": {
+     "name": "空中花園 Sky Garden",
+     "why": "35 樓的室內花園，免費看整個倫敦市景。",
+     "hours": "平日 10:00 至 18:00，週末和國定假日 11:00 至 21:00",
+     "price": "免費",
+     "buy": "官網三週前開放免費預約，日落時段最快額滿。",
+     "tip": "有些日子因活動關閉，出發前看一下官網。"
     }
    }
   }

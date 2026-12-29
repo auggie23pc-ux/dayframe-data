@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-28",
- "updated": "2026-12-28T11:08:00Z",
+ "checked": "2026-12-29",
+ "updated": "2026-12-29T02:10:00Z",
  "news": [
   {
    "id": "nye-transport-2026",
@@ -117,7 +117,8 @@
    "classic": true,
    "subject": "eiffel",
    "photo": "Eiffel tower from trocadero.jpg",
-   "search": "Place du Trocadéro, Paris"
+   "search": "Place du Trocadéro, Paris",
+   "fame": 3
   },
   {
    "id": "camoens",
@@ -185,7 +186,8 @@
    "closed": [],
    "subject": "eiffel",
    "photo": "Viaduc de Passy - Paris - novembre 2005.jpg",
-   "search": "Pont de Bir-Hakeim, Paris"
+   "search": "Pont de Bir-Hakeim, Paris",
+   "fame": 2
   },
   {
    "id": "debilly",
@@ -246,7 +248,8 @@
    "classic": true,
    "subject": "eiffel",
    "photo": "Paris 75007 Champ-de-Mars lawn 20170526 Eiffel Tower (2).jpg",
-   "search": "Champ de Mars, Paris"
+   "search": "Champ de Mars, Paris",
+   "fame": 2
   },
   {
    "id": "universite",
@@ -276,7 +279,8 @@
    "closed": [],
    "subject": "eiffel",
    "photo": "Eiffel Tower from Rue de l'Université-5830121627.jpg",
-   "search": "Rue de l'Université Eiffel Tower view, Paris"
+   "search": "Rue de l'Université Eiffel Tower view, Paris",
+   "fame": 2
   },
   {
    "id": "buenosayres",
@@ -406,7 +410,8 @@
    "tip": "Stay for the lights after sunset.",
    "closed": [],
    "classic": true,
-   "photo": "Basilique du Sacré-Cœur 2026-01-03-2.jpg"
+   "photo": "Basilique du Sacré-Cœur 2026-01-03-2.jpg",
+   "fame": 3
   },
   {
    "id": "saintechapelle",
@@ -544,7 +549,8 @@
    "tip": "Be there at 9:00 and go straight to the upper floor.",
    "night": false,
    "classic": true,
-   "photo": "Sainte-Chapelle 3.jpg"
+   "photo": "Sainte-Chapelle 3.jpg",
+   "fame": 3
   },
   {
    "id": "orsay",
@@ -669,7 +675,8 @@
    "tip": "Start on level 5 and work your way down.",
    "night": false,
    "classic": true,
-   "photo": "MuseeOrsay 20070324.jpg"
+   "photo": "MuseeOrsay 20070324.jpg",
+   "fame": 3
   },
   {
    "id": "orangerie",
@@ -832,7 +839,8 @@
    "officialURL": "https://billetterie.musee-orangerie.fr/",
    "night": false,
    "classic": true,
-   "photo": "Claude monet, Ninfee e Nuvole, 1920-1926 (orangerie) 03.JPG"
+   "photo": "Claude monet, Ninfee e Nuvole, 1920-1926 (orangerie) 03.JPG",
+   "fame": 2
   },
   {
    "id": "vosges",
@@ -1060,7 +1068,8 @@
    "night": false,
    "closed": [],
    "classic": true,
-   "photo": "Plaza de los Vosgos, París, Francia, 2022-10-30, DD 58.jpg"
+   "photo": "Plaza de los Vosgos, París, Francia, 2022-10-30, DD 58.jpg",
+   "fame": 2
   },
   {
    "id": "carette",
@@ -1140,7 +1149,8 @@
    "closed": [],
    "photo": "Becher Kakao mit Sahnehäubchen.JPG",
    "recs": 2,
-   "tiktok": 6
+   "tiktok": 6,
+   "fame": 3
   },
   {
    "id": "janou",
@@ -1225,7 +1235,8 @@
    "closed": [],
    "photo": "Mousse au chocolat - Patisserie - 001.jpg",
    "recs": 1,
-   "tiktok": 8
+   "tiktok": 8,
+   "fame": 2
   },
   {
    "id": "cortado",
@@ -1506,7 +1517,8 @@
    "closed": [],
    "photo": "Baba au rhum (Brasserie Mollard).jpg",
    "recs": 4,
-   "tiktok": 1
+   "tiktok": 1,
+   "fame": 2
   },
   {
    "id": "com",
@@ -1665,7 +1677,8 @@
    "closed": [],
    "buy": "Expect a queue and high prices.",
    "photo": "Trompe l'oeil en pâtisserie Paris.jpg",
-   "tiktok": 3
+   "tiktok": 3,
+   "fame": 3
   },
   {
    "id": "louvard",
@@ -2002,7 +2015,8 @@
    "buy": "Almost no seats, best to take away.",
    "photo": "Matcha Green Tea Latte (35487991553).jpg",
    "recs": 2,
-   "tiktok": 6
+   "tiktok": 6,
+   "fame": 2
   },
   {
    "id": "biubiu",
@@ -2111,7 +2125,8 @@
    "photo": "Malatang bowl.jpg",
    "hotUntil": "2027-01-27",
    "recs": 4,
-   "tiktok": 4
+   "tiktok": 4,
+   "fame": 2
   },
   {
    "id": "xiaolongkan",
@@ -2504,7 +2519,8 @@
    "meal": "meal",
    "level": 2,
    "recs": 2,
-   "tiktok": 7
+   "tiktok": 7,
+   "fame": 2
   },
   {
    "id": "escargot",
@@ -2670,7 +2686,8 @@
    "buy": "Hard to book, so plan early. The fillet is about €75.",
    "meal": "meal",
    "level": 3,
-   "tiktok": 5
+   "tiktok": 5,
+   "fame": 2
   },
   {
    "id": "jantchi",
@@ -3225,7 +3242,8 @@
    "order": "Fried prawn toast or French toast",
    "meal": "snack",
    "level": 2,
-   "recs": 5
+   "recs": 5,
+   "fame": 2
   },
   {
    "id": "amamdacotan",
@@ -3488,7 +3506,8 @@
    "meal": "snack",
    "level": 1,
    "recs": 2,
-   "tiktok": 3
+   "tiktok": 3,
+   "fame": 2
   },
   {
    "id": "mamiche",
@@ -3558,7 +3577,8 @@
    "meal": "snack",
    "level": 1,
    "recs": 1,
-   "tiktok": 5
+   "tiktok": 5,
+   "fame": 2
   },
   {
    "id": "petitpalais",
@@ -3633,7 +3653,8 @@
    "officialURL": "https://www.petitpalais.paris.fr/en/plan-your-visit/basic-information",
    "fee": 0,
    "tag": "Second visit",
-   "photo": "Le jardin du Petit Palais (Paris) (48728641233).jpg"
+   "photo": "Le jardin du Petit Palais (Paris) (48728641233).jpg",
+   "fame": 2
   },
   {
    "id": "carnavalet",
@@ -3900,7 +3921,8 @@
    "fee": 0,
    "tag": "Second visit",
    "photo": "P1040471 Paris II galerie Vivienne rwk.JPG",
-   "search": "Galerie Vivienne, Paris"
+   "search": "Galerie Vivienne, Paris",
+   "fame": 2
   },
   {
    "id": "canalstmartin",
@@ -4031,7 +4053,8 @@
    "meal": "meal",
    "level": 2,
    "google": 55000,
-   "buy": "Book ahead. The line for walk-ins is long."
+   "buy": "Book ahead. The line for walk-ins is long.",
+   "fame": 3
   },
   {
    "id": "libertino",
@@ -5600,7 +5623,8 @@
    "stand": "On a crossing island in the middle of the avenue, facing the Arc de Triomphe.",
    "tip": "Wait for the green light and never step into the traffic. On 31 December the stations nearby close in the afternoon.",
    "photo": "The Avenue des Champs-Élysées and the Arc de Triomphe, Paris 27 December 2021.jpg",
-   "search": "Avenue des Champs-Élysées, Paris"
+   "search": "Avenue des Champs-Élysées, Paris",
+   "fame": 2
   },
   {
    "id": "champsmarket",
@@ -5802,7 +5826,8 @@
    "stand": "From a balcony on one of the upper floors, level with the tree.",
    "tip": "The windows outside are part of the same story. Early in the day is quietest.",
    "photo": "Galerie Lafayette Haussmann Dome.jpg",
-   "search": "Galeries Lafayette Haussmann, Paris"
+   "search": "Galeries Lafayette Haussmann, Paris",
+   "fame": 2
   },
   {
    "id": "montaigne",
@@ -6074,6 +6099,789 @@
    "recs": 2,
    "tip": "The rides and the ice rink cost extra.",
    "photo": "Louvre - Laffayette Haussmann 13.jpg"
+  },
+  {
+   "id": "louvre",
+   "name": "Louvre Museum",
+   "kind": "sight",
+   "lat": 48.8611,
+   "lon": 2.3358,
+   "minutes": 150,
+   "why": "The Mona Lisa, the Venus de Milo and the glass pyramid.",
+   "hoursText": "Daily 9:00 to 18:00, Wednesday and Friday until 21:00, closed Tuesday",
+   "priceText": "€22 for EEA residents, €32 for others",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ],
+      [
+       [
+        540,
+        1020
+       ]
+      ]
+     ],
+     "on": "2026-12-31",
+     "last": 60
+    },
+    {
+     "week": [
+      [
+       [
+        540,
+        1080
+       ]
+      ],
+      [
+       [
+        540,
+        1080
+       ]
+      ],
+      [],
+      [
+       [
+        540,
+        1260
+       ]
+      ],
+      [
+       [
+        540,
+        1080
+       ]
+      ],
+      [
+       [
+        540,
+        1260
+       ]
+      ],
+      [
+       [
+        540,
+        1080
+       ]
+      ]
+     ],
+     "last": 60
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.louvre.fr/en/visit/hours-admission",
+     "label": "Louvre, hours and prices"
+    }
+   ],
+   "closed": [
+    "01-01",
+    "05-01",
+    "12-25"
+   ],
+   "night": false,
+   "address": "Cour Napoléon",
+   "photo": "Louvre Museum Wikimedia Commons.jpg",
+   "classic": true,
+   "fame": 3,
+   "buy": "Book a time slot online ahead.",
+   "officialURL": "https://www.louvre.fr/en",
+   "tip": "Wednesday and Friday evenings are the calmest.",
+   "light": "any"
+  },
+  {
+   "id": "notredame",
+   "name": "Notre-Dame Cathedral",
+   "kind": "sight",
+   "lat": 48.853,
+   "lon": 2.349,
+   "minutes": 45,
+   "why": "Open again since December 2024, with the stone cleaned to its first pale colour.",
+   "hoursText": "Weekdays 7:50 to 19:00, Thursday until 22:00, weekends 8:15 to 19:30",
+   "priceText": "Free",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        495,
+        1170
+       ]
+      ],
+      [
+       [
+        470,
+        1140
+       ]
+      ],
+      [
+       [
+        470,
+        1140
+       ]
+      ],
+      [
+       [
+        470,
+        1140
+       ]
+      ],
+      [
+       [
+        470,
+        1320
+       ]
+      ],
+      [
+       [
+        470,
+        1140
+       ]
+      ],
+      [
+       [
+        495,
+        1170
+       ]
+      ]
+     ],
+     "last": 30
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.notredamedeparis.fr/en/",
+     "label": "Notre-Dame, visits"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "6 Parvis Notre-Dame",
+   "photo": "Notre Dame west facade 2025-09-02 - 07.jpg",
+   "classic": true,
+   "fame": 3,
+   "buy": "Free time slots online, usually released two days before.",
+   "officialURL": "https://www.notredamedeparis.fr/en/",
+   "tip": "Entry is free. Nobody should sell you a ticket.",
+   "light": "any"
+  },
+  {
+   "id": "arcdetriomphe",
+   "name": "Arc de Triomphe",
+   "kind": "sight",
+   "lat": 48.8738,
+   "lon": 2.295,
+   "minutes": 60,
+   "why": "Twelve avenues meet below the roof terrace.",
+   "hoursText": "October to March 10:00 to 22:30, April to September until 23:00. Opens at 11:00 on Tuesdays, at weekends and in school holidays",
+   "priceText": "€16, April to September €22",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        660,
+        960
+       ]
+      ],
+      [
+       [
+        660,
+        960
+       ]
+      ],
+      [
+       [
+        660,
+        960
+       ]
+      ],
+      [
+       [
+        660,
+        960
+       ]
+      ],
+      [
+       [
+        660,
+        960
+       ]
+      ],
+      [
+       [
+        660,
+        960
+       ]
+      ],
+      [
+       [
+        660,
+        960
+       ]
+      ]
+     ],
+     "on": "2026-12-31",
+     "last": 45
+    },
+    {
+     "week": [
+      [
+       [
+        660,
+        1050
+       ]
+      ],
+      [
+       [
+        660,
+        1050
+       ]
+      ],
+      [
+       [
+        660,
+        1050
+       ]
+      ],
+      [
+       [
+        660,
+        1050
+       ]
+      ],
+      [
+       [
+        660,
+        1050
+       ]
+      ],
+      [
+       [
+        660,
+        1050
+       ]
+      ],
+      [
+       [
+        660,
+        1050
+       ]
+      ]
+     ],
+     "on": "2027-01-01",
+     "last": 45
+    },
+    {
+     "week": [
+      [
+       [
+        660,
+        1350
+       ]
+      ],
+      [
+       [
+        660,
+        1350
+       ]
+      ],
+      [
+       [
+        660,
+        1350
+       ]
+      ],
+      [
+       [
+        660,
+        1350
+       ]
+      ],
+      [
+       [
+        660,
+        1350
+       ]
+      ],
+      [
+       [
+        660,
+        1350
+       ]
+      ],
+      [
+       [
+        660,
+        1350
+       ]
+      ]
+     ],
+     "until": "2027-01-04",
+     "last": 45
+    },
+    {
+     "week": [
+      [
+       [
+        660,
+        1350
+       ]
+      ],
+      [
+       [
+        600,
+        1350
+       ]
+      ],
+      [
+       [
+        660,
+        1350
+       ]
+      ],
+      [
+       [
+        600,
+        1350
+       ]
+      ],
+      [
+       [
+        600,
+        1350
+       ]
+      ],
+      [
+       [
+        660,
+        1350
+       ]
+      ],
+      [
+       [
+        660,
+        1350
+       ]
+      ]
+     ],
+     "months": [
+      1,
+      2,
+      3,
+      10,
+      11,
+      12
+     ],
+     "last": 45
+    },
+    {
+     "week": [
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        600,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        600,
+        1380
+       ]
+      ],
+      [
+       [
+        600,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ]
+     ],
+     "last": 45
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://ticket.parisjetaime.com/en/monuments-c8/arc-de-triomphe-2",
+     "label": "Paris tourist office"
+    },
+    {
+     "url": "https://www.cometoparis.com/eng/musees-et-monuments/arc-de-triomphe-billets-coupe-file-m044",
+     "label": "Holiday opening times"
+    }
+   ],
+   "closed": [
+    "05-01",
+    "12-25"
+   ],
+   "night": false,
+   "address": "Place Charles de Gaulle",
+   "photo": "Arc de Triomphe, October 21, 2010.jpg",
+   "classic": true,
+   "fame": 3,
+   "buy": "Buy online to skip the desk.",
+   "tip": "Use the tunnel to get there. The lift may be out of service, and there are 284 steps.",
+   "light": "late"
+  },
+  {
+   "id": "eiffeltower",
+   "name": "Eiffel Tower, second floor",
+   "kind": "sight",
+   "lat": 48.8583,
+   "lon": 2.2945,
+   "minutes": 120,
+   "why": "The best view is from the second floor, 116 m up.",
+   "hoursText": "Daily 9:30 to 23:00. The top is closed from 4 January to 5 February 2027",
+   "priceText": "€23.50 by lift, €14.80 by the stairs. New prices from 11 January 2027",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        570,
+        1380
+       ]
+      ],
+      [
+       [
+        570,
+        1380
+       ]
+      ],
+      [
+       [
+        570,
+        1380
+       ]
+      ],
+      [
+       [
+        570,
+        1380
+       ]
+      ],
+      [
+       [
+        570,
+        1380
+       ]
+      ],
+      [
+       [
+        570,
+        1380
+       ]
+      ],
+      [
+       [
+        570,
+        1380
+       ]
+      ]
+     ],
+     "last": 60
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.toureiffel.paris/en/rates-opening-times",
+     "label": "Eiffel Tower, prices and times"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "5 Avenue Anatole France",
+   "photo": "Tour Eiffel vue du Champ-de-Mars.jpg",
+   "classic": true,
+   "fame": 3,
+   "fee": 23.5,
+   "buy": "Buy lift tickets on the official site well ahead.",
+   "officialURL": "https://www.toureiffel.paris/en",
+   "tip": "Go up an hour before sunset and see it by day and by night.",
+   "light": "late"
+  },
+  {
+   "id": "flore",
+   "name": "Café de Flore",
+   "kind": "cafe",
+   "lat": 48.8541,
+   "lon": 2.3326,
+   "minutes": 45,
+   "why": "Sartre and de Beauvoir wrote here. The terrace is still the place to be seen.",
+   "hoursText": "Daily 7:30 to 1:30",
+   "priceText": "€€€",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        450,
+        1530
+       ]
+      ],
+      [
+       [
+        450,
+        1530
+       ]
+      ],
+      [
+       [
+        450,
+        1530
+       ]
+      ],
+      [
+       [
+        450,
+        1530
+       ]
+      ],
+      [
+       [
+        450,
+        1530
+       ]
+      ],
+      [
+       [
+        450,
+        1530
+       ]
+      ],
+      [
+       [
+        450,
+        1530
+       ]
+      ]
+     ],
+     "last": 30
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.sortiraparis.com/en/lieux/3191-cafe-de-flore",
+     "label": "Sortir à Paris, practical information"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "172 Boulevard Saint-Germain",
+   "photo": "Café de Flore, 172 boulevard Saint-Germain, Paris 6e.jpg",
+   "meal": "snack",
+   "level": 2,
+   "cuisine": "Coffee",
+   "tag": "Classic",
+   "order": "Hot chocolate, croissant",
+   "buy": "No reservations. Mornings are easiest.",
+   "fame": 3
+  },
+  {
+   "id": "angelina",
+   "name": "Angelina Rivoli",
+   "kind": "cafe",
+   "lat": 48.86494,
+   "lon": 2.32843,
+   "minutes": 45,
+   "why": "A tea room from 1903, known for hot chocolate as thick as pudding.",
+   "hoursText": "Weekdays 8:00 to 19:00, weekends from 8:30",
+   "priceText": "€€",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        510,
+        1140
+       ]
+      ],
+      [
+       [
+        480,
+        1140
+       ]
+      ],
+      [
+       [
+        480,
+        1140
+       ]
+      ],
+      [
+       [
+        480,
+        1140
+       ]
+      ],
+      [
+       [
+        480,
+        1140
+       ]
+      ],
+      [
+       [
+        480,
+        1140
+       ]
+      ],
+      [
+       [
+        510,
+        1140
+       ]
+      ]
+     ],
+     "last": 30
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.sortiraparis.com/en/where-to-eat-in-paris/brunch-cafe-tea-time/articles/334956-angelina-more-than-a-century-of-sweetness-and-elegance-on-rue-de-rivoli",
+     "label": "Sortir à Paris, Angelina"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "226 Rue de Rivoli",
+   "photo": "Angelina cafe Paris 4369.jpg",
+   "meal": "snack",
+   "level": 2,
+   "cuisine": "Desserts",
+   "tag": "Classic",
+   "order": "L’Africain hot chocolate, Mont-Blanc",
+   "buy": "Expect a queue at weekends.",
+   "fame": 3
+  },
+  {
+   "id": "asdufallafel",
+   "name": "L’As du Fallafel",
+   "kind": "food",
+   "lat": 48.8573,
+   "lon": 2.3589,
+   "minutes": 40,
+   "why": "The falafel everyone queues for in the Marais since 1979.",
+   "hoursText": "Sunday to Thursday 11:00 to 23:00, Friday 11:00 to 17:00, closed Saturday",
+   "priceText": "€",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1380
+       ]
+      ],
+      [
+       [
+        660,
+        1020
+       ]
+      ],
+      []
+     ],
+     "last": 15
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://parisjetaime.com/eng/restaurant/l-as-du-fallafel-p455",
+     "label": "Paris tourist office"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "34 Rue des Rosiers",
+   "photo": "L'As du Fallafel, Jewish Quarter, Paris 2015.jpg",
+   "meal": "meal",
+   "level": 1,
+   "cuisine": "Israeli",
+   "tag": "Classic",
+   "order": "Special falafel in pita",
+   "buy": "No reservations. The takeaway window is faster.",
+   "fame": 3
   }
  ],
  "text": {
@@ -6507,7 +7315,8 @@
     "Until %@": "到 %@",
     "and %@ more": "還有 %@ 則",
     "Put it in this day": "放進這一天",
-    "In this day": "已在這天"
+    "In this day": "已在這天",
+    "Israeli": "以色列菜"
    },
    "places": {
     "trocadero": {
@@ -6900,6 +7709,59 @@
      "why": "羅浮宮旁的木屋攤位、摩天輪和溜冰場。",
      "hours": "每天 11:00 至 23:00，到 1 月 3 日",
      "tip": "遊樂設施和溜冰場要另外付費。"
+    },
+    "louvre": {
+     "name": "羅浮宮",
+     "why": "蒙娜麗莎、米洛的維納斯和玻璃金字塔都在這裡。",
+     "hours": "每天 9:00 至 18:00，週三、週五到 21:00，週二休館",
+     "price": "歐洲經濟區居民 €22，其他旅客 €32",
+     "buy": "請提前上網預約時段。",
+     "tip": "週三、週五傍晚人最少。",
+     "address": "拿破崙庭院"
+    },
+    "notredame": {
+     "name": "巴黎聖母院",
+     "why": "2024 年 12 月重新開放，石牆洗回最初的淺色。",
+     "hours": "平日 7:50 至 19:00，週四到 22:00，週末 8:15 至 19:30",
+     "price": "免費",
+     "buy": "可在官網免費預約時段，通常前兩天才放出。",
+     "tip": "不用門票，賣票給你的都是騙人的。"
+    },
+    "arcdetriomphe": {
+     "name": "凱旋門",
+     "why": "十二條大道在樓頂平台下方交會。",
+     "hours": "10 月到 3 月 10:00 至 22:30，4 月到 9 月到 23:00；週二、週末和學校假期 11:00 開門",
+     "price": "€16，4 月到 9 月 €22",
+     "buy": "上網買票可以少排隊。",
+     "tip": "走地下道過去。電梯可能維修，要爬 284 階。",
+     "address": "戴高樂廣場"
+    },
+    "eiffeltower": {
+     "name": "艾菲爾鐵塔二樓",
+     "why": "視野最好的是二樓，離地 116 公尺。",
+     "hours": "每天 9:30 至 23:00。2027 年 1 月 4 日到 2 月 5 日塔頂關閉",
+     "price": "電梯 €23.50，走樓梯 €14.80。2027 年 1 月 11 日起調整票價",
+     "buy": "電梯票要提早在官網買。",
+     "tip": "日落前一小時上去，白天和夜景都看得到。"
+    },
+    "flore": {
+     "name": "花神咖啡館",
+     "why": "沙特和西蒙．波娃在這裡寫作，露天座至今仍是巴黎最有名的位子。",
+     "hours": "每天 7:30 至凌晨 1:30",
+     "order": "熱巧克力、可頌",
+     "buy": "不接受訂位，早上最好排。"
+    },
+    "angelina": {
+     "why": "1903 年開業的茶館，招牌熱巧克力濃得像布丁。",
+     "hours": "平日 8:00 至 19:00，週末 8:30 起",
+     "order": "非洲人熱巧克力、蒙布朗",
+     "buy": "週末要排隊，平日早上最快。"
+    },
+    "asdufallafel": {
+     "why": "1979 年開到現在，瑪黑區人人都在排的炸鷹嘴豆餅。",
+     "hours": "週日到週四 11:00 至 23:00，週五 11:00 至 17:00，週六休息",
+     "order": "特製法拉費口袋餅",
+     "buy": "不能訂位，外帶窗口比較快。"
     }
    }
   }

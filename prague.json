@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-28",
- "updated": "2026-12-28T11:08:00Z",
+ "checked": "2026-12-29",
+ "updated": "2026-12-29T02:10:00Z",
  "news": [
   {
    "id": "prg-markets",
@@ -137,7 +137,8 @@
    "meal": "meal",
    "level": 2,
    "recs": 7,
-   "tiktok": 2
+   "tiktok": 2,
+   "fame": 2
   },
   {
    "id": "ribsofprague",
@@ -222,7 +223,8 @@
    "photo": "-food, meat- BBQ Pork Ribs and potato salad (50078700982).jpg",
    "meal": "meal",
    "level": 2,
-   "recs": 7
+   "recs": 7,
+   "fame": 2
   },
   {
    "id": "lokal",
@@ -351,7 +353,8 @@
    "photo": "Vepřový řízek, bramborový salát.jpg",
    "meal": "meal",
    "level": 1,
-   "tiktok": 4
+   "tiktok": 4,
+   "fame": 3
   },
   {
    "id": "nasemaso",
@@ -541,7 +544,8 @@
    "meal": "meal",
    "level": 1,
    "recs": 1,
-   "tiktok": 4
+   "tiktok": 4,
+   "fame": 3
   },
   {
    "id": "mincovna",
@@ -746,7 +750,8 @@
    "photo": "Svíčková na smetaně.JPG",
    "meal": "meal",
    "level": 2,
-   "tiktok": 3
+   "tiktok": 3,
+   "fame": 2
   },
   {
    "id": "pastafresca",
@@ -1441,7 +1446,8 @@
    "meal": "snack",
    "level": 1,
    "recs": 8,
-   "tiktok": 3
+   "tiktok": 3,
+   "fame": 3
   },
   {
    "id": "cafesavoy",
@@ -1651,7 +1657,8 @@
    "meal": "snack",
    "level": 2,
    "recs": 4,
-   "tiktok": 9
+   "tiktok": 9,
+   "fame": 3
   },
   {
    "id": "cafefin",
@@ -1833,7 +1840,8 @@
    "meal": "snack",
    "level": 2,
    "recs": 4,
-   "tiktok": 3
+   "tiktok": 3,
+   "fame": 2
   },
   {
    "id": "avoid",
@@ -1967,7 +1975,9 @@
    "meal": "snack",
    "level": 1,
    "recs": 1,
-   "tiktok": 5
+   "tiktok": 5,
+   "fame": 3,
+   "light": "late"
   },
   {
    "id": "venue",
@@ -2367,7 +2377,8 @@
    "meal": "snack",
    "level": 2,
    "recs": 1,
-   "tiktok": 2
+   "tiktok": 2,
+   "fame": 2
   },
   {
    "id": "bistromonk",
@@ -2535,7 +2546,8 @@
    "meal": "snack",
    "level": 2,
    "recs": 2,
-   "tiktok": 1
+   "tiktok": 1,
+   "fame": 3
   },
   {
    "id": "junmatcha",
@@ -2757,7 +2769,8 @@
    "officialURL": "https://prague.eu/en/objevujte/prague-castle-prazsky-hrad/",
    "fee": 450,
    "classic": true,
-   "photo": "Prague Castle from Alsovo nabrezi.jpg"
+   "photo": "Prague Castle from Alsovo nabrezi.jpg",
+   "fame": 3
   },
   {
    "id": "oldtownhall",
@@ -2926,7 +2939,8 @@
    "fee": 350,
    "classic": true,
    "subject": "oldtownsquare",
-   "photo": "20190204 OldTownHall 3739 (46548142905).jpg"
+   "photo": "20190204 OldTownHall 3739 (46548142905).jpg",
+   "fame": 2
   },
   {
    "id": "petrintower",
@@ -3097,7 +3111,8 @@
    "night": false,
    "buy": "250 Kč by the stairs, plus 150 Kč for the lift. A 24 hour ticket covers the funicular.",
    "fee": 250,
-   "photo": "Petřín Lookout Tower in Prague, 2012.JPG"
+   "photo": "Petřín Lookout Tower in Prague, 2012.JPG",
+   "fame": 2
   },
   {
    "id": "jewishmuseum",
@@ -3235,7 +3250,8 @@
    "buy": "By guided tour only, 380 Kč. Book a time. The first two tours are half price.",
    "fee": 380,
    "tag": "Second visit",
-   "photo": "Klementinum – Révové nádvoří s kašnou.jpg"
+   "photo": "Klementinum – Révové nádvoří s kašnou.jpg",
+   "fame": 2
   },
   {
    "id": "strahov",
@@ -3307,7 +3323,8 @@
    "buy": "220 Kč. You look in from the door and do not walk through the halls.",
    "fee": 220,
    "tag": "Second visit",
-   "photo": "Strahov knihovna Teolog 2.jpg"
+   "photo": "Strahov knihovna Teolog 2.jpg",
+   "fame": 2
   },
   {
    "id": "charlesbridge",
@@ -3337,7 +3354,8 @@
    "fee": 0,
    "classic": true,
    "photo": "Prague 07-2016 View from Petrinska Tower img2.jpg",
-   "search": "Charles Bridge, Prague"
+   "search": "Charles Bridge, Prague",
+   "fame": 3
   },
   {
    "id": "oldtownsq",
@@ -3367,7 +3385,8 @@
    "classic": true,
    "subject": "oldtownsquare",
    "photo": "Prague 07-2016 View from Old Town Hall Tower img3.jpg",
-   "search": "Old Town Square, Prague"
+   "search": "Old Town Square, Prague",
+   "fame": 3
   },
   {
    "id": "uprince",
@@ -3496,7 +3515,8 @@
    "tip": "Blue hour is the best time, when the bridges light up.",
    "fee": 0,
    "photo": "Prague skyline view.jpg",
-   "search": "Letná Park viewpoint, Prague"
+   "search": "Letná Park viewpoint, Prague",
+   "fame": 2
   },
   {
    "id": "lennonwall",
@@ -3521,7 +3541,8 @@
    "fee": 0,
    "classic": true,
    "photo": "Lennon Wall Prague 2020.jpg",
-   "search": "Lennon Wall, Prague"
+   "search": "Lennon Wall, Prague",
+   "fame": 2
   },
   {
    "id": "dancinghouse",
@@ -3546,7 +3567,8 @@
    "fee": 0,
    "classic": true,
    "photo": "Prag ginger u fred gehry.jpg",
-   "search": "Dancing House, Prague"
+   "search": "Dancing House, Prague",
+   "fame": 2
   },
   {
    "id": "kafkahead",
@@ -3619,7 +3641,8 @@
    "tip": "It moves on the hour for about 15 minutes. Café Louvre is around the corner.",
    "fee": 0,
    "photo": "David-Černý,-Franz-Kafka,detail-(2014).jpg",
-   "search": "Head of Franz Kafka, Prague"
+   "search": "Head of Franz Kafka, Prague",
+   "fame": 2
   },
   {
    "id": "blackmadonna",
@@ -3715,7 +3738,8 @@
    "fee": 0,
    "tag": "Second visit",
    "photo": "Basilica of St Peter and St Paul - panoramio (1).jpg",
-   "search": "Vyšehrad, Prague"
+   "search": "Vyšehrad, Prague",
+   "fame": 2
   },
   {
    "id": "gamberorosso",
@@ -5074,6 +5098,159 @@
    "recs": 1,
    "tip": "Easier to get a table here than on Old Town Square.",
    "photo": "Praha Vánoce 2018 7.jpg"
+  },
+  {
+   "id": "slavia",
+   "name": "Café Slavia",
+   "kind": "cafe",
+   "lat": 50.0815,
+   "lon": 14.4132,
+   "minutes": 50,
+   "why": "The writers’ café since 1884, with the river and the castle in the window.",
+   "hoursText": "Weekdays 10:00 to 23:00, Saturday from 9:00, Sunday 9:00 to 22:00",
+   "priceText": "$$",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        540,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1380
+       ]
+      ],
+      [
+       [
+        600,
+        1380
+       ]
+      ],
+      [
+       [
+        600,
+        1380
+       ]
+      ],
+      [
+       [
+        600,
+        1380
+       ]
+      ],
+      [
+       [
+        600,
+        1380
+       ]
+      ],
+      [
+       [
+        540,
+        1380
+       ]
+      ]
+     ],
+     "last": 30
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://prague.eu/cs/objevujte/kavarna-slavia/",
+     "label": "Prague City Tourism"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Smetanovo nábřeží 2",
+   "photo": "Cafe Slavia in Prague interior.jpg",
+   "meal": "snack",
+   "level": 2,
+   "cuisine": "Coffee",
+   "tag": "Classic",
+   "order": "Coffee and honey cake",
+   "buy": "Book if you want a window table.",
+   "fame": 2
+  },
+  {
+   "id": "orient",
+   "name": "Grand Café Orient",
+   "kind": "cafe",
+   "lat": 50.087,
+   "lon": 14.4255,
+   "minutes": 45,
+   "why": "The only Cubist café in the world, down to the lamps and the square cream puff.",
+   "hoursText": "Weekdays 9:00 to 22:00, weekends from 10:00",
+   "priceText": "$$",
+   "rules": [
+    {
+     "week": [
+      [
+       [
+        600,
+        1320
+       ]
+      ],
+      [
+       [
+        540,
+        1320
+       ]
+      ],
+      [
+       [
+        540,
+        1320
+       ]
+      ],
+      [
+       [
+        540,
+        1320
+       ]
+      ],
+      [
+       [
+        540,
+        1320
+       ]
+      ],
+      [
+       [
+        540,
+        1320
+       ]
+      ],
+      [
+       [
+        600,
+        1320
+       ]
+      ]
+     ],
+     "last": 60
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://prague.eu/cs/objevujte/grand-cafe-orient/",
+     "label": "Prague City Tourism"
+    }
+   ],
+   "closed": [],
+   "night": false,
+   "address": "Ovocný trh 19",
+   "photo": "Cafe Grand Orient 1.jpg",
+   "meal": "snack",
+   "level": 2,
+   "cuisine": "Desserts",
+   "tag": "Classic",
+   "order": "The Cubist cream puff, věneček",
+   "fame": 2
   }
  ],
  "text": {
@@ -5889,6 +6066,19 @@
      "why": "第二大的市集，也有自己的聖誕樹，人比較少。",
      "hours": "每天 10:00 至 22:00，到 1 月 6 日",
      "tip": "這裡比老城廣場容易找到位子。"
+    },
+    "slavia": {
+     "name": "斯拉維亞咖啡館",
+     "why": "1884 年起文人聚集的咖啡館，窗外就是河和城堡。",
+     "hours": "平日 10:00 至 23:00，週六 9:00 起，週日 9:00 至 22:00",
+     "order": "咖啡配蜂蜜蛋糕",
+     "buy": "想坐窗邊請先訂位。"
+    },
+    "orient": {
+     "name": "東方大咖啡館",
+     "why": "全世界唯一的立體派咖啡館，連燈具和方形泡芙都是。",
+     "hours": "平日 9:00 至 22:00，週末 10:00 起",
+     "order": "立體派泡芙 věneček"
     }
    }
   }
