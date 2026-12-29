@@ -34,6 +34,8 @@ for city in file["cities"]:
     c = city["id"]
     for key in ("name", "country", "lat", "lon", "timeZone", "currency", "prices", "fares", "starts", "stations", "taxi", "tickets"):
         if key not in city: bad(f"{c}: {key} is missing in cities.json")
+    # Naver Map belongs to South Korea and nowhere else.
+    if (city.get("map") == "naver") != (city["country"] == "South Korea"): bad(f"{c}: Naver Map goes with South Korea, and only with it")
     if any(len(f) < 4 for f in city["fares"].values()): bad(f"{c}: a year of fares has fewer than four numbers")
     if city["tickets"]["style"] not in ("tap", "pass", "none"): bad(f"{c}: unknown ticket style")
     for o in city["tickets"]["options"]:
