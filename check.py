@@ -104,7 +104,8 @@ if "--links" in sys.argv:
         for page in pages.values():
             if "missing" in page: bad(f"{photos.get(page['title'][5:], '?')}: no photo called {page['title']}")
 
-for w in warnings: print(f"::warning::{w}")
+# GitHub shows ten notes at most, so all warnings go into one.
+if warnings: print("::warning::" + "%0A".join(warnings))
 for e in errors: print(f"::error::{e}")
 print(f"{len(seen)} places, {len(errors)} errors, {len(warnings)} warnings")
 sys.exit(bool(errors))
