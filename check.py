@@ -82,6 +82,9 @@ for city in file["cities"]:
         lunch, dinner, sights = open_at({"food"}, 720, 840), open_at({"food"}, 1140, 1230), open_at({"sight", "photo"}, 600, 1020)
         if min(lunch, dinner) < 2 or sights < 5: bad(f"{c}: {day} has {lunch} places for lunch, {dinner} for dinner, {sights} to see")
 
+for city in file["cities"]:
+    for url in (city.get("links") or {}).values(): links.setdefault(url, city["id"] + "/links")
+
 AGENT = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15"}
 def look(item):
     url, who = item
