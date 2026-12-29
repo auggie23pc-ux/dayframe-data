@@ -64,6 +64,8 @@ for city in file["cities"]:
                     if not (0 <= a < b <= 1440 + 420): bad(f"{who}: opens {a}, closes {b}")
         if p.get("rules") and any(p["rules"][-1].get(k) for k in ("on", "until", "months")) and not p.get("ends") and not p.get("season"): note(f"{who}: the last rule does not cover the whole year")
         if p["kind"] in ("food", "cafe") and (p.get("meal") not in ("meal", "snack") or not p.get("cuisine") or not p.get("order")): bad(f"{who}: meal, cuisine or order is missing")
+        # Step 2 of how places are chosen: RedNote, TikTok and Google reviews are all looked at. At least one of them, or a guide, must speak for the place.
+        if p["kind"] in ("food", "cafe", "shop") and not (p.get("recs") or p.get("tiktok") or p.get("google") or p.get("michelin") or any(w in x["url"] for x in p["sources"] for w in ("xiaohongshu.", "rednote.", "tiktok."))): note(f"{who}: nobody on RedNote, TikTok or Google speaks for it yet")
         if p["kind"] == "shop" and not p.get("cuisine"): bad(f"{who}: what kind of shop is it")
         if p.get("michelin") not in (None, "bib", "1", "2", "3"): bad(f"{who}: unknown Michelin award")
         elif p.get("michelin") and not any("guide.michelin.com" in x["url"] for x in p["sources"]): bad(f"{who}: a Michelin award needs its page in the guide")
