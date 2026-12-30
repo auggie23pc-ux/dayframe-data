@@ -9,6 +9,8 @@ A place gets in for one of three reasons: people recommend it on RedNote or TikT
 
 `pop` says how well known a place is: 3 the city is known for it, 2 a favourite, 1 many people go. It is our own judgement from `fame`, recommendations and how busy the place is. Counts from other apps are never written here.
 
+A restaurant gets 3 when it is among the busiest of its city, well rated, and also named by the MICHELIN Guide, RedNote, TikTok or the press. The bar is higher in a big city, and of two branches of one house only one gets it. About four to eight per city, or the button loses its meaning. Look at the reviews again whenever a city is updated.
+
 ## Adding a city
 1. An entry in `cities.json`: money, fares, starting points, stations, taxi rates and the ticket page. Names in other languages go into `text`. Change `updated`.
 2. `<city>.json` with the places.
